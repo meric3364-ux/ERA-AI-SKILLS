@@ -1,5 +1,9 @@
 # Changelog
 
+## Phase 3.1
+- Added 30 skills across travel, commerce, insurance, analytics and communications.
+- Reached 500 registered instruction drafts.
+
 ## Phase 3
 - Added 370 instruction drafts; 470 registered skills.
 - Added registry search and dry-run-first local skill installer.

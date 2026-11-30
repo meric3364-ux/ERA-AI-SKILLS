@@ -1,6 +1,6 @@
 # ERA-AI-SKILLS
 
-470 public instruction-based starter skills. See [catalog](CATALOG.md) and [registry](registry.json).
+500 public instruction-based starter skills. See [catalog](CATALOG.md) and [registry](registry.json).
 
 ## Discover and install
 

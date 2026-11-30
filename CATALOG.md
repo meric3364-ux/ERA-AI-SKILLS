@@ -1,6 +1,6 @@
 # ERA AI Skills Catalog
 
-All entries are instruction drafts unless separately verified. No live integrations or certifications are implied.
+Instruction drafts; live integrations and behavioral tests require separate verification.
 
 ## ai-agents
 
@@ -305,6 +305,15 @@ All entries are instruction drafts unless separately verified. No live integrati
 - [visual-effects-planner](skills/cinema-production/visual-effects-planner/SKILL.md) — Specify VFX plates, tracking, compositing and review checkpoints.
 - [writers-room-review](skills/cinema-production/writers-room-review/SKILL.md) — Compare episode outlines, continuity and open decisions
 
+## communications
+
+- [customer-consent-register](skills/communications/customer-consent-register/SKILL.md) — Track communication consent, source, scope and withdrawal events.
+- [email-template-builder](skills/communications/email-template-builder/SKILL.md) — Draft approved email templates with accessible markup and explicit variable mappings.
+- [multichannel-notification-router](skills/communications/multichannel-notification-router/SKILL.md) — Select authorized channels based on preferences, urgency and delivery status.
+- [sms-notification-design](skills/communications/sms-notification-design/SKILL.md) — Plan opt-in messaging, provider limits and delivery receipts.
+- [support-ticket-integration](skills/communications/support-ticket-integration/SKILL.md) — Map approved ticket APIs, status transitions and escalation rules.
+- [translation-quality-review](skills/communications/translation-quality-review/SKILL.md) — Compare source and target texts for terminology, omissions and numerical accuracy.
+
 ## cybersecurity
 
 - [access-review](skills/cybersecurity/access-review/SKILL.md) — Review authorized account permissions and separation of duties
@@ -340,6 +349,15 @@ All entries are instruction drafts unless separately verified. No live integrati
 - [vulnerability-triage](skills/cybersecurity/vulnerability-triage/SKILL.md) — Prioritize authorized findings by exposure and remediation evidence
 - [webhook-security](skills/cybersecurity/webhook-security/SKILL.md) — Review signature validation, replay defense and request bounds
 
+## data-analytics
+
+- [csv-normalization](skills/data-analytics/csv-normalization/SKILL.md) — Normalize encodings, columns, dates and decimal formats while preserving source records.
+- [dashboard-quality-review](skills/data-analytics/dashboard-quality-review/SKILL.md) — Verify metric definitions, source totals, filters and freshness.
+- [data-quality-audit](skills/data-analytics/data-quality-audit/SKILL.md) — Measure missing values, duplicate records and schema consistency.
+- [entity-deduplication](skills/data-analytics/entity-deduplication/SKILL.md) — Propose transparent record matches and flag ambiguous merges for review.
+- [forecast-model-validation](skills/data-analytics/forecast-model-validation/SKILL.md) — Compare forecasts with holdout data and baseline error metrics.
+- [statistical-analysis-review](skills/data-analytics/statistical-analysis-review/SKILL.md) — Check sampling, uncertainty, assumptions and interpretation.
+
 ## humanitarian
 
 - [aid-procurement-review](skills/humanitarian/aid-procurement-review/SKILL.md) — Review supplier selection, value and conflict-of-interest controls
@@ -360,6 +378,15 @@ All entries are instruction drafts unless separately verified. No live integrati
 - [project-evidence-register](skills/humanitarian/project-evidence-register/SKILL.md) — Index verified sources, dates and publication approvals
 - [safeguarding-policy-review](skills/humanitarian/safeguarding-policy-review/SKILL.md) — Document reporting channels and professional review needs
 - [volunteer-onboarding](skills/humanitarian/volunteer-onboarding/SKILL.md) — Define role requirements, safeguarding and approved access
+
+## insurance
+
+- [claims-document-check](skills/insurance/claims-document-check/SKILL.md) — Check supplied claim documents for completeness and inconsistencies.
+- [insurance-compliance-research](skills/insurance/insurance-compliance-research/SKILL.md) — Identify jurisdiction-specific official requirements for qualified review.
+- [insurance-policy-comparison](skills/insurance/insurance-policy-comparison/SKILL.md) — Compare supplied coverage terms, premiums, deductibles and exclusions.
+- [insurance-quote-workflow](skills/insurance/insurance-quote-workflow/SKILL.md) — Collect necessary authorized inputs and distinguish indicative quotes from binding offers.
+- [insurance-renewal-tracker](skills/insurance/insurance-renewal-tracker/SKILL.md) — Track authorized renewal dates, coverage changes and review actions.
+- [reinsurance-research](skills/insurance/reinsurance-research/SKILL.md) — Summarize documented treaty structures and risk transfer assumptions.
 
 ## marketing-seo
 
@@ -441,6 +468,15 @@ All entries are instruction drafts unless separately verified. No live integrati
 - [skill-security-review](skills/quality-assurance/skill-security-review/SKILL.md) — Inspect instructions for secrets and unauthorized action risks
 - [skill-validator](skills/quality-assurance/skill-validator/SKILL.md) — Check skill folder naming, frontmatter, references, activation clarity and negative test cases; distinguish structural from behavioral tests.
 
+## retail-commerce
+
+- [marketplace-integration](skills/retail-commerce/marketplace-integration/SKILL.md) — Map official marketplace APIs and synchronize authorized stock and orders.
+- [point-of-sale-integration](skills/retail-commerce/point-of-sale-integration/SKILL.md) — Reconcile authorized POS transaction records with inventory and accounting.
+- [product-feed-management](skills/retail-commerce/product-feed-management/SKILL.md) — Map product identifiers, variants, prices and inventory to channel feed schemas.
+- [retail-demand-forecast](skills/retail-commerce/retail-demand-forecast/SKILL.md) — Estimate demand from historical data with uncertainty and seasonality.
+- [retail-return-management](skills/retail-commerce/retail-return-management/SKILL.md) — Check order eligibility, authorized return status and refund exceptions.
+- [shopping-cart-recovery](skills/retail-commerce/shopping-cart-recovery/SKILL.md) — Design consent-aware abandoned-cart communications and measure conversions.
+
 ## skill-factory
 
 - [custom-skill-generator](skills/skill-factory/custom-skill-generator/SKILL.md) — Create a SKILL.md with precise activation, inputs, steps, outputs and tests; validate name and frontmatter; reject embedded secrets.
@@ -513,3 +549,12 @@ All entries are instruction drafts unless separately verified. No live integrati
 - [website-performance](skills/software-development/website-performance/SKILL.md) — Measure loading metrics and prioritize verified bottlenecks
 - [websocket-service](skills/software-development/websocket-service/SKILL.md) — Design connection lifecycle, authentication and backpressure
 - [woocommerce-integration](skills/software-development/woocommerce-integration/SKILL.md) — Map catalog, orders and webhook verification using official APIs.
+
+## travel-hospitality
+
+- [flight-search-integration](skills/travel-hospitality/flight-search-integration/SKILL.md) — Compare official flight search APIs and fare freshness requirements.
+- [hotel-booking-integration](skills/travel-hospitality/hotel-booking-integration/SKILL.md) — Map authorized booking APIs, cancellation terms and reservation confirmation states.
+- [restaurant-reservation-integration](skills/travel-hospitality/restaurant-reservation-integration/SKILL.md) — Check actual availability before confirming reservations.
+- [tour-operator-management](skills/travel-hospitality/tour-operator-management/SKILL.md) — Plan supplier inventory, itinerary costs and confirmed booking records.
+- [travel-payment-reconciliation](skills/travel-hospitality/travel-payment-reconciliation/SKILL.md) — Match authorized booking payments, refunds and provider fees.
+- [travel-visa-research](skills/travel-hospitality/travel-visa-research/SKILL.md) — Check official destination entry requirements for supplied traveler circumstances.

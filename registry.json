@@ -3288,5 +3288,215 @@
     "description": "Write concise setup, usage and limitations for a skill",
     "path": "skills/skill-factory/skill-documentation/SKILL.md",
     "status": "instruction-draft"
+  },
+  {
+    "name": "hotel-booking-integration",
+    "category": "travel-hospitality",
+    "description": "Map authorized booking APIs, cancellation terms and reservation confirmation states.",
+    "path": "skills/travel-hospitality/hotel-booking-integration/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "flight-search-integration",
+    "category": "travel-hospitality",
+    "description": "Compare official flight search APIs and fare freshness requirements.",
+    "path": "skills/travel-hospitality/flight-search-integration/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "travel-visa-research",
+    "category": "travel-hospitality",
+    "description": "Check official destination entry requirements for supplied traveler circumstances.",
+    "path": "skills/travel-hospitality/travel-visa-research/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "tour-operator-management",
+    "category": "travel-hospitality",
+    "description": "Plan supplier inventory, itinerary costs and confirmed booking records.",
+    "path": "skills/travel-hospitality/tour-operator-management/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "travel-payment-reconciliation",
+    "category": "travel-hospitality",
+    "description": "Match authorized booking payments, refunds and provider fees.",
+    "path": "skills/travel-hospitality/travel-payment-reconciliation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "restaurant-reservation-integration",
+    "category": "travel-hospitality",
+    "description": "Check actual availability before confirming reservations.",
+    "path": "skills/travel-hospitality/restaurant-reservation-integration/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "product-feed-management",
+    "category": "retail-commerce",
+    "description": "Map product identifiers, variants, prices and inventory to channel feed schemas.",
+    "path": "skills/retail-commerce/product-feed-management/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "shopping-cart-recovery",
+    "category": "retail-commerce",
+    "description": "Design consent-aware abandoned-cart communications and measure conversions.",
+    "path": "skills/retail-commerce/shopping-cart-recovery/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "retail-return-management",
+    "category": "retail-commerce",
+    "description": "Check order eligibility, authorized return status and refund exceptions.",
+    "path": "skills/retail-commerce/retail-return-management/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "marketplace-integration",
+    "category": "retail-commerce",
+    "description": "Map official marketplace APIs and synchronize authorized stock and orders.",
+    "path": "skills/retail-commerce/marketplace-integration/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "point-of-sale-integration",
+    "category": "retail-commerce",
+    "description": "Reconcile authorized POS transaction records with inventory and accounting.",
+    "path": "skills/retail-commerce/point-of-sale-integration/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "retail-demand-forecast",
+    "category": "retail-commerce",
+    "description": "Estimate demand from historical data with uncertainty and seasonality.",
+    "path": "skills/retail-commerce/retail-demand-forecast/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "insurance-policy-comparison",
+    "category": "insurance",
+    "description": "Compare supplied coverage terms, premiums, deductibles and exclusions.",
+    "path": "skills/insurance/insurance-policy-comparison/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "insurance-quote-workflow",
+    "category": "insurance",
+    "description": "Collect necessary authorized inputs and distinguish indicative quotes from binding offers.",
+    "path": "skills/insurance/insurance-quote-workflow/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "claims-document-check",
+    "category": "insurance",
+    "description": "Check supplied claim documents for completeness and inconsistencies.",
+    "path": "skills/insurance/claims-document-check/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "insurance-renewal-tracker",
+    "category": "insurance",
+    "description": "Track authorized renewal dates, coverage changes and review actions.",
+    "path": "skills/insurance/insurance-renewal-tracker/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "reinsurance-research",
+    "category": "insurance",
+    "description": "Summarize documented treaty structures and risk transfer assumptions.",
+    "path": "skills/insurance/reinsurance-research/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "insurance-compliance-research",
+    "category": "insurance",
+    "description": "Identify jurisdiction-specific official requirements for qualified review.",
+    "path": "skills/insurance/insurance-compliance-research/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "data-quality-audit",
+    "category": "data-analytics",
+    "description": "Measure missing values, duplicate records and schema consistency.",
+    "path": "skills/data-analytics/data-quality-audit/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "statistical-analysis-review",
+    "category": "data-analytics",
+    "description": "Check sampling, uncertainty, assumptions and interpretation.",
+    "path": "skills/data-analytics/statistical-analysis-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "dashboard-quality-review",
+    "category": "data-analytics",
+    "description": "Verify metric definitions, source totals, filters and freshness.",
+    "path": "skills/data-analytics/dashboard-quality-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "forecast-model-validation",
+    "category": "data-analytics",
+    "description": "Compare forecasts with holdout data and baseline error metrics.",
+    "path": "skills/data-analytics/forecast-model-validation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "csv-normalization",
+    "category": "data-analytics",
+    "description": "Normalize encodings, columns, dates and decimal formats while preserving source records.",
+    "path": "skills/data-analytics/csv-normalization/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "entity-deduplication",
+    "category": "data-analytics",
+    "description": "Propose transparent record matches and flag ambiguous merges for review.",
+    "path": "skills/data-analytics/entity-deduplication/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "email-template-builder",
+    "category": "communications",
+    "description": "Draft approved email templates with accessible markup and explicit variable mappings.",
+    "path": "skills/communications/email-template-builder/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "sms-notification-design",
+    "category": "communications",
+    "description": "Plan opt-in messaging, provider limits and delivery receipts.",
+    "path": "skills/communications/sms-notification-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "multichannel-notification-router",
+    "category": "communications",
+    "description": "Select authorized channels based on preferences, urgency and delivery status.",
+    "path": "skills/communications/multichannel-notification-router/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "customer-consent-register",
+    "category": "communications",
+    "description": "Track communication consent, source, scope and withdrawal events.",
+    "path": "skills/communications/customer-consent-register/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "support-ticket-integration",
+    "category": "communications",
+    "description": "Map approved ticket APIs, status transitions and escalation rules.",
+    "path": "skills/communications/support-ticket-integration/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "translation-quality-review",
+    "category": "communications",
+    "description": "Compare source and target texts for terminology, omissions and numerical accuracy.",
+    "path": "skills/communications/translation-quality-review/SKILL.md",
+    "status": "instruction-draft"
   }
 ]
