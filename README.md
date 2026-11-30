@@ -33,3 +33,9 @@ See [catalog generation](catalog/README.md) for deterministic candidate catalogs
 ## Bulk skill drafts
 
 See [bulk generation](catalog/BULK-GENERATION.md) to render all catalog candidates into standalone SKILL.md files with sharded archives, a manifest and integrity checks.
+
+## Download all 500,000 skill files
+
+The [Phase 9 release](https://github.com/meric3364-ux/ERA-AI-SKILLS/releases/tag/skills-phase-9)
+packages the 500 starter skills and 499,500 generated instruction drafts in 100 ZIP archives.
+Download the manifest to find the archive for a particular skill.

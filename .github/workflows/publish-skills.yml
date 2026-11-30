@@ -1,0 +1,54 @@
+name: Publish Phase 9 skills
+on:
+  push:
+    branches: [main]
+    paths: ['catalog/release-request.json']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: publish-phase-9-skills
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Download and verify generated skills
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          run_id=$(jq -er '.source_run' catalog/release-request.json)
+          source=$(jq -er '.source_commit' catalog/release-request.json)
+          artifact=$(jq -er '.artifact' catalog/release-request.json)
+          gh api "repos/$GH_REPO/actions/runs/$run_id" | jq -e --arg sha "$source" --arg repo "$GH_REPO" '.head_sha == $sha and .head_repository.full_name == $repo and .conclusion == "success" and .path == ".github/workflows/bulk-skills.yml"' >/dev/null
+          gh run download "$run_id" --name "$artifact" --dir "$RUNNER_TEMP/phase-9"
+          python3 tools/verify_release.py "$RUNNER_TEMP/phase-9"
+      - name: Publish all verified archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          tag=$(jq -er '.tag' catalog/release-request.json)
+          source=$(jq -er '.source_commit' catalog/release-request.json)
+          dir="$RUNNER_TEMP/phase-9"
+          if ! gh release view "$tag" --json isDraft >/dev/null; then
+            gh release create "$tag" --target "$source" --draft --title "ERA AI Skills — Phase 9" --notes-file catalog/RELEASE-PHASE-9.md
+          fi
+          if [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then
+            gh release upload "$tag" "$dir"/skills-*.zip "$dir/manifest.zip" "$dir/report.json" "$dir/SHA256SUMS.txt" --clobber
+          fi
+          gh release view "$tag" --json assets > "$RUNNER_TEMP/remote-assets.json"
+          python3 tools/verify_release.py "$dir" --remote "$RUNNER_TEMP/remote-assets.json"
+          if [ "$(gh release view "$tag" --json isDraft --jq .isDraft)" = true ]; then
+            gh release edit "$tag" --draft=false --latest
+          fi
+          gh release view "$tag" --json url,isDraft | tee -a "$GITHUB_STEP_SUMMARY"
