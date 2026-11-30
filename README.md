@@ -39,3 +39,5 @@ See [bulk generation](catalog/BULK-GENERATION.md) to render all catalog candidat
 The [Phase 9 release](https://github.com/meric3364-ux/ERA-AI-SKILLS/releases/tag/skills-phase-9)
 packages the 500 starter skills and 499,500 generated instruction drafts in 100 ZIP archives.
 Download the manifest to find the archive for a particular skill.
+
+The [original Skill Factory starter](archive/starter-skills/skill-factory/SKILL.md) is available in the starter archive.
