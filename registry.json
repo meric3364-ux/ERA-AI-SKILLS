@@ -698,5 +698,2595 @@
     "description": "Document verified local needs, partners, outcomes and publication approvals.",
     "path": "skills/humanitarian/country-program-profile/SKILL.md",
     "status": "instruction-draft"
+  },
+  {
+    "name": "swift-mt103",
+    "category": "banking-finance",
+    "description": "Review customer transfer fields against the supplied message guide",
+    "path": "skills/banking-finance/swift-mt103/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "swift-mt202",
+    "category": "banking-finance",
+    "description": "Review financial institution transfer fields and cover-payment context",
+    "path": "skills/banking-finance/swift-mt202/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "swift-mt940",
+    "category": "banking-finance",
+    "description": "Normalize statement balances and transactions from authorized extracts",
+    "path": "skills/banking-finance/swift-mt940/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "swift-mt942",
+    "category": "banking-finance",
+    "description": "Reconcile interim transaction reports against booking records",
+    "path": "skills/banking-finance/swift-mt942/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "swift-mt199",
+    "category": "banking-finance",
+    "description": "Classify free-format messages and flag ambiguous requests",
+    "path": "skills/banking-finance/swift-mt199/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "swift-mt299",
+    "category": "banking-finance",
+    "description": "Review bank-to-bank free-format messages without treating them as proof of settlement",
+    "path": "skills/banking-finance/swift-mt299/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "camt053-parser",
+    "category": "banking-finance",
+    "description": "Normalize booked statement entries with references and balances",
+    "path": "skills/banking-finance/camt053-parser/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "camt052-parser",
+    "category": "banking-finance",
+    "description": "Normalize intraday account reports and balance types",
+    "path": "skills/banking-finance/camt052-parser/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "camt054-parser",
+    "category": "banking-finance",
+    "description": "Match debit and credit notifications to ledger records",
+    "path": "skills/banking-finance/camt054-parser/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "pacs002-review",
+    "category": "banking-finance",
+    "description": "Interpret supplied payment status codes and rejection reasons",
+    "path": "skills/banking-finance/pacs002-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "pacs004-review",
+    "category": "banking-finance",
+    "description": "Review payment return references and amount consistency",
+    "path": "skills/banking-finance/pacs004-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "pacs028-review",
+    "category": "banking-finance",
+    "description": "Review payment status request identifiers and scope",
+    "path": "skills/banking-finance/pacs028-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "pain001-review",
+    "category": "banking-finance",
+    "description": "Validate customer payment initiation structure and batch totals",
+    "path": "skills/banking-finance/pain001-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "pain002-review",
+    "category": "banking-finance",
+    "description": "Interpret payment initiation status and transaction exceptions",
+    "path": "skills/banking-finance/pain002-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "pain008-review",
+    "category": "banking-finance",
+    "description": "Review direct debit mandate references and collection dates",
+    "path": "skills/banking-finance/pain008-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "camt056-review",
+    "category": "banking-finance",
+    "description": "Review cancellation request references and reason codes",
+    "path": "skills/banking-finance/camt056-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "camt029-review",
+    "category": "banking-finance",
+    "description": "Interpret investigation resolution and outstanding actions",
+    "path": "skills/banking-finance/camt029-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "iban-checker",
+    "category": "banking-finance",
+    "description": "Validate IBAN checksum and country length without inferring ownership",
+    "path": "skills/banking-finance/iban-checker/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "bic-checker",
+    "category": "banking-finance",
+    "description": "Check BIC syntax and verify directory entries from authorized sources",
+    "path": "skills/banking-finance/bic-checker/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "payment-idempotency",
+    "category": "banking-finance",
+    "description": "Design duplicate prevention using stable payment identifiers",
+    "path": "skills/banking-finance/payment-idempotency/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "correspondent-bank-review",
+    "category": "banking-finance",
+    "description": "Map approved correspondent relationships and fees using verified records",
+    "path": "skills/banking-finance/correspondent-bank-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "nostro-reconciliation",
+    "category": "banking-finance",
+    "description": "Reconcile correspondent balances and outstanding postings",
+    "path": "skills/banking-finance/nostro-reconciliation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vostro-reconciliation",
+    "category": "banking-finance",
+    "description": "Review reciprocal account postings and reconcile exceptions",
+    "path": "skills/banking-finance/vostro-reconciliation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "sepa-credit-transfer",
+    "category": "banking-finance",
+    "description": "Review applicable scheme rules and test payment data",
+    "path": "skills/banking-finance/sepa-credit-transfer/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "sepa-direct-debit",
+    "category": "banking-finance",
+    "description": "Review mandate handling and collection return procedures",
+    "path": "skills/banking-finance/sepa-direct-debit/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "uk-faster-payments",
+    "category": "banking-finance",
+    "description": "Map authorized provider onboarding and payment status handling",
+    "path": "skills/banking-finance/uk-faster-payments/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "chaps-integration",
+    "category": "banking-finance",
+    "description": "Document applicable service rules, cutoffs and testing prerequisites",
+    "path": "skills/banking-finance/chaps-integration/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "fedwire-review",
+    "category": "banking-finance",
+    "description": "Review authorized wire data against current operator guidance",
+    "path": "skills/banking-finance/fedwire-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "ach-reconciliation",
+    "category": "banking-finance",
+    "description": "Match authorized ACH batches, returns and ledger entries",
+    "path": "skills/banking-finance/ach-reconciliation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "cross-border-fee-review",
+    "category": "banking-finance",
+    "description": "Compare disclosed transfer fees and FX spreads",
+    "path": "skills/banking-finance/cross-border-fee-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "payment-investigation",
+    "category": "banking-finance",
+    "description": "Collect trace identifiers and reconcile authorized bank responses",
+    "path": "skills/banking-finance/payment-investigation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "sanctions-screening-design",
+    "category": "banking-finance",
+    "description": "Design compliant screening and human escalation without bypasses",
+    "path": "skills/banking-finance/sanctions-screening-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "kyc-document-review",
+    "category": "banking-finance",
+    "description": "Check completeness of authorized customer documents without deciding identity solely from AI",
+    "path": "skills/banking-finance/kyc-document-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "aml-case-summary",
+    "category": "banking-finance",
+    "description": "Summarize supplied alerts and evidence for qualified human review",
+    "path": "skills/banking-finance/aml-case-summary/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "transaction-monitoring",
+    "category": "banking-finance",
+    "description": "Design risk indicators and alert review using synthetic data",
+    "path": "skills/banking-finance/transaction-monitoring/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "beneficial-ownership-review",
+    "category": "banking-finance",
+    "description": "Map verified corporate ownership and unresolved evidence",
+    "path": "skills/banking-finance/beneficial-ownership-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "bank-license-research",
+    "category": "banking-finance",
+    "description": "Compare dated licensing requirements from official authorities",
+    "path": "skills/banking-finance/bank-license-research/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "open-banking-planner",
+    "category": "banking-finance",
+    "description": "Design consent-based account information integration",
+    "path": "skills/banking-finance/open-banking-planner/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "bank-api-webhooks",
+    "category": "banking-finance",
+    "description": "Validate signature, replay protection and payment event mapping",
+    "path": "skills/banking-finance/bank-api-webhooks/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "cash-flow-forecast",
+    "category": "banking-finance",
+    "description": "Forecast liquidity with dated assumptions and scenario ranges",
+    "path": "skills/banking-finance/cash-flow-forecast/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "working-capital-review",
+    "category": "banking-finance",
+    "description": "Analyze receivables, inventory and payables using reconciled balances",
+    "path": "skills/banking-finance/working-capital-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "credit-risk-model-review",
+    "category": "banking-finance",
+    "description": "Document model assumptions, fairness and validation limitations",
+    "path": "skills/banking-finance/credit-risk-model-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "debt-collection-workflow",
+    "category": "banking-finance",
+    "description": "Design lawful notices, dispute handling and authorized escalation",
+    "path": "skills/banking-finance/debt-collection-workflow/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "escrow-account-review",
+    "category": "banking-finance",
+    "description": "Map contractual release conditions and independent approvals",
+    "path": "skills/banking-finance/escrow-account-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "payment-gateway-review",
+    "category": "banking-finance",
+    "description": "Compare official onboarding, settlement and chargeback rules",
+    "path": "skills/banking-finance/payment-gateway-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "card-chargeback-review",
+    "category": "banking-finance",
+    "description": "Organize dispute evidence against scheme deadlines",
+    "path": "skills/banking-finance/card-chargeback-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "merchant-settlement",
+    "category": "banking-finance",
+    "description": "Reconcile card settlement batches and processing fees",
+    "path": "skills/banking-finance/merchant-settlement/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "banking-sandbox-plan",
+    "category": "banking-finance",
+    "description": "Design synthetic transactions and isolated test credentials",
+    "path": "skills/banking-finance/banking-sandbox-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "iso20022-version-map",
+    "category": "banking-finance",
+    "description": "Compare supplied message versions and schema differences",
+    "path": "skills/banking-finance/iso20022-version-map/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "payment-audit-trail",
+    "category": "banking-finance",
+    "description": "Design immutable event records and independent review controls",
+    "path": "skills/banking-finance/payment-audit-trail/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "bitcoin-address-check",
+    "category": "blockchain-crypto",
+    "description": "Check address encoding and network using established libraries",
+    "path": "skills/blockchain-crypto/bitcoin-address-check/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "ethereum-address-check",
+    "category": "blockchain-crypto",
+    "description": "Check address format and checksum without asserting ownership",
+    "path": "skills/blockchain-crypto/ethereum-address-check/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "tron-address-check",
+    "category": "blockchain-crypto",
+    "description": "Validate address encoding and network using trusted libraries",
+    "path": "skills/blockchain-crypto/tron-address-check/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "solana-address-check",
+    "category": "blockchain-crypto",
+    "description": "Check public key encoding and distinguish token accounts",
+    "path": "skills/blockchain-crypto/solana-address-check/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "stablecoin-risk-review",
+    "category": "blockchain-crypto",
+    "description": "Review issuer disclosures, redemption conditions and network risk",
+    "path": "skills/blockchain-crypto/stablecoin-risk-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "token-contract-verification",
+    "category": "blockchain-crypto",
+    "description": "Compare published contract addresses with verified issuer sources",
+    "path": "skills/blockchain-crypto/token-contract-verification/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "crypto-deposit-reconciliation",
+    "category": "blockchain-crypto",
+    "description": "Match deposits by transaction ID, confirmations and amount",
+    "path": "skills/blockchain-crypto/crypto-deposit-reconciliation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "crypto-withdrawal-review",
+    "category": "blockchain-crypto",
+    "description": "Review destination network and approval prerequisites in a sandbox",
+    "path": "skills/blockchain-crypto/crypto-withdrawal-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "exchange-order-reconciliation",
+    "category": "blockchain-crypto",
+    "description": "Match orders, fills, fees and ledger movements",
+    "path": "skills/blockchain-crypto/exchange-order-reconciliation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "exchange-rate-limit-plan",
+    "category": "blockchain-crypto",
+    "description": "Design retries and request quotas using official endpoint limits",
+    "path": "skills/blockchain-crypto/exchange-rate-limit-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "exchange-webhook-review",
+    "category": "blockchain-crypto",
+    "description": "Verify webhook authentication and duplicate event handling",
+    "path": "skills/blockchain-crypto/exchange-webhook-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "custody-provider-review",
+    "category": "blockchain-crypto",
+    "description": "Compare custody controls, licensing evidence and recovery procedures",
+    "path": "skills/blockchain-crypto/custody-provider-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "hardware-wallet-policy",
+    "category": "blockchain-crypto",
+    "description": "Document custody setup, backup and independent authorization without requesting seeds",
+    "path": "skills/blockchain-crypto/hardware-wallet-policy/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "multisig-governance",
+    "category": "blockchain-crypto",
+    "description": "Design signer separation and documented approval policies",
+    "path": "skills/blockchain-crypto/multisig-governance/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "smart-contract-review",
+    "category": "blockchain-crypto",
+    "description": "Review supplied contracts for access controls and testing gaps",
+    "path": "skills/blockchain-crypto/smart-contract-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "smart-contract-test-plan",
+    "category": "blockchain-crypto",
+    "description": "Specify local or testnet unit and invariant tests",
+    "path": "skills/blockchain-crypto/smart-contract-test-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "evm-event-indexer",
+    "category": "blockchain-crypto",
+    "description": "Design event ingestion with reorg handling and deduplication",
+    "path": "skills/blockchain-crypto/evm-event-indexer/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "xrpl-payment-review",
+    "category": "blockchain-crypto",
+    "description": "Review destination tags, transaction result and ledger confirmation",
+    "path": "skills/blockchain-crypto/xrpl-payment-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "xrpl-trustline-review",
+    "category": "blockchain-crypto",
+    "description": "Review issuer and trustline configuration in testnet",
+    "path": "skills/blockchain-crypto/xrpl-trustline-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "tron-fee-estimator",
+    "category": "blockchain-crypto",
+    "description": "Estimate energy and bandwidth costs from dated network data",
+    "path": "skills/blockchain-crypto/tron-fee-estimator/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "crypto-tax-records",
+    "category": "blockchain-crypto",
+    "description": "Normalize transaction history for professional tax review",
+    "path": "skills/blockchain-crypto/crypto-tax-records/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "crypto-portfolio-report",
+    "category": "blockchain-crypto",
+    "description": "Calculate holdings, valuations and exposures from authorized data",
+    "path": "skills/blockchain-crypto/crypto-portfolio-report/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "crypto-liquidity-review",
+    "category": "blockchain-crypto",
+    "description": "Compare market depth and slippage using dated evidence",
+    "path": "skills/blockchain-crypto/crypto-liquidity-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "defi-protocol-review",
+    "category": "blockchain-crypto",
+    "description": "Review documented protocol risks and audit evidence without promising returns",
+    "path": "skills/blockchain-crypto/defi-protocol-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "onchain-proof-review",
+    "category": "blockchain-crypto",
+    "description": "Distinguish public transaction inclusion from legal ownership or settlement",
+    "path": "skills/blockchain-crypto/onchain-proof-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "wallet-risk-policy",
+    "category": "blockchain-crypto",
+    "description": "Design address allowlists, limits and independent approvals",
+    "path": "skills/blockchain-crypto/wallet-risk-policy/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "fiat-onramp-review",
+    "category": "blockchain-crypto",
+    "description": "Compare licensed providers, onboarding and settlement conditions",
+    "path": "skills/blockchain-crypto/fiat-onramp-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "fiat-offramp-review",
+    "category": "blockchain-crypto",
+    "description": "Review redemption, banking routes and fee disclosures",
+    "path": "skills/blockchain-crypto/fiat-offramp-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "travel-rule-review",
+    "category": "blockchain-crypto",
+    "description": "Document applicable transfer information requirements from official sources",
+    "path": "skills/blockchain-crypto/travel-rule-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "crypto-incident-response",
+    "category": "blockchain-crypto",
+    "description": "Plan authorized containment, reporting and evidence preservation",
+    "path": "skills/blockchain-crypto/crypto-incident-response/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "feature-film-outline",
+    "category": "cinema-production",
+    "description": "Develop act structure and turning points for a feature screenplay",
+    "path": "skills/cinema-production/feature-film-outline/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "tv-episode-outline",
+    "category": "cinema-production",
+    "description": "Develop episode beats, A and B stories and ending hooks",
+    "path": "skills/cinema-production/tv-episode-outline/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "season-story-arc",
+    "category": "cinema-production",
+    "description": "Track seasonal character changes and unresolved storylines",
+    "path": "skills/cinema-production/season-story-arc/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "series-bible",
+    "category": "cinema-production",
+    "description": "Organize premise, character rules, settings and continuity",
+    "path": "skills/cinema-production/series-bible/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "character-biography",
+    "category": "cinema-production",
+    "description": "Develop fictional character history and motivations",
+    "path": "skills/cinema-production/character-biography/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "dialogue-polish",
+    "category": "cinema-production",
+    "description": "Improve voice, subtext and pacing while preserving plot intent",
+    "path": "skills/cinema-production/dialogue-polish/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "scene-rewrite",
+    "category": "cinema-production",
+    "description": "Revise a scene against specified story objectives and constraints",
+    "path": "skills/cinema-production/scene-rewrite/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "script-coverage",
+    "category": "cinema-production",
+    "description": "Summarize screenplay strengths, risks and revision priorities",
+    "path": "skills/cinema-production/script-coverage/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "script-breakdown",
+    "category": "cinema-production",
+    "description": "Tag cast, props, costumes, locations and special requirements",
+    "path": "skills/cinema-production/script-breakdown/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "location-scouting",
+    "category": "cinema-production",
+    "description": "Compare location requirements and verified production restrictions",
+    "path": "skills/cinema-production/location-scouting/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "production-design",
+    "category": "cinema-production",
+    "description": "Define visual world, materials and period consistency",
+    "path": "skills/cinema-production/production-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "costume-continuity",
+    "category": "cinema-production",
+    "description": "Track costume states across scenes and story chronology",
+    "path": "skills/cinema-production/costume-continuity/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "prop-continuity",
+    "category": "cinema-production",
+    "description": "Track prop placement, ownership and scene changes",
+    "path": "skills/cinema-production/prop-continuity/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "camera-blocking",
+    "category": "cinema-production",
+    "description": "Plan actor positions, camera coverage and continuity",
+    "path": "skills/cinema-production/camera-blocking/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "lighting-plan",
+    "category": "cinema-production",
+    "description": "Develop scene lighting intent and equipment assumptions",
+    "path": "skills/cinema-production/lighting-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "virtual-production",
+    "category": "cinema-production",
+    "description": "Plan LED stage assets, tracking and color calibration",
+    "path": "skills/cinema-production/virtual-production/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "previsualization",
+    "category": "cinema-production",
+    "description": "Translate scene action into timed rough visual coverage",
+    "path": "skills/cinema-production/previsualization/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "animatic-planner",
+    "category": "cinema-production",
+    "description": "Organize storyboard timing, temporary audio and transitions",
+    "path": "skills/cinema-production/animatic-planner/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "action-sequence-planner",
+    "category": "cinema-production",
+    "description": "Plan fictional action coverage with professional stunt safety review",
+    "path": "skills/cinema-production/action-sequence-planner/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "stunt-safety-review",
+    "category": "cinema-production",
+    "description": "Identify production safety dependencies and qualified supervision",
+    "path": "skills/cinema-production/stunt-safety-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "crowd-scene-planner",
+    "category": "cinema-production",
+    "description": "Plan extras, blocking and continuity logistics",
+    "path": "skills/cinema-production/crowd-scene-planner/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "creature-design",
+    "category": "cinema-production",
+    "description": "Create fictional creature briefs and visual consistency checks",
+    "path": "skills/cinema-production/creature-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "film-poster-direction",
+    "category": "cinema-production",
+    "description": "Develop poster hierarchy and approved artwork references",
+    "path": "skills/cinema-production/film-poster-direction/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "trailer-edit-plan",
+    "category": "cinema-production",
+    "description": "Build trailer structure with timed beats and approved footage",
+    "path": "skills/cinema-production/trailer-edit-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "teaser-edit-plan",
+    "category": "cinema-production",
+    "description": "Design concise teaser pacing without revealing major plot points",
+    "path": "skills/cinema-production/teaser-edit-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "editorial-continuity",
+    "category": "cinema-production",
+    "description": "Check screen direction, eyelines and time continuity",
+    "path": "skills/cinema-production/editorial-continuity/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "dialogue-editing",
+    "category": "cinema-production",
+    "description": "Plan dialogue cleanup and synchronization review",
+    "path": "skills/cinema-production/dialogue-editing/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "adr-planning",
+    "category": "cinema-production",
+    "description": "Identify replacement dialogue cues and recording requirements",
+    "path": "skills/cinema-production/adr-planning/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "foley-planning",
+    "category": "cinema-production",
+    "description": "Create scene-specific Foley cue lists",
+    "path": "skills/cinema-production/foley-planning/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "film-music-supervision",
+    "category": "cinema-production",
+    "description": "Track score cues, temp music and rights clearance",
+    "path": "skills/cinema-production/film-music-supervision/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "score-brief",
+    "category": "cinema-production",
+    "description": "Specify emotional arc, instrumentation and timing for original score",
+    "path": "skills/cinema-production/score-brief/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "dcp-delivery-plan",
+    "category": "cinema-production",
+    "description": "Review applicable cinema delivery requirements with specialist verification",
+    "path": "skills/cinema-production/dcp-delivery-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "streaming-delivery-plan",
+    "category": "cinema-production",
+    "description": "Map platform-specific technical requirements from current official guidance",
+    "path": "skills/cinema-production/streaming-delivery-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "film-rights-clearance",
+    "category": "cinema-production",
+    "description": "Track music, footage, talent and location permission requirements",
+    "path": "skills/cinema-production/film-rights-clearance/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "festival-submission",
+    "category": "cinema-production",
+    "description": "Track verified eligibility, deadlines and submission materials",
+    "path": "skills/cinema-production/festival-submission/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "film-financing-model",
+    "category": "cinema-production",
+    "description": "Model funding sources, costs and recoupment assumptions",
+    "path": "skills/cinema-production/film-financing-model/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "film-marketing-plan",
+    "category": "cinema-production",
+    "description": "Plan audience positioning and approved promotional assets",
+    "path": "skills/cinema-production/film-marketing-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "casting-continuity",
+    "category": "cinema-production",
+    "description": "Track approved role appearance and casting decisions",
+    "path": "skills/cinema-production/casting-continuity/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "daily-production-report",
+    "category": "cinema-production",
+    "description": "Summarize completed scenes, delays and production risks",
+    "path": "skills/cinema-production/daily-production-report/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "writers-room-review",
+    "category": "cinema-production",
+    "description": "Compare episode outlines, continuity and open decisions",
+    "path": "skills/cinema-production/writers-room-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "track-metadata-review",
+    "category": "music-production",
+    "description": "Verify title, contributors, release metadata and version naming",
+    "path": "skills/music-production/track-metadata-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "album-sequencing",
+    "category": "music-production",
+    "description": "Arrange tracks by intended energy and thematic progression",
+    "path": "skills/music-production/album-sequencing/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "ep-release-plan",
+    "category": "music-production",
+    "description": "Build release timeline and asset checklist for an EP",
+    "path": "skills/music-production/ep-release-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "single-release-plan",
+    "category": "music-production",
+    "description": "Plan distribution, artwork, credits and promotion for a single",
+    "path": "skills/music-production/single-release-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "dj-set-planner",
+    "category": "music-production",
+    "description": "Build a set sequence from verified tempo and harmonic metadata",
+    "path": "skills/music-production/dj-set-planner/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "dj-booking-workflow",
+    "category": "music-production",
+    "description": "Collect event requirements and prepare booking terms",
+    "path": "skills/music-production/dj-booking-workflow/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "dj-technical-rider",
+    "category": "music-production",
+    "description": "Specify sound system, booth, inputs and monitoring requirements",
+    "path": "skills/music-production/dj-technical-rider/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "artist-biography",
+    "category": "music-production",
+    "description": "Write a fact-checked artist biography from supplied materials",
+    "path": "skills/music-production/artist-biography/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "artist-website-review",
+    "category": "music-production",
+    "description": "Check media playback, downloads, mobile layout and accessibility",
+    "path": "skills/music-production/artist-website-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "album-art-consistency",
+    "category": "music-production",
+    "description": "Track artist appearance, typography and artwork series consistency",
+    "path": "skills/music-production/album-art-consistency/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "music-video-shotlist",
+    "category": "music-production",
+    "description": "Create shots aligned to track sections and performance cues",
+    "path": "skills/music-production/music-video-shotlist/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "lyric-video-plan",
+    "category": "music-production",
+    "description": "Map authorized lyric text to timed visual elements",
+    "path": "skills/music-production/lyric-video-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "audio-format-review",
+    "category": "music-production",
+    "description": "Check sample rate, bit depth and delivery codec requirements",
+    "path": "skills/music-production/audio-format-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "audio-loudness-review",
+    "category": "music-production",
+    "description": "Compare measured loudness and peak values against delivery targets",
+    "path": "skills/music-production/audio-loudness-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "stem-delivery-review",
+    "category": "music-production",
+    "description": "Check stem naming, alignment and completeness",
+    "path": "skills/music-production/stem-delivery-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "mix-feedback",
+    "category": "music-production",
+    "description": "Organize measured and subjective mix observations without inventing listening results",
+    "path": "skills/music-production/mix-feedback/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "distribution-metadata",
+    "category": "music-production",
+    "description": "Review distributor metadata and identifier requirements",
+    "path": "skills/music-production/distribution-metadata/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "isrc-recordkeeping",
+    "category": "music-production",
+    "description": "Track assigned recording identifiers without fabricating codes",
+    "path": "skills/music-production/isrc-recordkeeping/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "music-royalty-reconciliation",
+    "category": "music-production",
+    "description": "Reconcile authorized statements and recording-level royalties",
+    "path": "skills/music-production/music-royalty-reconciliation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "music-publishing-review",
+    "category": "music-production",
+    "description": "Track composition credits, splits and registration evidence",
+    "path": "skills/music-production/music-publishing-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "radio-submission-tracker",
+    "category": "music-production",
+    "description": "Track verified station submissions and responses",
+    "path": "skills/music-production/radio-submission-tracker/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "label-outreach",
+    "category": "music-production",
+    "description": "Draft tailored pitches to verified label contacts",
+    "path": "skills/music-production/label-outreach/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "playlist-pitch",
+    "category": "music-production",
+    "description": "Prepare accurate track descriptions and genre positioning",
+    "path": "skills/music-production/playlist-pitch/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "concert-promotion",
+    "category": "music-production",
+    "description": "Plan event assets, audience channels and approved calls to action",
+    "path": "skills/music-production/concert-promotion/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "music-licensing-brief",
+    "category": "music-production",
+    "description": "Document intended use, territory, term and rights prerequisites",
+    "path": "skills/music-production/music-licensing-brief/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "inbound-call-routing",
+    "category": "ai-agents",
+    "description": "Map caller intents to approved queues and escalation paths",
+    "path": "skills/ai-agents/inbound-call-routing/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "outbound-call-policy",
+    "category": "ai-agents",
+    "description": "Design consent-aware calling workflows and opt-out handling",
+    "path": "skills/ai-agents/outbound-call-policy/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "voice-prompt-review",
+    "category": "ai-agents",
+    "description": "Check agent prompts for clarity, grounding and safe fallbacks",
+    "path": "skills/ai-agents/voice-prompt-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "voice-agent-latency",
+    "category": "ai-agents",
+    "description": "Identify latency measurement points and optimization tradeoffs",
+    "path": "skills/ai-agents/voice-agent-latency/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "voice-agent-transcript-review",
+    "category": "ai-agents",
+    "description": "Evaluate authorized transcripts against behavior criteria",
+    "path": "skills/ai-agents/voice-agent-transcript-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "voice-agent-multilingual",
+    "category": "ai-agents",
+    "description": "Define language detection, switching and fallback behavior",
+    "path": "skills/ai-agents/voice-agent-multilingual/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "retell-integration-plan",
+    "category": "ai-agents",
+    "description": "Map official voice platform interfaces and test dependencies",
+    "path": "skills/ai-agents/retell-integration-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "elevenlabs-agent-plan",
+    "category": "ai-agents",
+    "description": "Design voice agent behavior, tools and evaluation cases",
+    "path": "skills/ai-agents/elevenlabs-agent-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "twilio-voice-plan",
+    "category": "ai-agents",
+    "description": "Map approved telephony routing, consent and test calls",
+    "path": "skills/ai-agents/twilio-voice-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "sip-trunk-review",
+    "category": "ai-agents",
+    "description": "Document authorized SIP configuration and interoperability checks",
+    "path": "skills/ai-agents/sip-trunk-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "call-recording-policy",
+    "category": "ai-agents",
+    "description": "Review applicable consent and retention requirements",
+    "path": "skills/ai-agents/call-recording-policy/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "appointment-reminder-design",
+    "category": "ai-agents",
+    "description": "Plan opt-in reminders and cancellation handling",
+    "path": "skills/ai-agents/appointment-reminder-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "lead-qualification",
+    "category": "ai-agents",
+    "description": "Collect approved qualification fields and uncertainty indicators",
+    "path": "skills/ai-agents/lead-qualification/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "product-recommendation-agent",
+    "category": "ai-agents",
+    "description": "Recommend from verified catalog and stock records",
+    "path": "skills/ai-agents/product-recommendation-agent/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "order-status-agent",
+    "category": "ai-agents",
+    "description": "Retrieve authorized order data and avoid unverified status claims",
+    "path": "skills/ai-agents/order-status-agent/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "refund-support-agent",
+    "category": "ai-agents",
+    "description": "Explain approved refund policy and escalate exceptions",
+    "path": "skills/ai-agents/refund-support-agent/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "delivery-scheduling-agent",
+    "category": "ai-agents",
+    "description": "Check authorized delivery availability before confirmation",
+    "path": "skills/ai-agents/delivery-scheduling-agent/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "agent-tool-contract",
+    "category": "ai-agents",
+    "description": "Define input and output schema, permissions and error handling",
+    "path": "skills/ai-agents/agent-tool-contract/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "agent-prompt-injection-review",
+    "category": "ai-agents",
+    "description": "Test untrusted input handling and instruction boundaries",
+    "path": "skills/ai-agents/agent-prompt-injection-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "agent-fallback-design",
+    "category": "ai-agents",
+    "description": "Define tool failure, ambiguity and human escalation paths",
+    "path": "skills/ai-agents/agent-fallback-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "agent-regression-suite",
+    "category": "ai-agents",
+    "description": "Create repeatable conversation and tool-call test cases",
+    "path": "skills/ai-agents/agent-regression-suite/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "agent-cost-monitor",
+    "category": "ai-agents",
+    "description": "Estimate and measure usage costs with dated rates",
+    "path": "skills/ai-agents/agent-cost-monitor/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "agent-knowledge-refresh",
+    "category": "ai-agents",
+    "description": "Define source freshness and approval procedures",
+    "path": "skills/ai-agents/agent-knowledge-refresh/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "agent-handoff-design",
+    "category": "ai-agents",
+    "description": "Preserve necessary context while minimizing personal data",
+    "path": "skills/ai-agents/agent-handoff-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "agent-observability",
+    "category": "ai-agents",
+    "description": "Define trace identifiers, error metrics and redacted logs",
+    "path": "skills/ai-agents/agent-observability/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "nextjs-architecture",
+    "category": "software-development",
+    "description": "Plan app boundaries, rendering, routing and testing against official docs",
+    "path": "skills/software-development/nextjs-architecture/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "react-component-review",
+    "category": "software-development",
+    "description": "Check component state, accessibility and rendering behavior",
+    "path": "skills/software-development/react-component-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "tailwind-design-system",
+    "category": "software-development",
+    "description": "Define reusable design tokens and responsive utility patterns",
+    "path": "skills/software-development/tailwind-design-system/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "nodejs-service-review",
+    "category": "software-development",
+    "description": "Check async handling, resource cleanup and input validation",
+    "path": "skills/software-development/nodejs-service-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "fastapi-service-design",
+    "category": "software-development",
+    "description": "Define typed endpoints, validation and test requirements",
+    "path": "skills/software-development/fastapi-service-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "django-architecture",
+    "category": "software-development",
+    "description": "Plan models, views, permissions and migration tests",
+    "path": "skills/software-development/django-architecture/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "postgresql-query-review",
+    "category": "software-development",
+    "description": "Review query plans, indexes and transaction correctness",
+    "path": "skills/software-development/postgresql-query-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "sql-migration-review",
+    "category": "software-development",
+    "description": "Plan safe schema migrations, rollback and data integrity tests",
+    "path": "skills/software-development/sql-migration-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "redis-cache-design",
+    "category": "software-development",
+    "description": "Specify key lifecycle, invalidation and failure behavior",
+    "path": "skills/software-development/redis-cache-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "queue-worker-design",
+    "category": "software-development",
+    "description": "Define retries, idempotency and dead-letter queues",
+    "path": "skills/software-development/queue-worker-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "rest-api-design",
+    "category": "software-development",
+    "description": "Specify resource contracts, status codes and authentication",
+    "path": "skills/software-development/rest-api-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "graphql-schema-review",
+    "category": "software-development",
+    "description": "Review schema boundaries, authorization and query complexity",
+    "path": "skills/software-development/graphql-schema-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "oauth-integration",
+    "category": "software-development",
+    "description": "Map official authorization flows and token lifecycle",
+    "path": "skills/software-development/oauth-integration/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "oidc-authentication",
+    "category": "software-development",
+    "description": "Review identity claims, issuer and audience validation",
+    "path": "skills/software-development/oidc-authentication/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "jwt-validation",
+    "category": "software-development",
+    "description": "Check signature, expiry, issuer and audience using trusted libraries",
+    "path": "skills/software-development/jwt-validation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "role-based-access",
+    "category": "software-development",
+    "description": "Design roles and permissions with deny-by-default tests",
+    "path": "skills/software-development/role-based-access/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "multi-tenant-architecture",
+    "category": "software-development",
+    "description": "Define tenant isolation, quotas and authorization boundaries",
+    "path": "skills/software-development/multi-tenant-architecture/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "file-upload-design",
+    "category": "software-development",
+    "description": "Plan type validation, size limits, malware scanning and storage",
+    "path": "skills/software-development/file-upload-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "object-storage-design",
+    "category": "software-development",
+    "description": "Specify access policies, lifecycle and signed URL use",
+    "path": "skills/software-development/object-storage-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "websocket-service",
+    "category": "software-development",
+    "description": "Design connection lifecycle, authentication and backpressure",
+    "path": "skills/software-development/websocket-service/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "mobile-app-planning",
+    "category": "software-development",
+    "description": "Define user journeys, permissions and platform test coverage",
+    "path": "skills/software-development/mobile-app-planning/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "android-release-review",
+    "category": "software-development",
+    "description": "Check build signing and current store submission requirements",
+    "path": "skills/software-development/android-release-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "ios-release-review",
+    "category": "software-development",
+    "description": "Check signing, entitlements and current store submission requirements",
+    "path": "skills/software-development/ios-release-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "pwa-review",
+    "category": "software-development",
+    "description": "Assess offline behavior, manifests and caching risks",
+    "path": "skills/software-development/pwa-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "website-performance",
+    "category": "software-development",
+    "description": "Measure loading metrics and prioritize verified bottlenecks",
+    "path": "skills/software-development/website-performance/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "frontend-test-plan",
+    "category": "software-development",
+    "description": "Define component, integration and user journey tests",
+    "path": "skills/software-development/frontend-test-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "backend-test-plan",
+    "category": "software-development",
+    "description": "Define unit, contract, integration and failure-path tests",
+    "path": "skills/software-development/backend-test-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "api-contract-testing",
+    "category": "software-development",
+    "description": "Verify documented request and response compatibility",
+    "path": "skills/software-development/api-contract-testing/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "database-backup-plan",
+    "category": "software-development",
+    "description": "Define backup frequency, restore testing and recovery objectives",
+    "path": "skills/software-development/database-backup-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "disaster-recovery",
+    "category": "software-development",
+    "description": "Document service dependencies and recovery exercises",
+    "path": "skills/software-development/disaster-recovery/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "docker-container-review",
+    "category": "software-development",
+    "description": "Review base image, privileges, secrets and reproducibility",
+    "path": "skills/software-development/docker-container-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "kubernetes-deployment",
+    "category": "software-development",
+    "description": "Design resource limits, probes, rollout and network policies",
+    "path": "skills/software-development/kubernetes-deployment/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "terraform-review",
+    "category": "software-development",
+    "description": "Review infrastructure changes, state security and plan output",
+    "path": "skills/software-development/terraform-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vercel-deployment",
+    "category": "software-development",
+    "description": "Plan environment variables, previews and rollback using official docs",
+    "path": "skills/software-development/vercel-deployment/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "cloudflare-configuration",
+    "category": "software-development",
+    "description": "Review DNS, caching and access controls",
+    "path": "skills/software-development/cloudflare-configuration/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "domain-dns-review",
+    "category": "software-development",
+    "description": "Check DNS records, ownership verification and propagation",
+    "path": "skills/software-development/domain-dns-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "email-deliverability",
+    "category": "software-development",
+    "description": "Review SPF, DKIM, DMARC and authorized sending practices",
+    "path": "skills/software-development/email-deliverability/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "payment-checkout-ui",
+    "category": "software-development",
+    "description": "Design accessible checkout and verified payment status display",
+    "path": "skills/software-development/payment-checkout-ui/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "ecommerce-catalog-review",
+    "category": "software-development",
+    "description": "Check product metadata, pricing and availability consistency",
+    "path": "skills/software-development/ecommerce-catalog-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "search-index-design",
+    "category": "software-development",
+    "description": "Plan indexing, ranking and update consistency",
+    "path": "skills/software-development/search-index-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "data-export-design",
+    "category": "software-development",
+    "description": "Define export formats, permissions and data minimization",
+    "path": "skills/software-development/data-export-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "localization-architecture",
+    "category": "software-development",
+    "description": "Plan translation keys, pluralization and locale testing",
+    "path": "skills/software-development/localization-architecture/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "logging-design",
+    "category": "software-development",
+    "description": "Design structured logs with privacy and retention controls",
+    "path": "skills/software-development/logging-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "feature-flag-plan",
+    "category": "software-development",
+    "description": "Define rollout rules, fallback and cleanup",
+    "path": "skills/software-development/feature-flag-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "release-checklist",
+    "category": "software-development",
+    "description": "Create deployment verification and rollback checklist",
+    "path": "skills/software-development/release-checklist/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "tls-configuration-review",
+    "category": "cybersecurity",
+    "description": "Assess protocol versions, certificate lifecycle and hostname verification",
+    "path": "skills/cybersecurity/tls-configuration-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "pki-lifecycle",
+    "category": "cybersecurity",
+    "description": "Plan issuance, renewal, revocation and key custody",
+    "path": "skills/cybersecurity/pki-lifecycle/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "api-key-rotation",
+    "category": "cybersecurity",
+    "description": "Design scoped credential rotation and rollback without exposing secrets",
+    "path": "skills/cybersecurity/api-key-rotation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "password-policy-review",
+    "category": "cybersecurity",
+    "description": "Compare authentication controls with current official guidance",
+    "path": "skills/cybersecurity/password-policy-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "mfa-rollout",
+    "category": "cybersecurity",
+    "description": "Plan enrollment, recovery and phishing-resistant options",
+    "path": "skills/cybersecurity/mfa-rollout/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "access-review",
+    "category": "cybersecurity",
+    "description": "Review authorized account permissions and separation of duties",
+    "path": "skills/cybersecurity/access-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "cloud-security-review",
+    "category": "cybersecurity",
+    "description": "Review resource exposure, identity and logging using approved access",
+    "path": "skills/cybersecurity/cloud-security-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "container-security",
+    "category": "cybersecurity",
+    "description": "Review image provenance, privileges and vulnerability reports",
+    "path": "skills/cybersecurity/container-security/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "supply-chain-security",
+    "category": "cybersecurity",
+    "description": "Check dependency provenance, lockfiles and release controls",
+    "path": "skills/cybersecurity/supply-chain-security/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "sbom-review",
+    "category": "cybersecurity",
+    "description": "Review software bill of materials completeness and component risks",
+    "path": "skills/cybersecurity/sbom-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "secure-code-review",
+    "category": "cybersecurity",
+    "description": "Identify authorized code vulnerabilities and remediation tests",
+    "path": "skills/cybersecurity/secure-code-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "threat-modeling",
+    "category": "cybersecurity",
+    "description": "Map assets, trust boundaries and abuse cases",
+    "path": "skills/cybersecurity/threat-modeling/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "data-classification",
+    "category": "cybersecurity",
+    "description": "Define sensitivity labels and handling rules",
+    "path": "skills/cybersecurity/data-classification/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "data-retention-policy",
+    "category": "cybersecurity",
+    "description": "Review purpose, retention and deletion requirements",
+    "path": "skills/cybersecurity/data-retention-policy/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "privacy-impact-review",
+    "category": "cybersecurity",
+    "description": "Document data processing risks and mitigation for professional review",
+    "path": "skills/cybersecurity/privacy-impact-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "webhook-security",
+    "category": "cybersecurity",
+    "description": "Review signature validation, replay defense and request bounds",
+    "path": "skills/cybersecurity/webhook-security/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "network-segmentation",
+    "category": "cybersecurity",
+    "description": "Plan authorized network boundaries and least-privilege connectivity",
+    "path": "skills/cybersecurity/network-segmentation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "firewall-rule-review",
+    "category": "cybersecurity",
+    "description": "Review approved rules for excessive exposure and change control",
+    "path": "skills/cybersecurity/firewall-rule-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "security-log-review",
+    "category": "cybersecurity",
+    "description": "Summarize authorized security logs and evidence gaps",
+    "path": "skills/cybersecurity/security-log-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "backup-security",
+    "category": "cybersecurity",
+    "description": "Review encryption, access, immutability and restore verification",
+    "path": "skills/cybersecurity/backup-security/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "ransomware-preparedness",
+    "category": "cybersecurity",
+    "description": "Plan defensive isolation, backups and incident communications",
+    "path": "skills/cybersecurity/ransomware-preparedness/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "phishing-awareness",
+    "category": "cybersecurity",
+    "description": "Create defensive training and reporting procedures",
+    "path": "skills/cybersecurity/phishing-awareness/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vulnerability-triage",
+    "category": "cybersecurity",
+    "description": "Prioritize authorized findings by exposure and remediation evidence",
+    "path": "skills/cybersecurity/vulnerability-triage/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "penetration-test-scope",
+    "category": "cybersecurity",
+    "description": "Define written authorization, scope and safe testing boundaries",
+    "path": "skills/cybersecurity/penetration-test-scope/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "security-policy-review",
+    "category": "cybersecurity",
+    "description": "Compare organizational security controls with stated requirements",
+    "path": "skills/cybersecurity/security-policy-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "n8n-error-handler",
+    "category": "automation",
+    "description": "Design error workflows, retries and redacted notifications",
+    "path": "skills/automation/n8n-error-handler/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "n8n-credential-plan",
+    "category": "automation",
+    "description": "Map credential types and least-privilege scopes",
+    "path": "skills/automation/n8n-credential-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "n8n-webhook-workflow",
+    "category": "automation",
+    "description": "Design authenticated triggers and idempotent processing",
+    "path": "skills/automation/n8n-webhook-workflow/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "n8n-schedule-workflow",
+    "category": "automation",
+    "description": "Plan time zones, cadence and duplicate execution protection",
+    "path": "skills/automation/n8n-schedule-workflow/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "n8n-approval-workflow",
+    "category": "automation",
+    "description": "Insert human review before consequential external actions",
+    "path": "skills/automation/n8n-approval-workflow/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "n8n-subworkflow-design",
+    "category": "automation",
+    "description": "Define reusable workflow inputs, outputs and error contracts",
+    "path": "skills/automation/n8n-subworkflow-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "mcp-tool-discovery",
+    "category": "automation",
+    "description": "Inventory available tools and document permission requirements",
+    "path": "skills/automation/mcp-tool-discovery/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "mcp-resource-design",
+    "category": "automation",
+    "description": "Define read-only resource identifiers and access checks",
+    "path": "skills/automation/mcp-resource-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "mcp-prompt-design",
+    "category": "automation",
+    "description": "Create reusable prompts with explicit input contracts",
+    "path": "skills/automation/mcp-prompt-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "mcp-authentication-review",
+    "category": "automation",
+    "description": "Review supported authentication and scope handling",
+    "path": "skills/automation/mcp-authentication-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "mcp-server-test-plan",
+    "category": "automation",
+    "description": "Test tool schemas, failures and permission boundaries",
+    "path": "skills/automation/mcp-server-test-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "github-actions-security",
+    "category": "automation",
+    "description": "Review workflow permissions and untrusted input handling",
+    "path": "skills/automation/github-actions-security/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "github-release-workflow",
+    "category": "automation",
+    "description": "Plan versioning, checksums and release artifacts",
+    "path": "skills/automation/github-release-workflow/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "git-branch-policy",
+    "category": "automation",
+    "description": "Define review requirements and safe merge practices",
+    "path": "skills/automation/git-branch-policy/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "automation-cost-review",
+    "category": "automation",
+    "description": "Estimate execution and API usage from documented assumptions",
+    "path": "skills/automation/automation-cost-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "email-workflow-design",
+    "category": "automation",
+    "description": "Plan consent, draft review and delivery error handling",
+    "path": "skills/automation/email-workflow-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "calendar-workflow-design",
+    "category": "automation",
+    "description": "Check availability and confirmation states",
+    "path": "skills/automation/calendar-workflow-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "spreadsheet-automation",
+    "category": "automation",
+    "description": "Define range boundaries, validation and formula preservation",
+    "path": "skills/automation/spreadsheet-automation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "document-generation",
+    "category": "automation",
+    "description": "Map approved structured inputs to templates and review",
+    "path": "skills/automation/document-generation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "pdf-processing-plan",
+    "category": "automation",
+    "description": "Design extraction and page verification with provenance",
+    "path": "skills/automation/pdf-processing-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "ocr-review",
+    "category": "automation",
+    "description": "Flag uncertain extracted fields for human verification",
+    "path": "skills/automation/ocr-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "file-ingestion-pipeline",
+    "category": "automation",
+    "description": "Check file metadata, deduplication and integrity",
+    "path": "skills/automation/file-ingestion-pipeline/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "etl-reconciliation",
+    "category": "automation",
+    "description": "Compare source and target counts and control totals",
+    "path": "skills/automation/etl-reconciliation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "event-driven-workflow",
+    "category": "automation",
+    "description": "Define event schema, delivery guarantees and replay behavior",
+    "path": "skills/automation/event-driven-workflow/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "workflow-version-control",
+    "category": "automation",
+    "description": "Track exports, versions and regression tests",
+    "path": "skills/automation/workflow-version-control/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "keyword-research",
+    "category": "marketing-seo",
+    "description": "Map verified query evidence to content priorities",
+    "path": "skills/marketing-seo/keyword-research/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "local-seo-review",
+    "category": "marketing-seo",
+    "description": "Check business listings and consistent authorized information",
+    "path": "skills/marketing-seo/local-seo-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "international-seo",
+    "category": "marketing-seo",
+    "description": "Review locale URLs, hreflang and translation coverage",
+    "path": "skills/marketing-seo/international-seo/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "ecommerce-seo",
+    "category": "marketing-seo",
+    "description": "Review catalog indexability, product markup and duplicate pages",
+    "path": "skills/marketing-seo/ecommerce-seo/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "image-seo",
+    "category": "marketing-seo",
+    "description": "Review alt text, dimensions and delivery performance",
+    "path": "skills/marketing-seo/image-seo/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "video-seo",
+    "category": "marketing-seo",
+    "description": "Review video metadata, captions and discoverability",
+    "path": "skills/marketing-seo/video-seo/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "seo-migration-plan",
+    "category": "marketing-seo",
+    "description": "Map old URLs, redirects and monitoring checks",
+    "path": "skills/marketing-seo/seo-migration-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "content-audit",
+    "category": "marketing-seo",
+    "description": "Review existing pages for accuracy, duplication and gaps",
+    "path": "skills/marketing-seo/content-audit/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "editorial-calendar",
+    "category": "marketing-seo",
+    "description": "Schedule approved content with owners and review dates",
+    "path": "skills/marketing-seo/editorial-calendar/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "brand-voice-guide",
+    "category": "marketing-seo",
+    "description": "Define tone and examples from approved brand materials",
+    "path": "skills/marketing-seo/brand-voice-guide/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "landing-page-review",
+    "category": "marketing-seo",
+    "description": "Evaluate message clarity, accessibility and conversion friction",
+    "path": "skills/marketing-seo/landing-page-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "email-campaign-plan",
+    "category": "marketing-seo",
+    "description": "Design consent-aware email sequences and measurement",
+    "path": "skills/marketing-seo/email-campaign-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "social-content-plan",
+    "category": "marketing-seo",
+    "description": "Build platform-specific approved content calendar",
+    "path": "skills/marketing-seo/social-content-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "paid-search-review",
+    "category": "marketing-seo",
+    "description": "Review campaign structure and measured performance",
+    "path": "skills/marketing-seo/paid-search-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "analytics-event-plan",
+    "category": "marketing-seo",
+    "description": "Define meaningful event taxonomy and privacy controls",
+    "path": "skills/marketing-seo/analytics-event-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "conversion-funnel-review",
+    "category": "marketing-seo",
+    "description": "Analyze observed funnel data and attribution limitations",
+    "path": "skills/marketing-seo/conversion-funnel-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "aeo-content-review",
+    "category": "marketing-seo",
+    "description": "Improve direct answers, citations and factual structure",
+    "path": "skills/marketing-seo/aeo-content-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "geo-content-review",
+    "category": "marketing-seo",
+    "description": "Improve clear entity descriptions and verifiable evidence",
+    "path": "skills/marketing-seo/geo-content-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "reputation-monitoring-plan",
+    "category": "marketing-seo",
+    "description": "Define lawful monitoring of public brand references",
+    "path": "skills/marketing-seo/reputation-monitoring-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "marketing-localization",
+    "category": "marketing-seo",
+    "description": "Adapt approved messaging to language and locale constraints",
+    "path": "skills/marketing-seo/marketing-localization/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "business-plan-review",
+    "category": "business-management",
+    "description": "Review assumptions, market evidence and operating model",
+    "path": "skills/business-management/business-plan-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "financial-model-review",
+    "category": "business-management",
+    "description": "Check formulas, scenarios and source consistency",
+    "path": "skills/business-management/financial-model-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "budget-variance-analysis",
+    "category": "business-management",
+    "description": "Compare actuals against approved budget and explain exceptions",
+    "path": "skills/business-management/budget-variance-analysis/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "cash-management-policy",
+    "category": "business-management",
+    "description": "Define cash controls, approval thresholds and reconciliations",
+    "path": "skills/business-management/cash-management-policy/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "accounts-payable-review",
+    "category": "business-management",
+    "description": "Match invoices, purchase orders and receipts",
+    "path": "skills/business-management/accounts-payable-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "accounts-receivable-review",
+    "category": "business-management",
+    "description": "Analyze outstanding invoices, aging and disputes",
+    "path": "skills/business-management/accounts-receivable-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "invoice-validation",
+    "category": "business-management",
+    "description": "Check invoice fields, tax assumptions and duplicate risks",
+    "path": "skills/business-management/invoice-validation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "expense-policy-review",
+    "category": "business-management",
+    "description": "Review approval, documentation and reimbursement rules",
+    "path": "skills/business-management/expense-policy-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "supplier-onboarding",
+    "category": "business-management",
+    "description": "Collect authorized supplier evidence and compliance prerequisites",
+    "path": "skills/business-management/supplier-onboarding/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "contract-review-summary",
+    "category": "business-management",
+    "description": "Summarize supplied terms and flag issues for legal review",
+    "path": "skills/business-management/contract-review-summary/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vendor-risk-review",
+    "category": "business-management",
+    "description": "Assess supplier dependency, security and continuity evidence",
+    "path": "skills/business-management/vendor-risk-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "rfp-generator",
+    "category": "business-management",
+    "description": "Draft evaluation criteria and supplier response requirements",
+    "path": "skills/business-management/rfp-generator/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "project-risk-register",
+    "category": "business-management",
+    "description": "Record risks, owners, mitigation and review dates",
+    "path": "skills/business-management/project-risk-register/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "project-delivery-plan",
+    "category": "business-management",
+    "description": "Map milestones, dependencies and acceptance criteria",
+    "path": "skills/business-management/project-delivery-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "meeting-minutes",
+    "category": "business-management",
+    "description": "Summarize supplied notes, decisions and assigned actions",
+    "path": "skills/business-management/meeting-minutes/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "executive-dashboard",
+    "category": "business-management",
+    "description": "Define metrics, sources and update cadence",
+    "path": "skills/business-management/executive-dashboard/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "crm-data-quality",
+    "category": "business-management",
+    "description": "Review duplicate contacts and data completeness",
+    "path": "skills/business-management/crm-data-quality/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "sales-pipeline-review",
+    "category": "business-management",
+    "description": "Analyze opportunity stages and evidenced forecasts",
+    "path": "skills/business-management/sales-pipeline-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "customer-segmentation",
+    "category": "business-management",
+    "description": "Group authorized business data using transparent criteria",
+    "path": "skills/business-management/customer-segmentation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "customer-feedback-review",
+    "category": "business-management",
+    "description": "Summarize genuine feedback and unresolved issues",
+    "path": "skills/business-management/customer-feedback-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "warehouse-operations",
+    "category": "business-management",
+    "description": "Map stock receiving, picking and reconciliation procedures",
+    "path": "skills/business-management/warehouse-operations/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "delivery-route-planning",
+    "category": "business-management",
+    "description": "Plan routes using verified constraints and travel data",
+    "path": "skills/business-management/delivery-route-planning/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "business-continuity",
+    "category": "business-management",
+    "description": "Define critical processes and recovery dependencies",
+    "path": "skills/business-management/business-continuity/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "insurance-claims-review",
+    "category": "business-management",
+    "description": "Organize genuine claim records and policy requirements",
+    "path": "skills/business-management/insurance-claims-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "travel-expense-review",
+    "category": "business-management",
+    "description": "Check documented expenses against policy",
+    "path": "skills/business-management/travel-expense-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "hotel-procurement",
+    "category": "business-management",
+    "description": "Compare verified group accommodation terms",
+    "path": "skills/business-management/hotel-procurement/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "market-entry-review",
+    "category": "business-management",
+    "description": "Compare jurisdictions using dated market and regulatory evidence",
+    "path": "skills/business-management/market-entry-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "investment-scenario-review",
+    "category": "business-management",
+    "description": "Model illustrative return scenarios and disclose uncertainty",
+    "path": "skills/business-management/investment-scenario-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "tax-planning-research",
+    "category": "business-management",
+    "description": "Summarize official rules for qualified adviser review",
+    "path": "skills/business-management/tax-planning-research/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "company-formation-research",
+    "category": "business-management",
+    "description": "Compare official registration requirements and costs",
+    "path": "skills/business-management/company-formation-research/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "electric-powertrain-concept",
+    "category": "automotive-engineering",
+    "description": "Compare motor, inverter and battery packaging assumptions",
+    "path": "skills/automotive-engineering/electric-powertrain-concept/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "hybrid-powertrain-concept",
+    "category": "automotive-engineering",
+    "description": "Compare architecture tradeoffs and engineering validation needs",
+    "path": "skills/automotive-engineering/hybrid-powertrain-concept/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "battery-pack-concept",
+    "category": "automotive-engineering",
+    "description": "Review capacity, thermal and safety requirements at concept level",
+    "path": "skills/automotive-engineering/battery-pack-concept/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vehicle-thermal-management",
+    "category": "automotive-engineering",
+    "description": "Map cooling loads and validation requirements",
+    "path": "skills/automotive-engineering/vehicle-thermal-management/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vehicle-aerodynamics",
+    "category": "automotive-engineering",
+    "description": "Define drag and downforce hypotheses and simulation checks",
+    "path": "skills/automotive-engineering/vehicle-aerodynamics/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vehicle-suspension-concept",
+    "category": "automotive-engineering",
+    "description": "Compare geometry objectives and test requirements",
+    "path": "skills/automotive-engineering/vehicle-suspension-concept/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vehicle-braking-concept",
+    "category": "automotive-engineering",
+    "description": "Document braking performance targets and safety validation",
+    "path": "skills/automotive-engineering/vehicle-braking-concept/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vehicle-interior-design",
+    "category": "automotive-engineering",
+    "description": "Review ergonomics, controls and realistic component placement",
+    "path": "skills/automotive-engineering/vehicle-interior-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vehicle-exterior-design",
+    "category": "automotive-engineering",
+    "description": "Develop concept proportions and consistent visual references",
+    "path": "skills/automotive-engineering/vehicle-exterior-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vehicle-materials-review",
+    "category": "automotive-engineering",
+    "description": "Compare material properties, manufacturing and cost assumptions",
+    "path": "skills/automotive-engineering/vehicle-materials-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vehicle-manufacturing-plan",
+    "category": "automotive-engineering",
+    "description": "Map prototype and production process dependencies",
+    "path": "skills/automotive-engineering/vehicle-manufacturing-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vehicle-supplier-research",
+    "category": "automotive-engineering",
+    "description": "Compare verified supplier capabilities and qualification needs",
+    "path": "skills/automotive-engineering/vehicle-supplier-research/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vehicle-homologation-research",
+    "category": "automotive-engineering",
+    "description": "Summarize current official approval requirements",
+    "path": "skills/automotive-engineering/vehicle-homologation-research/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "maglev-track-concept",
+    "category": "automotive-engineering",
+    "description": "Map alignment, guideway and engineering validation needs",
+    "path": "skills/automotive-engineering/maglev-track-concept/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "maglev-power-budget",
+    "category": "automotive-engineering",
+    "description": "Model indicative loads and energy assumptions with units",
+    "path": "skills/automotive-engineering/maglev-power-budget/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "maglev-cryogenic-concept",
+    "category": "automotive-engineering",
+    "description": "Review cooling requirements and specialist safety dependencies",
+    "path": "skills/automotive-engineering/maglev-cryogenic-concept/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "motorsport-team-budget",
+    "category": "automotive-engineering",
+    "description": "Model staffing, equipment, travel and contingency assumptions",
+    "path": "skills/automotive-engineering/motorsport-team-budget/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "race-vehicle-telemetry",
+    "category": "automotive-engineering",
+    "description": "Define sensor data, units and analysis checks",
+    "path": "skills/automotive-engineering/race-vehicle-telemetry/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "vehicle-simulation-review",
+    "category": "automotive-engineering",
+    "description": "Review model assumptions, boundary conditions and validation",
+    "path": "skills/automotive-engineering/vehicle-simulation-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "automotive-quality-plan",
+    "category": "automotive-engineering",
+    "description": "Define inspection checkpoints and traceability requirements",
+    "path": "skills/automotive-engineering/automotive-quality-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "humanitarian-needs-assessment",
+    "category": "humanitarian",
+    "description": "Organize verified local needs and evidence limitations",
+    "path": "skills/humanitarian/humanitarian-needs-assessment/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "beneficiary-privacy-review",
+    "category": "humanitarian",
+    "description": "Minimize personal data and obtain appropriate publication permissions",
+    "path": "skills/humanitarian/beneficiary-privacy-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "aid-project-budget",
+    "category": "humanitarian",
+    "description": "Map approved expenditure categories and reporting controls",
+    "path": "skills/humanitarian/aid-project-budget/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "donation-reconciliation",
+    "category": "humanitarian",
+    "description": "Reconcile authorized donor records and project allocations",
+    "path": "skills/humanitarian/donation-reconciliation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "impact-measurement",
+    "category": "humanitarian",
+    "description": "Define measurable outcomes and evidence collection",
+    "path": "skills/humanitarian/impact-measurement/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "ngo-partner-review",
+    "category": "humanitarian",
+    "description": "Check verified partner registration and program evidence",
+    "path": "skills/humanitarian/ngo-partner-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "volunteer-onboarding",
+    "category": "humanitarian",
+    "description": "Define role requirements, safeguarding and approved access",
+    "path": "skills/humanitarian/volunteer-onboarding/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "humanitarian-content-review",
+    "category": "humanitarian",
+    "description": "Check factual accuracy and consent for published stories",
+    "path": "skills/humanitarian/humanitarian-content-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "foundation-country-page",
+    "category": "humanitarian",
+    "description": "Draft country profiles using verified program information",
+    "path": "skills/humanitarian/foundation-country-page/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "humanitarian-grant-review",
+    "category": "humanitarian",
+    "description": "Track funding eligibility and application requirements",
+    "path": "skills/humanitarian/humanitarian-grant-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "safeguarding-policy-review",
+    "category": "humanitarian",
+    "description": "Document reporting channels and professional review needs",
+    "path": "skills/humanitarian/safeguarding-policy-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "foundation-annual-report",
+    "category": "humanitarian",
+    "description": "Compile verified activities, finances and governance records",
+    "path": "skills/humanitarian/foundation-annual-report/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "donor-communication",
+    "category": "humanitarian",
+    "description": "Draft accurate updates without invented testimonials",
+    "path": "skills/humanitarian/donor-communication/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "aid-procurement-review",
+    "category": "humanitarian",
+    "description": "Review supplier selection, value and conflict-of-interest controls",
+    "path": "skills/humanitarian/aid-procurement-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "project-evidence-register",
+    "category": "humanitarian",
+    "description": "Index verified sources, dates and publication approvals",
+    "path": "skills/humanitarian/project-evidence-register/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-behavior-test",
+    "category": "quality-assurance",
+    "description": "Design observable positive and negative activation tests",
+    "path": "skills/quality-assurance/skill-behavior-test/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-duplicate-review",
+    "category": "quality-assurance",
+    "description": "Compare overlapping instructions and propose consolidation",
+    "path": "skills/quality-assurance/skill-duplicate-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-license-review",
+    "category": "quality-assurance",
+    "description": "Track source licenses and redistribution conditions",
+    "path": "skills/quality-assurance/skill-license-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-dependency-review",
+    "category": "quality-assurance",
+    "description": "Verify required tools and documented compatibility",
+    "path": "skills/quality-assurance/skill-dependency-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-security-review",
+    "category": "quality-assurance",
+    "description": "Inspect instructions for secrets and unauthorized action risks",
+    "path": "skills/quality-assurance/skill-security-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-release-review",
+    "category": "quality-assurance",
+    "description": "Check version, registry, tests and changelog consistency",
+    "path": "skills/quality-assurance/skill-release-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-reference-review",
+    "category": "quality-assurance",
+    "description": "Check documentation links and source freshness",
+    "path": "skills/quality-assurance/skill-reference-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-output-review",
+    "category": "quality-assurance",
+    "description": "Compare expected and actual outputs against acceptance criteria",
+    "path": "skills/quality-assurance/skill-output-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-regression-review",
+    "category": "quality-assurance",
+    "description": "Track behavior changes across model or skill revisions",
+    "path": "skills/quality-assurance/skill-regression-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-localization-review",
+    "category": "quality-assurance",
+    "description": "Check translated instructions against original constraints",
+    "path": "skills/quality-assurance/skill-localization-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-requirements",
+    "category": "skill-factory",
+    "description": "Translate a requested capability into clear activation and output requirements",
+    "path": "skills/skill-factory/skill-requirements/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-template-design",
+    "category": "skill-factory",
+    "description": "Create a bounded template with required inputs and error states",
+    "path": "skills/skill-factory/skill-template-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-script-design",
+    "category": "skill-factory",
+    "description": "Plan executable helpers with tests and least-privilege behavior",
+    "path": "skills/skill-factory/skill-script-design/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-packaging",
+    "category": "skill-factory",
+    "description": "Prepare portable skill folders and platform-specific installation notes",
+    "path": "skills/skill-factory/skill-packaging/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-registry-management",
+    "category": "skill-factory",
+    "description": "Maintain unique names, paths, versions and status evidence",
+    "path": "skills/skill-factory/skill-registry-management/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-catalog-search",
+    "category": "skill-factory",
+    "description": "Design searchable metadata and category filters",
+    "path": "skills/skill-factory/skill-catalog-search/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-import-review",
+    "category": "skill-factory",
+    "description": "Inspect external skills, provenance and licenses before installation",
+    "path": "skills/skill-factory/skill-import-review/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-versioning",
+    "category": "skill-factory",
+    "description": "Record changes and compatibility notes without overwriting history",
+    "path": "skills/skill-factory/skill-versioning/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-evaluation-plan",
+    "category": "skill-factory",
+    "description": "Define measurable test cases and release gates",
+    "path": "skills/skill-factory/skill-evaluation-plan/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-documentation",
+    "category": "skill-factory",
+    "description": "Write concise setup, usage and limitations for a skill",
+    "path": "skills/skill-factory/skill-documentation/SKILL.md",
+    "status": "instruction-draft"
   }
 ]

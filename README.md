@@ -1,10 +1,21 @@
 # ERA-AI-SKILLS
 
-100 public instruction-based starter skills. See [catalog](CATALOG.md) and [registry](registry.json).
+470 public instruction-based starter skills. See [catalog](CATALOG.md) and [registry](registry.json).
+
+## Discover and install
+
+Python 3.9 or newer. No third-party dependencies.
+
+```sh
+python3 tools/search_skills.py payment
+python3 tools/search_skills.py --category cinema-production
+python3 tools/install_skill.py character-continuity --destination ~/.claude/skills
+# Review dry run; add --apply to copy.
+```
+
+Choose the discovery directory supported by your agent. See https://agentskills.io.
 
 ## Skill Factory
-
-Python 3; no third-party dependencies.
 
 ```sh
 python3 tools/new_skill.py category example-skill "Describe the task"
@@ -13,4 +24,4 @@ python3 tools/rebuild_catalog.py
 python3 tools/validate.py
 ```
 
-Copy individual leaf skill folders to the discovery directory supported by your agent. See https://agentskills.io. GitHub Actions runs limited structural validation. No behavioral certification, live API integrations or third-party plugin imports are included. Never commit credentials or confidential data.
+GitHub Actions runs limited structural validation. Instruction drafts are not behavior-tested or certified integrations. No third-party plugin imports or live financial operations are included. Never commit credentials or confidential data.
