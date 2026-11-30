@@ -29,3 +29,7 @@ GitHub Actions runs limited structural validation. Instruction drafts are not be
 ## Scalable catalog — phases 4–9
 
 See [catalog generation](catalog/README.md) for deterministic candidate catalogs up to 500,000 entries. Candidates are not implemented skills.
+
+## Bulk skill drafts
+
+See [bulk generation](catalog/BULK-GENERATION.md) to render all catalog candidates into standalone SKILL.md files with sharded archives, a manifest and integrity checks.
