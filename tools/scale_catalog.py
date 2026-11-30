@@ -20,8 +20,8 @@ def records(phase):
     limit=TARGETS[phase]-len(base)
     # Context-major order distributes early milestones across base capabilities.
     for context,activity,seed in itertools.islice(itertools.product(axes["contexts"],axes["activities"],base),limit):
-        name=f"{seed['name']}-{activity}-{context}"
-        digest=hashlib.sha256(name.encode()).hexdigest()[:16]
+        name=json.dumps([seed["name"],activity,context],separators=(",",":"))
+        digest=hashlib.sha256(name.encode()).hexdigest()[:32]
         yield {"name":f"candidate-{digest}","category":seed["category"],
                "description":f"{activity.replace('-',' ')} for {seed['name']} in {context.replace('-',' ')} context",
                "base_skill":seed["name"],"base_path":seed["path"],

@@ -8,7 +8,7 @@ def main():
     p.add_argument("name")
     p.add_argument("--destination",type=Path,required=True)
     a=p.parse_args()
-    if not re.fullmatch(r"candidate-[a-f0-9]{16}",a.name): p.error("Invalid candidate identifier")
+    if not re.fullmatch(r"candidate-[a-f0-9]{32}",a.name): p.error("Invalid candidate identifier")
     if not a.database.is_file(): p.error("Database not found")
     with sqlite3.connect(a.database.resolve().as_uri()+"?mode=ro",uri=True) as db:
         row=db.execute("SELECT record FROM skills WHERE name=? AND status='generated-candidate'",(a.name,)).fetchone()

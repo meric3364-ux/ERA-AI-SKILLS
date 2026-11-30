@@ -4,41 +4,47 @@
     "target": 1000,
     "existing": 500,
     "generated_candidates": 500,
-    "status": "generation-enabled"
+    "status": "combination-verified",
+    "database_execution": "pending"
   },
   {
     "phase": 5,
     "target": 3000,
     "existing": 500,
     "generated_candidates": 2500,
-    "status": "generation-enabled"
+    "status": "combination-verified",
+    "database_execution": "pending"
   },
   {
     "phase": 6,
     "target": 10000,
     "existing": 500,
     "generated_candidates": 9500,
-    "status": "generation-enabled"
+    "status": "combination-verified",
+    "database_execution": "pending"
   },
   {
     "phase": 7,
     "target": 50000,
     "existing": 500,
     "generated_candidates": 49500,
-    "status": "generation-enabled"
+    "status": "combination-verified",
+    "database_execution": "pending"
   },
   {
     "phase": 8,
     "target": 100000,
     "existing": 500,
     "generated_candidates": 99500,
-    "status": "generation-enabled"
+    "status": "combination-verified",
+    "database_execution": "pending"
   },
   {
     "phase": 9,
     "target": 500000,
     "existing": 500,
     "generated_candidates": 499500,
-    "status": "generation-enabled"
+    "status": "combination-verified",
+    "database_execution": "pending"
   }
 ]

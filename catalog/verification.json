@@ -1,0 +1,43 @@
+{
+  "source_commit": "e57d8bbb4010921ded3978769df747660117a69c",
+  "method": "Enumerated raw specialization keys using registry and axes in JavaScript; checked uniqueness across all milestones. Python and SQLite execution not verified.",
+  "base": 500,
+  "phases": [
+    {
+      "phase": 4,
+      "total": 1000,
+      "unique_candidate_keys": 500,
+      "status": "combination-verified"
+    },
+    {
+      "phase": 5,
+      "total": 3000,
+      "unique_candidate_keys": 2500,
+      "status": "combination-verified"
+    },
+    {
+      "phase": 6,
+      "total": 10000,
+      "unique_candidate_keys": 9500,
+      "status": "combination-verified"
+    },
+    {
+      "phase": 7,
+      "total": 50000,
+      "unique_candidate_keys": 49500,
+      "status": "combination-verified"
+    },
+    {
+      "phase": 8,
+      "total": 100000,
+      "unique_candidate_keys": 99500,
+      "status": "combination-verified"
+    },
+    {
+      "phase": 9,
+      "total": 500000,
+      "unique_candidate_keys": 499500,
+      "status": "combination-verified"
+    }
+  ]
+}

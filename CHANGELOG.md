@@ -1,5 +1,10 @@
 # Changelog
 
+## Phase 4–9 verification
+- Enumerated and verified 499,500 unique specialization keys across all six milestones.
+- Strengthened candidate identifiers to 128-bit hash prefixes over structured tuples; old candidate databases must be regenerated.
+- Python and database execution verification remains pending.
+
 ## Phase 3.1
 - Added 30 skills across travel, commerce, insurance, analytics and communications.
 - Reached 500 registered instruction drafts.

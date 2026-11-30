@@ -9,3 +9,7 @@ python3 -m unittest discover -s tests -p 'test_scale_catalog.py'
 ```
 
 Use phases 4–9 with distinct output paths to build intermediate catalogs. Materialize a selected candidate using tools/materialize_candidate.py and a candidate ID returned by search. Review and test the draft before installation. Do not commit databases or confidential data.
+
+## Verification
+
+See [verification.json](verification.json) for raw combination-count checks. Candidate identifiers now use a 128-bit SHA-256 prefix of a structured tuple; regenerate any older candidate databases before materialization. Python execution and behavioral tests are separate checks.
