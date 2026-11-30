@@ -1,5 +1,9 @@
 name: Generate skill archives
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'catalog/build-request.json'
   workflow_dispatch:
     inputs:
       phase:
@@ -28,14 +32,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s tests -p test_bulk_materialize.py
-      - if: github.event_name == 'workflow_dispatch'
+      - if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
         env:
-          PHASE: ${{ inputs.phase }}
+          PHASE: ${{ inputs.phase || '9' }}
         run: python3 tools/bulk_materialize.py --phase "$PHASE" --output catalogs/generated
-      - if: github.event_name == 'workflow_dispatch'
+      - if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
+        run: |
+          echo '## ERA skill archive generation' >> "$GITHUB_STEP_SUMMARY"
+          python3 -c 'import json; r=json.load(open("catalogs/generated/report.json")); print("Total skill files:",r["total"],"; generated drafts:",r["generated_instruction_drafts"],"; verified archives:",len(r["archives"]))' >> "$GITHUB_STEP_SUMMARY"
+      - if: github.event_name == 'workflow_dispatch' || github.event_name == 'push'
         uses: actions/upload-artifact@v4
         with:
-          name: era-skills-phase-${{ inputs.phase }}
+          name: era-skills-phase-${{ inputs.phase || '9' }}
           path: catalogs/generated/
           compression-level: 0
           retention-days: 7

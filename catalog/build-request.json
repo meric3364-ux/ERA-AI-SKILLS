@@ -1,0 +1,8 @@
+{
+  "phase": 9,
+  "target": 500000,
+  "requested": true,
+  "source_commit": "0221c23cb1c4c735831fb2213dfc21167e2e22b1",
+  "output": "sharded skill archive artifact",
+  "status": "build-requested-not-verified"
+}
