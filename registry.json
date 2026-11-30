@@ -1,0 +1,226 @@
+[
+  {
+    "name": "iso20022-validator",
+    "category": "banking-finance",
+    "description": "Validate XML against the supplied official message XSD; distinguish schema errors from business-rule errors; report paths and codes.",
+    "path": "skills/banking-finance/iso20022-validator/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "swift-message-analyzer",
+    "category": "banking-finance",
+    "description": "Identify message type and field structure; redact account identifiers; check supplied bank rules; never infer settlement from a message.",
+    "path": "skills/banking-finance/swift-message-analyzer/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "payment-reconciliation",
+    "category": "banking-finance",
+    "description": "Match ledger and bank records using currency, amount, reference and date; flag duplicates and unmatched items.",
+    "path": "skills/banking-finance/payment-reconciliation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "crypto-exchange-integration",
+    "category": "blockchain-crypto",
+    "description": "Design sandbox integration with official exchange APIs, least privilege, idempotency and withdrawal approval.",
+    "path": "skills/blockchain-crypto/crypto-exchange-integration/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "wallet-validator",
+    "category": "blockchain-crypto",
+    "description": "Check network-specific address encoding using trusted libraries; distinguish syntax from ownership; never request seed phrases.",
+    "path": "skills/blockchain-crypto/wallet-validator/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "fx-conversion",
+    "category": "blockchain-crypto",
+    "description": "Calculate indicative conversion from timestamped rates, fees and spread; distinguish quotes from execution.",
+    "path": "skills/blockchain-crypto/fx-conversion/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "film-production-director",
+    "category": "cinema-production",
+    "description": "Break script into scenes, shots, production dependencies and continuity checks; track budget assumptions.",
+    "path": "skills/cinema-production/film-production-director/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "screenplay-generator",
+    "category": "cinema-production",
+    "description": "Develop beat sheet, scene objectives, dialogue and revision log; check character arcs and runtime assumptions.",
+    "path": "skills/cinema-production/screenplay-generator/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "character-continuity",
+    "category": "cinema-production",
+    "description": "Use authorized references; preserve face, body, wardrobe and anatomy; check object placement and scene continuity.",
+    "path": "skills/cinema-production/character-continuity/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "album-art-director",
+    "category": "music-production",
+    "description": "Use track metadata and authorized artist references; match genre and typography; verify names and visual continuity.",
+    "path": "skills/music-production/album-art-director/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "dj-promotion",
+    "category": "music-production",
+    "description": "Draft personalized outreach using verified contacts and artist materials; do not invent performance credits.",
+    "path": "skills/music-production/dj-promotion/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "music-video-production",
+    "category": "music-production",
+    "description": "Map track sections to shots, timing, transitions and delivery specs; verify rights and sync.",
+    "path": "skills/music-production/music-video-production/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "ai-sales-agent",
+    "category": "ai-agents",
+    "description": "Qualify customer needs, retrieve approved product data, propose options and hand off uncertain claims.",
+    "path": "skills/ai-agents/ai-sales-agent/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "quotation-generator",
+    "category": "ai-agents",
+    "description": "Calculate line items, taxes and delivery using supplied prices; flag missing data; require approval before sending.",
+    "path": "skills/ai-agents/quotation-generator/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "customer-receptionist",
+    "category": "ai-agents",
+    "description": "Identify caller intent, obtain consent where required, route requests and confirm appointments only after tool success.",
+    "path": "skills/ai-agents/customer-receptionist/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "website-builder",
+    "category": "software-development",
+    "description": "Translate requirements into accessible responsive pages; implement and test navigation, forms and error states.",
+    "path": "skills/software-development/website-builder/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "bug-repair",
+    "category": "software-development",
+    "description": "Reproduce failure, isolate cause, write minimal fix and regression test; preserve unrelated behavior.",
+    "path": "skills/software-development/bug-repair/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "api-integration",
+    "category": "software-development",
+    "description": "Read official API contract, configure secrets externally, handle retries, rate limits, pagination and tests.",
+    "path": "skills/software-development/api-integration/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "supercar-designer",
+    "category": "automotive-engineering",
+    "description": "Define requirements and packaging constraints; produce concept tradeoffs; flag unvalidated engineering claims.",
+    "path": "skills/automotive-engineering/supercar-designer/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "maglev-simulation",
+    "category": "automotive-engineering",
+    "description": "Define physical assumptions, units and boundary conditions; check numerical stability and validate against reference data.",
+    "path": "skills/automotive-engineering/maglev-simulation/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "certificate-validator",
+    "category": "cybersecurity",
+    "description": "Inspect certificate chain, hostname, expiration and trust using standard tools; never expose private keys.",
+    "path": "skills/cybersecurity/certificate-validator/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "secure-api-auditor",
+    "category": "cybersecurity",
+    "description": "Review authorized API authentication, access controls, input validation and logging; report remediation without accessing unauthorized systems.",
+    "path": "skills/cybersecurity/secure-api-auditor/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "seo-aeo-geo-optimizer",
+    "category": "marketing-seo",
+    "description": "Audit crawlability, structured data, content accuracy and accessibility; avoid promising rankings.",
+    "path": "skills/marketing-seo/seo-aeo-geo-optimizer/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "multilingual-content",
+    "category": "marketing-seo",
+    "description": "Translate approved content with terminology consistency, locale formatting and human-review flags.",
+    "path": "skills/marketing-seo/multilingual-content/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "n8n-workflow-builder",
+    "category": "automation",
+    "description": "Map trigger, nodes, credentials, retries and error handling; test with mock data before activation.",
+    "path": "skills/automation/n8n-workflow-builder/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "mcp-server-builder",
+    "category": "automation",
+    "description": "Define typed tools, permissions, input validation, safe errors and integration tests; keep secrets outside code.",
+    "path": "skills/automation/mcp-server-builder/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "project-manager",
+    "category": "business-management",
+    "description": "Track deliverables, owners, dependencies, risks and decisions; distinguish confirmed facts from assumptions.",
+    "path": "skills/business-management/project-manager/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "supplier-research",
+    "category": "business-management",
+    "description": "Compare verified suppliers, capabilities, pricing dates and sources; mark unknowns.",
+    "path": "skills/business-management/supplier-research/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "financial-reporting",
+    "category": "business-management",
+    "description": "Reconcile source totals, document assumptions, distinguish actuals from projections and require review.",
+    "path": "skills/business-management/financial-reporting/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "foundation-transparency",
+    "category": "humanitarian",
+    "description": "Track verified project evidence, funding and publication approvals; never fabricate beneficiary testimonials.",
+    "path": "skills/humanitarian/foundation-transparency/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "custom-skill-generator",
+    "category": "skill-factory",
+    "description": "Create a SKILL.md with precise activation, inputs, steps, outputs and tests; validate name and frontmatter; reject embedded secrets.",
+    "path": "skills/skill-factory/custom-skill-generator/SKILL.md",
+    "status": "instruction-draft"
+  },
+  {
+    "name": "skill-validator",
+    "category": "quality-assurance",
+    "description": "Check skill folder naming, frontmatter, references, activation clarity and negative test cases; distinguish structural from behavioral tests.",
+    "path": "skills/quality-assurance/skill-validator/SKILL.md",
+    "status": "instruction-draft"
+  }
+]
