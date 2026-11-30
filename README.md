@@ -25,3 +25,7 @@ python3 tools/validate.py
 ```
 
 GitHub Actions runs limited structural validation. Instruction drafts are not behavior-tested or certified integrations. No third-party plugin imports or live financial operations are included. Never commit credentials or confidential data.
+
+## Scalable catalog — phases 4–9
+
+See [catalog generation](catalog/README.md) for deterministic candidate catalogs up to 500,000 entries. Candidates are not implemented skills.

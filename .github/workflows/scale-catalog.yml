@@ -1,0 +1,11 @@
+name: Scalable catalog checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s tests -p 'test_scale_catalog.py'
+      - run: python3 tools/scale_catalog.py --phase 9 --output /tmp/era-catalog.db

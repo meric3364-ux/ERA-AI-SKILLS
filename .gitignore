@@ -5,3 +5,9 @@
 *.key
 __pycache__/
 .venv/
+
+/catalogs/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
