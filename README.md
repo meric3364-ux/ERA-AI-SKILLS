@@ -17,6 +17,27 @@ python3 tools/install_skill.py character-continuity --destination ~/.claude/skil
 
 Choose the discovery directory supported by your agent. See https://agentskills.io.
 
+## Connect an MCP client
+
+The read-only ERA AI Skills Catalog server searches the registry in your local checkout and returns links to GitHub. It needs Python 3.10+ and [uv](https://docs.astral.sh/uv/getting-started/installation/). Catalog reads use local files and require no API key.
+
+Clone this repository if you need a local checkout. From its root, register the stdio server with the Codex CLI.
+
+```sh
+codex mcp add era-ai-skills -- uv run --script "$PWD/tools/serve_mcp.py"
+codex mcp list
+```
+
+For other stdio MCP clients, set the command to `uv` and the arguments to `["run", "--script", "/absolute/path/to/ERA-AI-SKILLS/tools/serve_mcp.py"]`. If MCP Python SDK 1.29.0 is already installed in a Python environment, you can use that interpreter as the command and pass the absolute script path as its only argument.
+
+| Tool | Result |
+| --- | --- |
+| `list_categories` | Category counts and catalog links |
+| `search_skills` | Paginated matches by keyword and optional category |
+| `get_skill` | Instructions and source link for an exact registered skill name |
+
+Update the checkout and restart the client to refresh the registry. The server reads the main registry and its Markdown files. The generated Phase 9 archive collection remains available from its release page.
+
 ## Skill Factory
 
 ```sh

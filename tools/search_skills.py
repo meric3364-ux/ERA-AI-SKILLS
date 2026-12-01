@@ -4,6 +4,21 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+def match_skills(records, query="", category=None, status=None):
+    terms = query.casefold().split()
+    matches = []
+    for record in records:
+        if category and record["category"] != category:
+            continue
+        if status and record["status"] != status:
+            continue
+        text = " ".join(
+            str(record.get(key, "")) for key in ("name", "description", "category", "status")
+        ).casefold()
+        if all(term in text for term in terms):
+            matches.append(record)
+    return matches
+
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("query",nargs="?",default="")
@@ -11,13 +26,8 @@ def main():
     p.add_argument("--status")
     p.add_argument("--json",action="store_true")
     a=p.parse_args()
-    terms=a.query.casefold().split()
     records=json.loads((ROOT/"registry.json").read_text(encoding="utf-8"))
-    matches=[]
-    for r in records:
-        hay=" ".join(str(r.get(k,"")) for k in ("name","description","category","status")).casefold()
-        if all(t in hay for t in terms) and (not a.category or a.category==r["category"]) and (not a.status or a.status==r["status"]):
-            matches.append(r)
+    matches=match_skills(records, a.query, a.category, a.status)
     if a.json:
         print(json.dumps(matches,indent=2,ensure_ascii=False))
     else:
