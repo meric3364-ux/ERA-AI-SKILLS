@@ -225,5 +225,73 @@
         "description": "Create a branded diagram or redraw a supplied diagram as standalone HTML with SVG."
       }
     ]
+  },
+  {
+    "slug": "blotato-contentskills",
+    "repository": "blotato/contentskills",
+    "revision": "c18c3c87e04099c1cd79c064a06a561798456e1b",
+    "description": "Blotato content strategy, social publishing, and local video editing",
+    "skills": [
+      {
+        "name": "brand-brief",
+        "path": "skills/brand-brief/SKILL.md",
+        "description": "Define the audience, brand voice, content pillars, and messaging for a creator or brand."
+      },
+      {
+        "name": "content-coach",
+        "path": "skills/content-coach/SKILL.md",
+        "description": "Select topics and formats and turn content goals into a practical plan."
+      },
+      {
+        "name": "generate",
+        "path": "skills/generate/SKILL.md",
+        "description": "Generate optional AI footage for video projects using a connected generation service."
+      },
+      {
+        "name": "make-video",
+        "path": "skills/make-video/SKILL.md",
+        "description": "Plan, storyboard, edit, and render original videos from scripts or source footage."
+      },
+      {
+        "name": "personal-brand-os",
+        "path": "skills/personal-brand-os/SKILL.md",
+        "description": "Plan a weekly personal brand publishing schedule and produce branded carousels."
+      },
+      {
+        "name": "post-grader",
+        "path": "skills/post-grader/SKILL.md",
+        "description": "Review a social post for its hook, clarity, platform fit, and call to action."
+      },
+      {
+        "name": "post-scheduler",
+        "path": "skills/post-scheduler/SKILL.md",
+        "description": "Prepare and schedule social posts through the Blotato connection."
+      },
+      {
+        "name": "post-writer",
+        "path": "skills/post-writer/SKILL.md",
+        "description": "Draft platform-specific posts using a brand brief and the requested format."
+      },
+      {
+        "name": "quality-check",
+        "path": "skills/quality-check/SKILL.md",
+        "description": "Review a rendered video for caption, audio, timing, and visual defects."
+      },
+      {
+        "name": "repurpose",
+        "path": "skills/repurpose/SKILL.md",
+        "description": "Adapt a long-form source into platform-specific posts and short video scripts."
+      },
+      {
+        "name": "setup",
+        "path": "skills/setup/SKILL.md",
+        "description": "Set up the ContentSkills local video tools and dashboard."
+      },
+      {
+        "name": "viral-hooks",
+        "path": "skills/viral-hooks/SKILL.md",
+        "description": "Draft opening lines for social posts and short-form videos."
+      }
+    ]
   }
 ]

@@ -609,6 +609,18 @@ Instruction drafts, not certified or live integrations.
 
 ## upstream
 
+- [blotato-contentskills/brand-brief](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/brand-brief/SKILL.md) — Define the audience, brand voice, content pillars, and messaging for a creator or brand.
+- [blotato-contentskills/content-coach](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/content-coach/SKILL.md) — Select topics and formats and turn content goals into a practical plan.
+- [blotato-contentskills/generate](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/generate/SKILL.md) — Generate optional AI footage for video projects using a connected generation service.
+- [blotato-contentskills/make-video](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/make-video/SKILL.md) — Plan, storyboard, edit, and render original videos from scripts or source footage.
+- [blotato-contentskills/personal-brand-os](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/personal-brand-os/SKILL.md) — Plan a weekly personal brand publishing schedule and produce branded carousels.
+- [blotato-contentskills/post-grader](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/post-grader/SKILL.md) — Review a social post for its hook, clarity, platform fit, and call to action.
+- [blotato-contentskills/post-scheduler](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/post-scheduler/SKILL.md) — Prepare and schedule social posts through the Blotato connection.
+- [blotato-contentskills/post-writer](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/post-writer/SKILL.md) — Draft platform-specific posts using a brand brief and the requested format.
+- [blotato-contentskills/quality-check](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/quality-check/SKILL.md) — Review a rendered video for caption, audio, timing, and visual defects.
+- [blotato-contentskills/repurpose](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/repurpose/SKILL.md) — Adapt a long-form source into platform-specific posts and short video scripts.
+- [blotato-contentskills/setup](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/setup/SKILL.md) — Set up the ContentSkills local video tools and dashboard.
+- [blotato-contentskills/viral-hooks](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/viral-hooks/SKILL.md) — Draft opening lines for social posts and short-form videos.
 - [diagram-design/diagram-design](https://github.com/cathrynlavery/diagram-design/blob/528743494ac53dcbeef847597145b7d604601efb/skills/diagram-design/SKILL.md) — Create a branded diagram or redraw a supplied diagram as standalone HTML with SVG.
 - [hyperframes/figma](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/figma/SKILL.md) — Turn Figma designs into motion-ready HyperFrames compositions.
 - [hyperframes/hyperframes](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/hyperframes/SKILL.md) — Author HTML video compositions with captions, voiceovers and animation.

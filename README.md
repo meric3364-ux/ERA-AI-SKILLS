@@ -6,7 +6,7 @@ The [Promptifex workflow collection](PROMPTIFEX.md) covers 42 roles across Build
 
 The [ECC skill collection](catalog/ECC.md) adds 331 upstream references from Everything Claude Code.
 
-The [plugin and skill collection](catalog/UPSTREAM.md) covers VoiceStudio, HyperFrames, Matt Pocock Skills, Laya, Paper Shaders, Diagram Design and a defensive software analysis workflow.
+The [plugin and skill collection](catalog/UPSTREAM.md) covers Blotato ContentSkills, VoiceStudio, HyperFrames, Matt Pocock Skills, Laya, Paper Shaders, Diagram Design and a defensive software analysis workflow.
 
 ## Discover and install
 
@@ -16,7 +16,7 @@ Python 3.9 or newer. No third-party dependencies.
 python3 tools/search_skills.py payment
 python3 tools/search_skills.py --category cinema-production
 python3 tools/search_skills.py --category ecc
-python3 tools/search_skills.py --category upstream hyperframes
+python3 tools/search_skills.py --category upstream blotato
 python3 tools/install_skill.py character-continuity --destination ~/.claude/skills
 # Review dry run; add --apply to copy.
 ```
