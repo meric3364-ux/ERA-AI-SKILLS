@@ -3826,5 +3826,29 @@
     "path": "skills/ai-agents/ollama-local-model-host/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
+  },
+  {
+    "name": "laya-text-classification",
+    "category": "data-analytics",
+    "description": "Evaluate and use Laya for local text classification, scoring and routing with typed decisions.",
+    "path": "skills/data-analytics/laya-text-classification/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "paper-shaders-web-effects",
+    "category": "software-development",
+    "description": "Build and verify Paper Shaders effects for websites, storefronts and product pages.",
+    "path": "skills/software-development/paper-shaders-web-effects/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "defensive-software-analysis",
+    "category": "cybersecurity",
+    "description": "Document how software you maintain works using source, build metadata and existing tests.",
+    "path": "skills/cybersecurity/defensive-software-analysis/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
   }
 ]

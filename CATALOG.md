@@ -4,6 +4,8 @@ Instruction drafts, not certified or live integrations.
 
 [Browse the ECC skill collection](catalog/ECC.md) for upstream skill references.
 
+[Browse the plugin and skill collection](catalog/UPSTREAM.md) for setup links and project details.
+
 ## ai-agents
 
 - [agent-cost-monitor](skills/ai-agents/agent-cost-monitor/SKILL.md) — Estimate and measure usage costs with dated rates
@@ -344,6 +346,7 @@ Instruction drafts, not certified or live integrations.
 - [container-security](skills/cybersecurity/container-security/SKILL.md) — Review image provenance, privileges and vulnerability reports
 - [data-classification](skills/cybersecurity/data-classification/SKILL.md) — Define sensitivity labels and handling rules
 - [data-retention-policy](skills/cybersecurity/data-retention-policy/SKILL.md) — Review purpose, retention and deletion requirements
+- [defensive-software-analysis](skills/cybersecurity/defensive-software-analysis/SKILL.md) — Document how software you maintain works using source, build metadata and existing tests.
 - [dependency-audit](skills/cybersecurity/dependency-audit/SKILL.md) — Review lockfiles, advisories and upgrade impact.
 - [encryption-review](skills/cybersecurity/encryption-review/SKILL.md) — Assess standard cryptographic choices and key lifecycle without custom crypto.
 - [firewall-rule-review](skills/cybersecurity/firewall-rule-review/SKILL.md) — Review approved rules for excessive exposure and change control
@@ -377,6 +380,7 @@ Instruction drafts, not certified or live integrations.
 - [data-quality-audit](skills/data-analytics/data-quality-audit/SKILL.md) — Measure missing values, duplicate records and schema consistency.
 - [entity-deduplication](skills/data-analytics/entity-deduplication/SKILL.md) — Propose transparent record matches and flag ambiguous merges for review.
 - [forecast-model-validation](skills/data-analytics/forecast-model-validation/SKILL.md) — Compare forecasts with holdout data and baseline error metrics.
+- [laya-text-classification](skills/data-analytics/laya-text-classification/SKILL.md) — Evaluate and use Laya for local text classification, scoring and routing with typed decisions.
 - [python-data-analyst](skills/data-analytics/python-data-analyst/SKILL.md) — Analyze data with Python and deliver reproducible tables, charts or PDF reports.
 - [statistical-analysis-review](skills/data-analytics/statistical-analysis-review/SKILL.md) — Check sampling, uncertainty, assumptions and interpretation.
 
@@ -566,6 +570,7 @@ Instruction drafts, not certified or live integrations.
 - [oauth-integration](skills/software-development/oauth-integration/SKILL.md) — Map official authorization flows and token lifecycle
 - [object-storage-design](skills/software-development/object-storage-design/SKILL.md) — Specify access policies, lifecycle and signed URL use
 - [oidc-authentication](skills/software-development/oidc-authentication/SKILL.md) — Review identity claims, issuer and audience validation
+- [paper-shaders-web-effects](skills/software-development/paper-shaders-web-effects/SKILL.md) — Build and verify Paper Shaders effects for websites, storefronts and product pages.
 - [payment-checkout-ui](skills/software-development/payment-checkout-ui/SKILL.md) — Design accessible checkout and verified payment status display
 - [postgresql-query-review](skills/software-development/postgresql-query-review/SKILL.md) — Review query plans, indexes and transaction correctness
 - [puppeteer-graphics-renderer](skills/software-development/puppeteer-graphics-renderer/SKILL.md) — Render HTML into reproducible screenshots, graphics or PDFs with Puppeteer.
@@ -601,3 +606,45 @@ Instruction drafts, not certified or live integrations.
 - [tour-operator-management](skills/travel-hospitality/tour-operator-management/SKILL.md) — Plan supplier inventory, itinerary costs and confirmed booking records.
 - [travel-payment-reconciliation](skills/travel-hospitality/travel-payment-reconciliation/SKILL.md) — Match authorized booking payments, refunds and provider fees.
 - [travel-visa-research](skills/travel-hospitality/travel-visa-research/SKILL.md) — Check official destination entry requirements for supplied traveler circumstances.
+
+## upstream
+
+- [diagram-design/diagram-design](https://github.com/cathrynlavery/diagram-design/blob/528743494ac53dcbeef847597145b7d604601efb/skills/diagram-design/SKILL.md) — Create a branded diagram or redraw a supplied diagram as standalone HTML with SVG.
+- [hyperframes/figma](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/figma/SKILL.md) — Turn Figma designs into motion-ready HyperFrames compositions.
+- [hyperframes/hyperframes](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/hyperframes/SKILL.md) — Author HTML video compositions with captions, voiceovers and animation.
+- [hyperframes/hyperframes-cli](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/hyperframes-cli/SKILL.md) — Manage HyperFrames projects with the rendering and validation CLI.
+- [hyperframes/hyperframes-registry](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/hyperframes-registry/SKILL.md) — Find and use reusable HyperFrames components and patterns.
+- [hyperframes/media-use](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/media-use/SKILL.md) — Prepare and transform source media for video production.
+- [hyperframes/remotion-to-hyperframes](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/remotion-to-hyperframes/SKILL.md) — Port a Remotion project to HyperFrames.
+- [hyperframes/reverse-any-video](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/reverse-any-video/SKILL.md) — Study the structure and motion of video footage you own or have permission to use.
+- [hyperframes/slideshow](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/slideshow/SKILL.md) — Build HTML slide decks with presenter mode.
+- [hyperframes/style-sampling](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/style-sampling/SKILL.md) — Explore distinct visual directions for a video series.
+- [matt-pocock-skills/ask-matt](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/ask-matt/SKILL.md) — Apply engineering guidance to a concrete development decision.
+- [matt-pocock-skills/code-review](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/code-review/SKILL.md) — Review changes for defects, regressions and test gaps.
+- [matt-pocock-skills/codebase-design](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/codebase-design/SKILL.md) — Design a codebase around modules and their interfaces.
+- [matt-pocock-skills/diagnosing-bugs](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/diagnosing-bugs/SKILL.md) — Investigate software bugs with evidence and reproducible tests.
+- [matt-pocock-skills/domain-modeling](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/domain-modeling/SKILL.md) — Model domain concepts and their relationships.
+- [matt-pocock-skills/grill-me](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/grill-me/SKILL.md) — Interview the user about a plan until the decisions are clear.
+- [matt-pocock-skills/grill-with-docs](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/grill-with-docs/SKILL.md) — Resolve design questions against the codebase and its documentation.
+- [matt-pocock-skills/grilling](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/grilling/SKILL.md) — Work through unresolved questions in a plan.
+- [matt-pocock-skills/handoff](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/handoff/SKILL.md) — Capture context and next steps for a new session.
+- [matt-pocock-skills/implement](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/implement/SKILL.md) — Carry out a scoped engineering task.
+- [matt-pocock-skills/implement-spec](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/implement-spec/SKILL.md) — Implement a specification in the project.
+- [matt-pocock-skills/improve-codebase-architecture](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/improve-codebase-architecture/SKILL.md) — Find architecture changes that improve module boundaries and testability.
+- [matt-pocock-skills/pr](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/pr/SKILL.md) — Prepare a reviewable pull request.
+- [matt-pocock-skills/prototype](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/prototype/SKILL.md) — Build a prototype that answers an engineering or product question.
+- [matt-pocock-skills/research](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/research/SKILL.md) — Investigate a technical question and capture the evidence.
+- [matt-pocock-skills/retro](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/retro/SKILL.md) — Review a completed work session and identify improvements.
+- [matt-pocock-skills/setup-matt-pocock-skills](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/setup-matt-pocock-skills/SKILL.md) — Configure the engineering collection for a project.
+- [matt-pocock-skills/tdd](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/tdd/SKILL.md) — Implement behavior incrementally with test-driven development.
+- [matt-pocock-skills/teach](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/teach/SKILL.md) — Explain an idea through an interactive learning session.
+- [matt-pocock-skills/to-questionnaire](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/to-questionnaire/SKILL.md) — Turn open questions into a questionnaire.
+- [matt-pocock-skills/to-spec](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/to-spec/SKILL.md) — Turn clarified requirements into a specification.
+- [matt-pocock-skills/to-tickets](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/to-tickets/SKILL.md) — Break a specification or proposal into tickets.
+- [matt-pocock-skills/triage](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/triage/SKILL.md) — Review and classify project issues.
+- [matt-pocock-skills/wait-what](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/wait-what/SKILL.md) — Explain unfamiliar concepts in the current context.
+- [matt-pocock-skills/wayfinder](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/wayfinder/SKILL.md) — Orient an agent in a codebase and find relevant project context.
+- [matt-pocock-skills/wizard](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/wizard/SKILL.md) — Guide a user through a series of project decisions.
+- [matt-pocock-skills/writing-for-agents](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/writing-for-agents/SKILL.md) — Write project documentation an agent can navigate and use.
+- [voicestudio/voicestudio](https://github.com/debpalash/VoiceStudio/blob/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d/skills/voicestudio/SKILL.md) — Generate, dub and transcribe audio using a local VoiceStudio installation.
+- [voicestudio/voicestudio-maintainer](https://github.com/debpalash/VoiceStudio/blob/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d/skills/voicestudio-maintainer/SKILL.md) — Maintain and release the VoiceStudio desktop application and backend.

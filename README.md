@@ -1,10 +1,12 @@
 # ERA-AI-SKILLS
 
-541 public instruction-based skills. See [catalog](CATALOG.md) and [registry](registry.json).
+544 public instruction-based skills. See [catalog](CATALOG.md) and [registry](registry.json).
 
 The [Promptifex workflow collection](PROMPTIFEX.md) covers 42 roles across Build, Design & Animate, Grow, Make and Run.
 
 The [ECC skill collection](catalog/ECC.md) adds 331 upstream references from Everything Claude Code.
+
+The [plugin and skill collection](catalog/UPSTREAM.md) covers VoiceStudio, HyperFrames, Matt Pocock Skills, Laya, Paper Shaders, Diagram Design and a defensive software analysis workflow.
 
 ## Discover and install
 
@@ -14,6 +16,7 @@ Python 3.9 or newer. No third-party dependencies.
 python3 tools/search_skills.py payment
 python3 tools/search_skills.py --category cinema-production
 python3 tools/search_skills.py --category ecc
+python3 tools/search_skills.py --category upstream hyperframes
 python3 tools/install_skill.py character-continuity --destination ~/.claude/skills
 # Review dry run; add --apply to copy.
 ```
@@ -39,9 +42,9 @@ For other stdio MCP clients, set the command to `uv` and the arguments to `["run
 | --- | --- |
 | `list_categories` | Category counts and catalog links |
 | `search_skills` | Paginated matches by keyword and optional category |
-| `get_skill` | ERA instructions or an ECC source link for an exact skill name |
+| `get_skill` | ERA instructions or an upstream source link for an exact skill name |
 
-Update the checkout and restart the client to refresh the registry. The server reads the main registry, its Markdown files, and the ECC reference index. Request ECC entries with the exact name returned by search, such as `ecc/api-design`. The generated Phase 9 archive collection remains available from its release page.
+Update the checkout and restart the client to refresh the registry. The server reads the main registry, its Markdown files, and the upstream reference indexes. Request references with the exact name returned by search, such as `ecc/api-design` or `hyperframes/hyperframes-cli`. The generated Phase 9 archive collection remains available from its release page.
 
 ## Skill Factory
 

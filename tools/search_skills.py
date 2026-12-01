@@ -20,8 +20,28 @@ def load_ecc_records():
     ]
 
 
+def load_upstream_records():
+    collections = json.loads((ROOT / "catalog" / "upstream.json").read_text(encoding="utf-8"))
+    return [
+        {
+            "name": f"{collection['slug']}/{skill['name']}",
+            "category": "upstream",
+            "description": skill["description"],
+            "status": "external-reference",
+            "url": f"https://github.com/{collection['repository']}/blob/{collection['revision']}/{skill['path']}",
+        }
+        for collection in collections
+        for skill in collection["skills"]
+    ]
+
+
+def load_records():
+    registry = json.loads((ROOT / "registry.json").read_text(encoding="utf-8"))
+    return registry + load_ecc_records() + load_upstream_records()
+
+
 def match_skills(records, query="", category=None, status=None):
-    terms = query.casefold().split()
+    terms = query.casefold().replace("-", " ").split()
     matches = []
     for record in records:
         if category and record["category"] != category:
@@ -29,7 +49,8 @@ def match_skills(records, query="", category=None, status=None):
         if status and record["status"] != status:
             continue
         text = " ".join(
-            str(record.get(key, "")) for key in ("name", "description", "category", "status")
+            str(record.get(key, "")).replace("-", " ")
+            for key in ("name", "description", "category", "status")
         ).casefold()
         if all(term in text for term in terms):
             matches.append(record)
@@ -42,8 +63,7 @@ def main():
     p.add_argument("--status")
     p.add_argument("--json",action="store_true")
     a=p.parse_args()
-    records=json.loads((ROOT/"registry.json").read_text(encoding="utf-8"))
-    matches=match_skills(records + load_ecc_records(), a.query, a.category, a.status)
+    matches=match_skills(load_records(), a.query, a.category, a.status)
     if a.json:
         print(json.dumps(matches,indent=2,ensure_ascii=False))
     else:
