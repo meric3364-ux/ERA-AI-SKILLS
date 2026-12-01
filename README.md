@@ -19,6 +19,8 @@ Choose the discovery directory supported by your agent. See https://agentskills.
 
 ## Connect an MCP client
 
+The [hosted catalog](https://era-ai-skills-catalog.kindpelican1.chatgpt.site) exposes a public, read-only [Streamable HTTP MCP endpoint](https://era-ai-skills-catalog.kindpelican1.chatgpt.site/api/mcp). Use `https://era-ai-skills-catalog.kindpelican1.chatgpt.site/api/mcp` in compatible clients that support remote MCP. The hosted catalog displays its source revision in the category response.
+
 The read-only ERA AI Skills Catalog server searches the registry in your local checkout and returns links to GitHub. It needs Python 3.10+ and [uv](https://docs.astral.sh/uv/getting-started/installation/). Catalog reads use local files and require no API key.
 
 Clone this repository if you need a local checkout. From its root, register the stdio server with the Codex CLI.
