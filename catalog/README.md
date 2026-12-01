@@ -1,6 +1,6 @@
 # ERA scalable candidate catalog
 
-The existing 500 SKILL.md files are instruction drafts. The generator combines their capabilities with 25 activity types and 40 deployment contexts to create a deterministic namespace of candidate specializations. These are variations, not independent validated integrations. Phase 9 indexes 500,000 total records (500 original drafts and 499,500 generated candidates). No third-party plugins are imported by this process.
+The generator combines the 500 original instruction drafts with 25 activity types and 40 deployment contexts to create a deterministic namespace of candidate specializations. These are variations, not independent validated integrations. Phase 9 indexes 500,000 total records (500 original drafts and 499,500 generated candidates). Supplemental workflows with `catalog_seed: false` are available through the main registry. No third-party plugins are imported by this process.
 
 ```sh
 python3 tools/scale_catalog.py --phase 9 --output catalogs/phase9.db

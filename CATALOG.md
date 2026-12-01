@@ -1,6 +1,6 @@
 # ERA AI Skills Catalog
 
-Instruction drafts; live integrations and behavioral tests require separate verification.
+Instruction drafts, not certified or live integrations.
 
 ## ai-agents
 
@@ -17,6 +17,7 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [appointment-booking](skills/ai-agents/appointment-booking/SKILL.md) — Check calendar availability and confirm only after booking succeeds.
 - [appointment-reminder-design](skills/ai-agents/appointment-reminder-design/SKILL.md) — Plan opt-in reminders and cancellation handling
 - [call-recording-policy](skills/ai-agents/call-recording-policy/SKILL.md) — Review applicable consent and retention requirements
+- [claude-hud-session-monitor](skills/ai-agents/claude-hud-session-monitor/SKILL.md) — Configure or diagnose Claude HUD status information in Claude Code.
 - [customer-receptionist](skills/ai-agents/customer-receptionist/SKILL.md) — Identify caller intent, obtain consent where required, route requests and confirm appointments only after tool success.
 - [customer-support-triage](skills/ai-agents/customer-support-triage/SKILL.md) — Classify issues by urgency and route to authorized support channels.
 - [delivery-scheduling-agent](skills/ai-agents/delivery-scheduling-agent/SKILL.md) — Check authorized delivery availability before confirmation
@@ -24,6 +25,7 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [inbound-call-routing](skills/ai-agents/inbound-call-routing/SKILL.md) — Map caller intents to approved queues and escalation paths
 - [knowledge-base-builder](skills/ai-agents/knowledge-base-builder/SKILL.md) — Organize approved sources, freshness and retrieval tests.
 - [lead-qualification](skills/ai-agents/lead-qualification/SKILL.md) — Collect approved qualification fields and uncertainty indicators
+- [ollama-local-model-host](skills/ai-agents/ollama-local-model-host/SKILL.md) — Run an approved local model in Ollama and check endpoint and resource behavior.
 - [order-status-agent](skills/ai-agents/order-status-agent/SKILL.md) — Retrieve authorized order data and avoid unverified status claims
 - [outbound-call-policy](skills/ai-agents/outbound-call-policy/SKILL.md) — Design consent-aware calling workflows and opt-out handling
 - [product-recommendation-agent](skills/ai-agents/product-recommendation-agent/SKILL.md) — Recommend from verified catalog and stock records
@@ -43,6 +45,7 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 
 - [automation-cost-review](skills/automation/automation-cost-review/SKILL.md) — Estimate execution and API usage from documented assumptions
 - [calendar-workflow-design](skills/automation/calendar-workflow-design/SKILL.md) — Check availability and confirmation states
+- [claude-in-chrome-assistant](skills/automation/claude-in-chrome-assistant/SKILL.md) — Use Claude in Chrome for browser tasks on an authorized site and session.
 - [data-pipeline-planner](skills/automation/data-pipeline-planner/SKILL.md) — Define input schema, transformations, quality checks and lineage.
 - [document-generation](skills/automation/document-generation/SKILL.md) — Map approved structured inputs to templates and review
 - [document-processing](skills/automation/document-processing/SKILL.md) — Extract structured fields with provenance and human review for uncertain values.
@@ -54,6 +57,7 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [github-actions-security](skills/automation/github-actions-security/SKILL.md) — Review workflow permissions and untrusted input handling
 - [github-ci-builder](skills/automation/github-ci-builder/SKILL.md) — Design least-privilege CI with pinned dependencies and test stages.
 - [github-release-workflow](skills/automation/github-release-workflow/SKILL.md) — Plan versioning, checksums and release artifacts
+- [google-drive-archivist](skills/automation/google-drive-archivist/SKILL.md) — Find, organize and update Google Drive files through a connected Drive integration.
 - [mcp-authentication-review](skills/automation/mcp-authentication-review/SKILL.md) — Review supported authentication and scope handling
 - [mcp-prompt-design](skills/automation/mcp-prompt-design/SKILL.md) — Create reusable prompts with explicit input contracts
 - [mcp-resource-design](skills/automation/mcp-resource-design/SKILL.md) — Define read-only resource identifiers and access checks
@@ -73,6 +77,7 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [webhook-validator](skills/automation/webhook-validator/SKILL.md) — Check signatures, replay protection, payload schema and idempotency.
 - [workflow-monitoring](skills/automation/workflow-monitoring/SKILL.md) — Define execution metrics, retry limits, dead-letter handling and alert thresholds.
 - [workflow-version-control](skills/automation/workflow-version-control/SKILL.md) — Track exports, versions and regression tests
+- [zapier-integrations-lead](skills/automation/zapier-integrations-lead/SKILL.md) — Design, test or invoke approved Zapier workflows and supported app actions.
 
 ## automotive-engineering
 
@@ -228,6 +233,8 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [expense-policy-review](skills/business-management/expense-policy-review/SKILL.md) — Review approval, documentation and reimbursement rules
 - [financial-model-review](skills/business-management/financial-model-review/SKILL.md) — Check formulas, scenarios and source consistency
 - [financial-reporting](skills/business-management/financial-reporting/SKILL.md) — Reconcile source totals, document assumptions, distinguish actuals from projections and require review.
+- [google-calendar-diary-keeper](skills/business-management/google-calendar-diary-keeper/SKILL.md) — Check availability and manage Google Calendar events using the specified calendar and time zone.
+- [granola-note-taker](skills/business-management/granola-note-taker/SKILL.md) — Turn accessible Granola meeting notes into an evidence-based brief and action list.
 - [hotel-procurement](skills/business-management/hotel-procurement/SKILL.md) — Compare verified group accommodation terms
 - [insurance-claims-review](skills/business-management/insurance-claims-review/SKILL.md) — Organize genuine claim records and policy requirements
 - [inventory-management](skills/business-management/inventory-management/SKILL.md) — Reconcile stock movements, reorder levels and discrepancies.
@@ -235,6 +242,7 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [invoice-validation](skills/business-management/invoice-validation/SKILL.md) — Check invoice fields, tax assumptions and duplicate risks
 - [market-entry-review](skills/business-management/market-entry-review/SKILL.md) — Compare jurisdictions using dated market and regulatory evidence
 - [meeting-minutes](skills/business-management/meeting-minutes/SKILL.md) — Summarize supplied notes, decisions and assigned actions
+- [notion-chief-of-staff](skills/business-management/notion-chief-of-staff/SKILL.md) — Prepare and maintain Notion briefs, project pages and workspace databases.
 - [procurement-review](skills/business-management/procurement-review/SKILL.md) — Compare supplier quotes with scope, terms and delivery risk.
 - [project-delivery-plan](skills/business-management/project-delivery-plan/SKILL.md) — Map milestones, dependencies and acceptance criteria
 - [project-manager](skills/business-management/project-manager/SKILL.md) — Track deliverables, owners, dependencies, risks and decisions; distinguish confirmed facts from assumptions.
@@ -268,8 +276,10 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [dialogue-editing](skills/cinema-production/dialogue-editing/SKILL.md) — Plan dialogue cleanup and synchronization review
 - [dialogue-polish](skills/cinema-production/dialogue-polish/SKILL.md) — Improve voice, subtext and pacing while preserving plot intent
 - [editorial-continuity](skills/cinema-production/editorial-continuity/SKILL.md) — Check screen direction, eyelines and time continuity
+- [elevenlabs-voice-artist](skills/cinema-production/elevenlabs-voice-artist/SKILL.md) — Generate and quality-check a voiceover with ElevenLabs.
 - [feature-film-outline](skills/cinema-production/feature-film-outline/SKILL.md) — Develop act structure and turning points for a feature screenplay
 - [festival-submission](skills/cinema-production/festival-submission/SKILL.md) — Track verified eligibility, deadlines and submission materials
+- [ffmpeg-video-editor](skills/cinema-production/ffmpeg-video-editor/SKILL.md) — Trim, join and transcode media with FFmpeg and verify the exported streams.
 - [film-budget](skills/cinema-production/film-budget/SKILL.md) — Build line-item production estimates with contingency and assumptions.
 - [film-delivery-qc](skills/cinema-production/film-delivery-qc/SKILL.md) — Check frame rate, resolution, audio layout, captions and delivery requirements.
 - [film-financing-model](skills/cinema-production/film-financing-model/SKILL.md) — Model funding sources, costs and recoupment assumptions
@@ -279,12 +289,16 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [film-production-director](skills/cinema-production/film-production-director/SKILL.md) — Break script into scenes, shots, production dependencies and continuity checks; track budget assumptions.
 - [film-rights-clearance](skills/cinema-production/film-rights-clearance/SKILL.md) — Track music, footage, talent and location permission requirements
 - [foley-planning](skills/cinema-production/foley-planning/SKILL.md) — Create scene-specific Foley cue lists
+- [gemini-video-analyst](skills/cinema-production/gemini-video-analyst/SKILL.md) — Analyze video with Gemini and report timestamped evidence.
+- [higgsfield-b-roll-director](skills/cinema-production/higgsfield-b-roll-director/SKILL.md) — Generate B-roll shots with Higgsfield using a shot brief and approved references.
+- [hyperframes-motion-builder](skills/cinema-production/hyperframes-motion-builder/SKILL.md) — Build and render HTML motion graphics with HyperFrames.
 - [lighting-plan](skills/cinema-production/lighting-plan/SKILL.md) — Develop scene lighting intent and equipment assumptions
 - [location-scouting](skills/cinema-production/location-scouting/SKILL.md) — Compare location requirements and verified production restrictions
 - [previsualization](skills/cinema-production/previsualization/SKILL.md) — Translate scene action into timed rough visual coverage
 - [production-design](skills/cinema-production/production-design/SKILL.md) — Define visual world, materials and period consistency
 - [production-scheduler](skills/cinema-production/production-scheduler/SKILL.md) — Group scenes by location, cast and equipment constraints.
 - [prop-continuity](skills/cinema-production/prop-continuity/SKILL.md) — Track prop placement, ownership and scene changes
+- [remotion-video-engineer](skills/cinema-production/remotion-video-engineer/SKILL.md) — Build and render reproducible React video compositions with Remotion.
 - [scene-rewrite](skills/cinema-production/scene-rewrite/SKILL.md) — Revise a scene against specified story objectives and constraints
 - [score-brief](skills/cinema-production/score-brief/SKILL.md) — Specify emotional arc, instrumentation and timing for original score
 - [screenplay-generator](skills/cinema-production/screenplay-generator/SKILL.md) — Develop beat sheet, scene objectives, dialogue and revision log; check character arcs and runtime assumptions.
@@ -303,13 +317,17 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [tv-episode-outline](skills/cinema-production/tv-episode-outline/SKILL.md) — Develop episode beats, A and B stories and ending hooks
 - [virtual-production](skills/cinema-production/virtual-production/SKILL.md) — Plan LED stage assets, tracking and color calibration
 - [visual-effects-planner](skills/cinema-production/visual-effects-planner/SKILL.md) — Specify VFX plates, tracking, compositing and review checkpoints.
+- [whisper-transcriber](skills/cinema-production/whisper-transcriber/SKILL.md) — Transcribe recordings with Whisper and deliver usable text or subtitles.
 - [writers-room-review](skills/cinema-production/writers-room-review/SKILL.md) — Compare episode outlines, continuity and open decisions
 
 ## communications
 
+- [caveman-concise-mode](skills/communications/caveman-concise-mode/SKILL.md) — Apply concise response mode while retaining required information and exact commands.
 - [customer-consent-register](skills/communications/customer-consent-register/SKILL.md) — Track communication consent, source, scope and withdrawal events.
 - [email-template-builder](skills/communications/email-template-builder/SKILL.md) — Draft approved email templates with accessible markup and explicit variable mappings.
+- [gmail-inbox-manager](skills/communications/gmail-inbox-manager/SKILL.md) — Triage Gmail threads and draft or send authorized replies.
 - [multichannel-notification-router](skills/communications/multichannel-notification-router/SKILL.md) — Select authorized channels based on preferences, urgency and delivery status.
+- [slack-team-messenger](skills/communications/slack-team-messenger/SKILL.md) — Draft or post authorized team updates in Slack.
 - [sms-notification-design](skills/communications/sms-notification-design/SKILL.md) — Plan opt-in messaging, provider limits and delivery receipts.
 - [support-ticket-integration](skills/communications/support-ticket-integration/SKILL.md) — Map approved ticket APIs, status transitions and escalation rules.
 - [translation-quality-review](skills/communications/translation-quality-review/SKILL.md) — Compare source and target texts for terminology, omissions and numerical accuracy.
@@ -351,11 +369,13 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 
 ## data-analytics
 
+- [apify-data-scraper](skills/data-analytics/apify-data-scraper/SKILL.md) — Collect public or authorized web data with Apify and validate the dataset.
 - [csv-normalization](skills/data-analytics/csv-normalization/SKILL.md) — Normalize encodings, columns, dates and decimal formats while preserving source records.
 - [dashboard-quality-review](skills/data-analytics/dashboard-quality-review/SKILL.md) — Verify metric definitions, source totals, filters and freshness.
 - [data-quality-audit](skills/data-analytics/data-quality-audit/SKILL.md) — Measure missing values, duplicate records and schema consistency.
 - [entity-deduplication](skills/data-analytics/entity-deduplication/SKILL.md) — Propose transparent record matches and flag ambiguous merges for review.
 - [forecast-model-validation](skills/data-analytics/forecast-model-validation/SKILL.md) — Compare forecasts with holdout data and baseline error metrics.
+- [python-data-analyst](skills/data-analytics/python-data-analyst/SKILL.md) — Analyze data with Python and deliver reproducible tables, charts or PDF reports.
 - [statistical-analysis-review](skills/data-analytics/statistical-analysis-review/SKILL.md) — Check sampling, uncertainty, assumptions and interpretation.
 
 ## humanitarian
@@ -400,15 +420,22 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [ecommerce-seo](skills/marketing-seo/ecommerce-seo/SKILL.md) — Review catalog indexability, product markup and duplicate pages
 - [editorial-calendar](skills/marketing-seo/editorial-calendar/SKILL.md) — Schedule approved content with owners and review dates
 - [email-campaign-plan](skills/marketing-seo/email-campaign-plan/SKILL.md) — Design consent-aware email sequences and measurement
+- [firecrawl-site-reader](skills/marketing-seo/firecrawl-site-reader/SKILL.md) — Extract structured page content using Firecrawl from public or authorized websites.
 - [geo-content-review](skills/marketing-seo/geo-content-review/SKILL.md) — Improve clear entity descriptions and verifiable evidence
+- [gpt-image-maker](skills/marketing-seo/gpt-image-maker/SKILL.md) — Create production images and coherent variants with GPT Image.
+- [humanizer-copy-editor](skills/marketing-seo/humanizer-copy-editor/SKILL.md) — Edit copy for a natural voice while preserving claims and deliberate style.
 - [image-seo](skills/marketing-seo/image-seo/SKILL.md) — Review alt text, dimensions and delivery performance
 - [international-seo](skills/marketing-seo/international-seo/SKILL.md) — Review locale URLs, hreflang and translation coverage
 - [keyword-research](skills/marketing-seo/keyword-research/SKILL.md) — Map verified query evidence to content priorities
 - [landing-page-review](skills/marketing-seo/landing-page-review/SKILL.md) — Evaluate message clarity, accessibility and conversion friction
+- [last30days-trend-spotter](skills/marketing-seo/last30days-trend-spotter/SKILL.md) — Summarize recent trends with last30days using a rolling 30-day window.
 - [local-seo-review](skills/marketing-seo/local-seo-review/SKILL.md) — Check business listings and consistent authorized information
 - [marketing-localization](skills/marketing-seo/marketing-localization/SKILL.md) — Adapt approved messaging to language and locale constraints
+- [metricool-post-scheduler](skills/marketing-seo/metricool-post-scheduler/SKILL.md) — Prepare or schedule cross-channel posts through Metricool.
 - [multilingual-content](skills/marketing-seo/multilingual-content/SKILL.md) — Translate approved content with terminology consistency, locale formatting and human-review flags.
+- [nano-banana-photo-retoucher](skills/marketing-seo/nano-banana-photo-retoucher/SKILL.md) — Retouch selected parts of a photo with Gemini image editing while preserving the subject.
 - [paid-search-review](skills/marketing-seo/paid-search-review/SKILL.md) — Review campaign structure and measured performance
+- [perplexity-fact-finder](skills/marketing-seo/perplexity-fact-finder/SKILL.md) — Research current questions with Perplexity and verify citations against original sources.
 - [reputation-monitoring-plan](skills/marketing-seo/reputation-monitoring-plan/SKILL.md) — Define lawful monitoring of public brand references
 - [seo-aeo-geo-optimizer](skills/marketing-seo/seo-aeo-geo-optimizer/SKILL.md) — Audit crawlability, structured data, content accuracy and accessibility; avoid promising rankings.
 - [seo-migration-plan](skills/marketing-seo/seo-migration-plan/SKILL.md) — Map old URLs, redirects and monitoring checks
@@ -456,6 +483,7 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 
 ## quality-assurance
 
+- [playwright-test-pilot](skills/quality-assurance/playwright-test-pilot/SKILL.md) — Test authorized app flows in a real browser with Playwright.
 - [skill-behavior-test](skills/quality-assurance/skill-behavior-test/SKILL.md) — Design observable positive and negative activation tests
 - [skill-dependency-review](skills/quality-assurance/skill-dependency-review/SKILL.md) — Verify required tools and documented compatibility
 - [skill-duplicate-review](skills/quality-assurance/skill-duplicate-review/SKILL.md) — Compare overlapping instructions and propose consolidation
@@ -480,6 +508,7 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 ## skill-factory
 
 - [custom-skill-generator](skills/skill-factory/custom-skill-generator/SKILL.md) — Create a SKILL.md with precise activation, inputs, steps, outputs and tests; validate name and frontmatter; reject embedded secrets.
+- [find-skills-talent-scout](skills/skill-factory/find-skills-talent-scout/SKILL.md) — Find a relevant maintained agent skill and check its setup and provenance.
 - [skill-catalog-search](skills/skill-factory/skill-catalog-search/SKILL.md) — Design searchable metadata and category filters
 - [skill-documentation](skills/skill-factory/skill-documentation/SKILL.md) — Write concise setup, usage and limitations for a skill
 - [skill-evaluation-plan](skills/skill-factory/skill-evaluation-plan/SKILL.md) — Define measurable test cases and release gates
@@ -500,6 +529,7 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [backend-test-plan](skills/software-development/backend-test-plan/SKILL.md) — Define unit, contract, integration and failure-path tests
 - [bug-repair](skills/software-development/bug-repair/SKILL.md) — Reproduce failure, isolate cause, write minimal fix and regression test; preserve unrelated behavior.
 - [cloudflare-configuration](skills/software-development/cloudflare-configuration/SKILL.md) — Review DNS, caching and access controls
+- [codex-second-reviewer](skills/software-development/codex-second-reviewer/SKILL.md) — Use Codex for an independent review of a change, patch or pull request.
 - [data-export-design](skills/software-development/data-export-design/SKILL.md) — Define export formats, permissions and data minimization
 - [database-backup-plan](skills/software-development/database-backup-plan/SKILL.md) — Define backup frequency, restore testing and recovery objectives
 - [database-design](skills/software-development/database-design/SKILL.md) — Model entities, constraints, indexes and migrations.
@@ -510,11 +540,17 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [domain-dns-review](skills/software-development/domain-dns-review/SKILL.md) — Check DNS records, ownership verification and propagation
 - [ecommerce-catalog-review](skills/software-development/ecommerce-catalog-review/SKILL.md) — Check product metadata, pricing and availability consistency
 - [email-deliverability](skills/software-development/email-deliverability/SKILL.md) — Review SPF, DKIM, DMARC and authorized sending practices
+- [emil-design-eng-details](skills/software-development/emil-design-eng-details/SKILL.md) — Refine interface motion, feedback and small interaction details with Emil Kowalski's design guidance.
 - [fastapi-service-design](skills/software-development/fastapi-service-design/SKILL.md) — Define typed endpoints, validation and test requirements
 - [feature-flag-plan](skills/software-development/feature-flag-plan/SKILL.md) — Define rollout rules, fallback and cleanup
+- [figma-design-partner](skills/software-development/figma-design-partner/SKILL.md) — Inspect or edit a Figma file using a connected Figma integration.
 - [file-upload-design](skills/software-development/file-upload-design/SKILL.md) — Plan type validation, size limits, malware scanning and storage
 - [frontend-test-plan](skills/software-development/frontend-test-plan/SKILL.md) — Define component, integration and user journey tests
+- [github-cli-release-manager](skills/software-development/github-cli-release-manager/SKILL.md) — Prepare GitHub pull requests and releases with GitHub CLI.
+- [graphify-code-cartographer](skills/software-development/graphify-code-cartographer/SKILL.md) — Map a repository into a Graphify knowledge graph for architecture and dependency questions.
 - [graphql-schema-review](skills/software-development/graphql-schema-review/SKILL.md) — Review schema boundaries, authorization and query complexity
+- [gstack-dev-lead](skills/software-development/gstack-dev-lead/SKILL.md) — Guide a software change through gstack planning, review, QA and release readiness.
+- [impeccable-style-guardian](skills/software-development/impeccable-style-guardian/SKILL.md) — Apply a consistent visual language to a frontend with Impeccable.
 - [ios-release-review](skills/software-development/ios-release-review/SKILL.md) — Check signing, entitlements and current store submission requirements
 - [jwt-validation](skills/software-development/jwt-validation/SKILL.md) — Check signature, expiry, issuer and audience using trusted libraries
 - [kubernetes-deployment](skills/software-development/kubernetes-deployment/SKILL.md) — Design resource limits, probes, rollout and network policies
@@ -523,12 +559,14 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [mobile-app-planning](skills/software-development/mobile-app-planning/SKILL.md) — Define user journeys, permissions and platform test coverage
 - [multi-tenant-architecture](skills/software-development/multi-tenant-architecture/SKILL.md) — Define tenant isolation, quotas and authorization boundaries
 - [nextjs-architecture](skills/software-development/nextjs-architecture/SKILL.md) — Plan app boundaries, rendering, routing and testing against official docs
+- [nodejs-script-runner](skills/software-development/nodejs-script-runner/SKILL.md) — Run and verify project scripts with a compatible Node.js runtime.
 - [nodejs-service-review](skills/software-development/nodejs-service-review/SKILL.md) — Check async handling, resource cleanup and input validation
 - [oauth-integration](skills/software-development/oauth-integration/SKILL.md) — Map official authorization flows and token lifecycle
 - [object-storage-design](skills/software-development/object-storage-design/SKILL.md) — Specify access policies, lifecycle and signed URL use
 - [oidc-authentication](skills/software-development/oidc-authentication/SKILL.md) — Review identity claims, issuer and audience validation
 - [payment-checkout-ui](skills/software-development/payment-checkout-ui/SKILL.md) — Design accessible checkout and verified payment status display
 - [postgresql-query-review](skills/software-development/postgresql-query-review/SKILL.md) — Review query plans, indexes and transaction correctness
+- [puppeteer-graphics-renderer](skills/software-development/puppeteer-graphics-renderer/SKILL.md) — Render HTML into reproducible screenshots, graphics or PDFs with Puppeteer.
 - [pwa-review](skills/software-development/pwa-review/SKILL.md) — Assess offline behavior, manifests and caching risks
 - [python-review](skills/software-development/python-review/SKILL.md) — Check correctness, exceptions, dependencies and reproducible tests.
 - [queue-worker-design](skills/software-development/queue-worker-design/SKILL.md) — Define retries, idempotency and dead-letter queues
@@ -541,9 +579,12 @@ Instruction drafts; live integrations and behavioral tests require separate veri
 - [sql-migration-review](skills/software-development/sql-migration-review/SKILL.md) — Plan safe schema migrations, rollback and data integrity tests
 - [stripe-integration](skills/software-development/stripe-integration/SKILL.md) — Design test-mode payments, signed webhooks and idempotency.
 - [supabase-integration](skills/software-development/supabase-integration/SKILL.md) — Plan authentication, row-level security and storage policies.
+- [superpowers-lead-planner](skills/software-development/superpowers-lead-planner/SKILL.md) — Plan a software change with Superpowers and verify its acceptance criteria.
 - [tailwind-design-system](skills/software-development/tailwind-design-system/SKILL.md) — Define reusable design tokens and responsive utility patterns
+- [taste-skill-art-direction](skills/software-development/taste-skill-art-direction/SKILL.md) — Give a website distinct art direction using taste-skill.
 - [terraform-review](skills/software-development/terraform-review/SKILL.md) — Review infrastructure changes, state security and plan output
 - [typescript-review](skills/software-development/typescript-review/SKILL.md) — Check types, null handling, boundaries and test coverage.
+- [ui-ux-pro-max-lead](skills/software-development/ui-ux-pro-max-lead/SKILL.md) — Design or review navigation, spacing, hierarchy and interaction states with UI UX Pro Max.
 - [vercel-deployment](skills/software-development/vercel-deployment/SKILL.md) — Plan environment variables, previews and rollback using official docs
 - [website-builder](skills/software-development/website-builder/SKILL.md) — Translate requirements into accessible responsive pages; implement and test navigation, forms and error states.
 - [website-performance](skills/software-development/website-performance/SKILL.md) — Measure loading metrics and prioritize verified bottlenecks

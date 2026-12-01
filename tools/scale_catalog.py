@@ -8,7 +8,8 @@ ROOT=Path(__file__).resolve().parents[1]
 TARGETS={4:1000,5:3000,6:10000,7:50000,8:100000,9:500000}
 
 def inputs():
-    base=json.loads((ROOT/"registry.json").read_text(encoding="utf-8"))
+    registry=json.loads((ROOT/"registry.json").read_text(encoding="utf-8"))
+    base=[record for record in registry if record.get("catalog_seed", True)]
     axes=json.loads((ROOT/"catalog/axes.json").read_text(encoding="utf-8"))
     if len(base)!=500 or len({r["name"] for r in base})!=500:
         raise ValueError("Expected 500 unique curated starter records; revise catalog version before changing base")

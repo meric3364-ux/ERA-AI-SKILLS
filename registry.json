@@ -3498,5 +3498,333 @@
     "description": "Compare source and target texts for terminology, omissions and numerical accuracy.",
     "path": "skills/communications/translation-quality-review/SKILL.md",
     "status": "instruction-draft"
+  },
+  {
+    "name": "superpowers-lead-planner",
+    "category": "software-development",
+    "description": "Plan a software change with Superpowers and verify its acceptance criteria.",
+    "path": "skills/software-development/superpowers-lead-planner/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "gstack-dev-lead",
+    "category": "software-development",
+    "description": "Guide a software change through gstack planning, review, QA and release readiness.",
+    "path": "skills/software-development/gstack-dev-lead/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "graphify-code-cartographer",
+    "category": "software-development",
+    "description": "Map a repository into a Graphify knowledge graph for architecture and dependency questions.",
+    "path": "skills/software-development/graphify-code-cartographer/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "github-cli-release-manager",
+    "category": "software-development",
+    "description": "Prepare GitHub pull requests and releases with GitHub CLI.",
+    "path": "skills/software-development/github-cli-release-manager/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "playwright-test-pilot",
+    "category": "quality-assurance",
+    "description": "Test authorized app flows in a real browser with Playwright.",
+    "path": "skills/quality-assurance/playwright-test-pilot/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "codex-second-reviewer",
+    "category": "software-development",
+    "description": "Use Codex for an independent review of a change, patch or pull request.",
+    "path": "skills/software-development/codex-second-reviewer/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "claude-hud-session-monitor",
+    "category": "ai-agents",
+    "description": "Configure or diagnose Claude HUD status information in Claude Code.",
+    "path": "skills/ai-agents/claude-hud-session-monitor/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "figma-design-partner",
+    "category": "software-development",
+    "description": "Inspect or edit a Figma file using a connected Figma integration.",
+    "path": "skills/software-development/figma-design-partner/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "ui-ux-pro-max-lead",
+    "category": "software-development",
+    "description": "Design or review navigation, spacing, hierarchy and interaction states with UI UX Pro Max.",
+    "path": "skills/software-development/ui-ux-pro-max-lead/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "impeccable-style-guardian",
+    "category": "software-development",
+    "description": "Apply a consistent visual language to a frontend with Impeccable.",
+    "path": "skills/software-development/impeccable-style-guardian/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "taste-skill-art-direction",
+    "category": "software-development",
+    "description": "Give a website distinct art direction using taste-skill.",
+    "path": "skills/software-development/taste-skill-art-direction/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "emil-design-eng-details",
+    "category": "software-development",
+    "description": "Refine interface motion, feedback and small interaction details with Emil Kowalski's design guidance.",
+    "path": "skills/software-development/emil-design-eng-details/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "hyperframes-motion-builder",
+    "category": "cinema-production",
+    "description": "Build and render HTML motion graphics with HyperFrames.",
+    "path": "skills/cinema-production/hyperframes-motion-builder/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "remotion-video-engineer",
+    "category": "cinema-production",
+    "description": "Build and render reproducible React video compositions with Remotion.",
+    "path": "skills/cinema-production/remotion-video-engineer/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "ffmpeg-video-editor",
+    "category": "cinema-production",
+    "description": "Trim, join and transcode media with FFmpeg and verify the exported streams.",
+    "path": "skills/cinema-production/ffmpeg-video-editor/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "higgsfield-b-roll-director",
+    "category": "cinema-production",
+    "description": "Generate B-roll shots with Higgsfield using a shot brief and approved references.",
+    "path": "skills/cinema-production/higgsfield-b-roll-director/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "perplexity-fact-finder",
+    "category": "marketing-seo",
+    "description": "Research current questions with Perplexity and verify citations against original sources.",
+    "path": "skills/marketing-seo/perplexity-fact-finder/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "claude-in-chrome-assistant",
+    "category": "automation",
+    "description": "Use Claude in Chrome for browser tasks on an authorized site and session.",
+    "path": "skills/automation/claude-in-chrome-assistant/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "firecrawl-site-reader",
+    "category": "marketing-seo",
+    "description": "Extract structured page content using Firecrawl from public or authorized websites.",
+    "path": "skills/marketing-seo/firecrawl-site-reader/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "apify-data-scraper",
+    "category": "data-analytics",
+    "description": "Collect public or authorized web data with Apify and validate the dataset.",
+    "path": "skills/data-analytics/apify-data-scraper/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "last30days-trend-spotter",
+    "category": "marketing-seo",
+    "description": "Summarize recent trends with last30days using a rolling 30-day window.",
+    "path": "skills/marketing-seo/last30days-trend-spotter/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "gemini-video-analyst",
+    "category": "cinema-production",
+    "description": "Analyze video with Gemini and report timestamped evidence.",
+    "path": "skills/cinema-production/gemini-video-analyst/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "humanizer-copy-editor",
+    "category": "marketing-seo",
+    "description": "Edit copy for a natural voice while preserving claims and deliberate style.",
+    "path": "skills/marketing-seo/humanizer-copy-editor/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "metricool-post-scheduler",
+    "category": "marketing-seo",
+    "description": "Prepare or schedule cross-channel posts through Metricool.",
+    "path": "skills/marketing-seo/metricool-post-scheduler/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "gpt-image-maker",
+    "category": "marketing-seo",
+    "description": "Create production images and coherent variants with GPT Image.",
+    "path": "skills/marketing-seo/gpt-image-maker/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "nano-banana-photo-retoucher",
+    "category": "marketing-seo",
+    "description": "Retouch selected parts of a photo with Gemini image editing while preserving the subject.",
+    "path": "skills/marketing-seo/nano-banana-photo-retoucher/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "elevenlabs-voice-artist",
+    "category": "cinema-production",
+    "description": "Generate and quality-check a voiceover with ElevenLabs.",
+    "path": "skills/cinema-production/elevenlabs-voice-artist/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "puppeteer-graphics-renderer",
+    "category": "software-development",
+    "description": "Render HTML into reproducible screenshots, graphics or PDFs with Puppeteer.",
+    "path": "skills/software-development/puppeteer-graphics-renderer/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "google-drive-archivist",
+    "category": "automation",
+    "description": "Find, organize and update Google Drive files through a connected Drive integration.",
+    "path": "skills/automation/google-drive-archivist/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "granola-note-taker",
+    "category": "business-management",
+    "description": "Turn accessible Granola meeting notes into an evidence-based brief and action list.",
+    "path": "skills/business-management/granola-note-taker/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "whisper-transcriber",
+    "category": "cinema-production",
+    "description": "Transcribe recordings with Whisper and deliver usable text or subtitles.",
+    "path": "skills/cinema-production/whisper-transcriber/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "python-data-analyst",
+    "category": "data-analytics",
+    "description": "Analyze data with Python and deliver reproducible tables, charts or PDF reports.",
+    "path": "skills/data-analytics/python-data-analyst/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "notion-chief-of-staff",
+    "category": "business-management",
+    "description": "Prepare and maintain Notion briefs, project pages and workspace databases.",
+    "path": "skills/business-management/notion-chief-of-staff/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "gmail-inbox-manager",
+    "category": "communications",
+    "description": "Triage Gmail threads and draft or send authorized replies.",
+    "path": "skills/communications/gmail-inbox-manager/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "google-calendar-diary-keeper",
+    "category": "business-management",
+    "description": "Check availability and manage Google Calendar events using the specified calendar and time zone.",
+    "path": "skills/business-management/google-calendar-diary-keeper/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "slack-team-messenger",
+    "category": "communications",
+    "description": "Draft or post authorized team updates in Slack.",
+    "path": "skills/communications/slack-team-messenger/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "zapier-integrations-lead",
+    "category": "automation",
+    "description": "Design, test or invoke approved Zapier workflows and supported app actions.",
+    "path": "skills/automation/zapier-integrations-lead/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "caveman-concise-mode",
+    "category": "communications",
+    "description": "Apply concise response mode while retaining required information and exact commands.",
+    "path": "skills/communications/caveman-concise-mode/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "find-skills-talent-scout",
+    "category": "skill-factory",
+    "description": "Find a relevant maintained agent skill and check its setup and provenance.",
+    "path": "skills/skill-factory/find-skills-talent-scout/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "nodejs-script-runner",
+    "category": "software-development",
+    "description": "Run and verify project scripts with a compatible Node.js runtime.",
+    "path": "skills/software-development/nodejs-script-runner/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "ollama-local-model-host",
+    "category": "ai-agents",
+    "description": "Run an approved local model in Ollama and check endpoint and resource behavior.",
+    "path": "skills/ai-agents/ollama-local-model-host/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
   }
 ]

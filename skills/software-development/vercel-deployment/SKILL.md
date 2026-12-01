@@ -1,31 +1,17 @@
 ---
 name: vercel-deployment
-description: "Plan environment variables, previews and rollback using official docs"
+description: "Deploy a Vercel preview, verify the site and prepare an authorized production launch or rollback."
 ---
 
-# vercel-deployment
+# Vercel
 
-## When to use
-Use for requests matching this capability: Plan environment variables, previews and rollback using official docs.
+## Access
 
-## Required inputs
-- The requested output, scope and constraints.
-- Relevant authorized source material, applicable version and dates.
-- Any required tools or permissions; identify unavailable prerequisites.
+Use the Vercel CLI or connected account with access to the intended project. Check the current upstream instructions before setup. If a prerequisite is unavailable, report it and complete the parts that can be verified with the available tools.
 
-## Procedure
-1. Identify the applicable requirements and separate verified facts from assumptions.
-2. Plan environment variables, previews and rollback using official docs.
-3. Record the source of each material result and flag exceptions or missing evidence.
-4. Review the output against the requested acceptance criteria and describe remaining checks.
+## Workflow
 
-## Deliverable
-Provide a structured result, evidence references, assumptions, exceptions and recommended next actions.
+1. Resolve the intended account, project, framework and deployment target. Check required environment variable names and the build output for that target.
+2. Open the preview and test critical routes, assets and server actions. When requested, promote the verified deployment and check the production URL. Record the rollback deployment reference.
 
-## Test cases
-- Complete authorized inputs: produce the requested deliverable with traceable evidence.
-- Missing or conflicting inputs: flag the gap rather than inventing results.
-- Unavailable external tools: explain the limitation and provide a bounded alternative.
-
-## Boundaries
-Do not expose credentials, personal data or confidential records. Use synthetic data for sandbox tests. Require appropriate authorization before consequential actions. This is an instruction draft, not a verified integration.
+[Upstream documentation](https://vercel.com/docs/cli)
