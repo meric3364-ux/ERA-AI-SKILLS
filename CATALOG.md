@@ -2,6 +2,8 @@
 
 Instruction drafts, not certified or live integrations.
 
+[Browse the ECC skill collection](catalog/ECC.md) for upstream skill references.
+
 ## ai-agents
 
 - [agent-cost-monitor](skills/ai-agents/agent-cost-monitor/SKILL.md) — Estimate and measure usage costs with dated rates

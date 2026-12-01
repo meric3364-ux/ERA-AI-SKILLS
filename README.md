@@ -4,6 +4,8 @@
 
 The [Promptifex workflow collection](PROMPTIFEX.md) covers 42 roles across Build, Design & Animate, Grow, Make and Run.
 
+The [ECC skill collection](catalog/ECC.md) adds 331 upstream references from Everything Claude Code.
+
 ## Discover and install
 
 Python 3.9 or newer. No third-party dependencies.
@@ -11,6 +13,7 @@ Python 3.9 or newer. No third-party dependencies.
 ```sh
 python3 tools/search_skills.py payment
 python3 tools/search_skills.py --category cinema-production
+python3 tools/search_skills.py --category ecc
 python3 tools/install_skill.py character-continuity --destination ~/.claude/skills
 # Review dry run; add --apply to copy.
 ```
@@ -36,9 +39,9 @@ For other stdio MCP clients, set the command to `uv` and the arguments to `["run
 | --- | --- |
 | `list_categories` | Category counts and catalog links |
 | `search_skills` | Paginated matches by keyword and optional category |
-| `get_skill` | Instructions and source link for an exact registered skill name |
+| `get_skill` | ERA instructions or an ECC source link for an exact skill name |
 
-Update the checkout and restart the client to refresh the registry. The server reads the main registry and its Markdown files. The generated Phase 9 archive collection remains available from its release page.
+Update the checkout and restart the client to refresh the registry. The server reads the main registry, its Markdown files, and the ECC reference index. Request ECC entries with the exact name returned by search, such as `ecc/api-design`. The generated Phase 9 archive collection remains available from its release page.
 
 ## Skill Factory
 

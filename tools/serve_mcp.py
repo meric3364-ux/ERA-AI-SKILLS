@@ -14,18 +14,19 @@ from mcp.types import ToolAnnotations
 from pydantic import Field
 from typing_extensions import TypedDict
 
-from search_skills import ROOT, match_skills
+from search_skills import ROOT, load_ecc_records, match_skills
 
 REPO_URL = "https://github.com/meric3364-ux/ERA-AI-SKILLS/blob/main"
 CATALOG_URL = f"{REPO_URL}/CATALOG.md"
 SKILLS_ROOT = ROOT / "skills"
 RECORDS = json.loads((ROOT / "registry.json").read_text(encoding="utf-8"))
+RECORDS.extend(load_ecc_records())
 RECORDS_BY_NAME = {record["name"]: record for record in RECORDS}
 
 server = FastMCP(
     "ERA AI Skills Catalog",
     instructions=(
-        "Search the registered ERA-AI-SKILLS workflows and read their SKILL.md instructions. "
+        "Search the registered ERA-AI-SKILLS workflows and read ERA instructions or find upstream ECC references. "
         "The tools return reference text and do not execute or install skills."
     ),
 )
@@ -70,7 +71,7 @@ def skill_metadata(record: dict[str, str]) -> SkillMetadata:
         "category": record["category"],
         "description": record["description"],
         "status": record["status"],
-        "url": f"{REPO_URL}/{record['path']}",
+        "url": record["url"] if "url" in record else f"{REPO_URL}/{record['path']}",
     }
 
 
@@ -82,7 +83,7 @@ def list_categories() -> CatalogOverview:
         "catalog_url": CATALOG_URL,
         "total_skills": len(RECORDS),
         "categories": [
-            {"category": category, "count": count, "url": f"{CATALOG_URL}#{category}"}
+            {"category": category, "count": count, "url": f"{REPO_URL}/catalog/ECC.md" if category == "ecc" else f"{CATALOG_URL}#{category}"}
             for category, count in sorted(counts.items())
         ],
     }
@@ -110,10 +111,14 @@ def search_skills(
 
 @server.tool(annotations=READ_ONLY)
 def get_skill(name: str) -> SkillDocument:
-    """Read the SKILL.md for an exact registered skill name returned by search_skills."""
+    """Read ERA instructions or look up an ECC source link by exact skill name."""
     record = RECORDS_BY_NAME.get(name)
     if record is None:
         raise ValueError("Unknown skill name. Use search_skills to find the registered name.")
+
+    if record["status"] == "external-reference":
+        metadata = skill_metadata(record)
+        return {**metadata, "markdown": f"[View the upstream ECC skill]({metadata['url']})."}
 
     expected = Path("skills") / record["category"] / name / "SKILL.md"
     path = (ROOT / expected).resolve()

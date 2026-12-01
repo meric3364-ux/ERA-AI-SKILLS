@@ -4,6 +4,22 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+
+def load_ecc_records():
+    collection = json.loads((ROOT / "catalog" / "ecc.json").read_text(encoding="utf-8"))
+    source = f"https://github.com/{collection['repository']}/blob/{collection['revision']}"
+    return [
+        {
+            "name": f"ecc/{skill['name']}",
+            "category": "ecc",
+            "description": f"Upstream ECC skill reference for {skill['name'].replace('-', ' ')}.",
+            "status": "external-reference",
+            "url": f"{source}/{skill['paths'][0]}",
+        }
+        for skill in collection["skills"]
+    ]
+
+
 def match_skills(records, query="", category=None, status=None):
     terms = query.casefold().split()
     matches = []
@@ -27,12 +43,14 @@ def main():
     p.add_argument("--json",action="store_true")
     a=p.parse_args()
     records=json.loads((ROOT/"registry.json").read_text(encoding="utf-8"))
-    matches=match_skills(records, a.query, a.category, a.status)
+    matches=match_skills(records + load_ecc_records(), a.query, a.category, a.status)
     if a.json:
         print(json.dumps(matches,indent=2,ensure_ascii=False))
     else:
         for r in matches:
             print(f"{r['name']} [{r['category']}] — {r['description']}")
+            if "url" in r:
+                print(f"  {r['url']}")
         print(f"{len(matches)} matches")
 if __name__=="__main__":
     main()
