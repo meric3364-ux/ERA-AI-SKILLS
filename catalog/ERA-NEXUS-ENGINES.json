@@ -1,0 +1,1189 @@
+{
+  "description": "Candidate engines, upstream skills and plugins; source links only, not installed. Licenses and versions require review.",
+  "entries": [
+    {
+      "category": "inference",
+      "repository": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "main",
+      "repository_id": "658928958"
+    },
+    {
+      "category": "inference",
+      "repository": "ggml-org/llama.cpp",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "master",
+      "repository_id": "612354784"
+    },
+    {
+      "category": "inference",
+      "repository": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "main",
+      "repository_id": "599547518"
+    },
+    {
+      "category": "inference",
+      "repository": "huggingface/transformers",
+      "url": "https://github.com/huggingface/transformers",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "pytorch/pytorch",
+      "url": "https://github.com/pytorch/pytorch",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "ray-project/ray",
+      "url": "https://github.com/ray-project/ray",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "openvinotoolkit/openvino",
+      "url": "https://github.com/openvinotoolkit/openvino",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "mistralai/mistral-inference",
+      "url": "https://github.com/mistralai/mistral-inference",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "InternLM/lmdeploy",
+      "url": "https://github.com/InternLM/lmdeploy",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "mozilla-ai/llamafile",
+      "url": "https://github.com/mozilla-ai/llamafile",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "inference",
+      "repository": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "voice",
+      "repository": "SYSTRAN/faster-whisper",
+      "url": "https://github.com/SYSTRAN/faster-whisper",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "master",
+      "repository_id": "600368121"
+    },
+    {
+      "category": "voice",
+      "repository": "hexgrad/kokoro",
+      "url": "https://github.com/hexgrad/kokoro",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "voice",
+      "repository": "dscripka/openWakeWord",
+      "url": "https://github.com/dscripka/openWakeWord",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "voice",
+      "repository": "snakers4/silero-vad",
+      "url": "https://github.com/snakers4/silero-vad",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "voice",
+      "repository": "livekit/agents",
+      "url": "https://github.com/livekit/agents",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "voice",
+      "repository": "pipecat-ai/pipecat",
+      "url": "https://github.com/pipecat-ai/pipecat",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "main",
+      "repository_id": "736272311"
+    },
+    {
+      "category": "voice",
+      "repository": "leon-ai/leon",
+      "url": "https://github.com/leon-ai/leon",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "voice",
+      "repository": "rhasspy/piper",
+      "url": "https://github.com/rhasspy/piper",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "automation",
+      "repository": "All-Hands-AI/OpenHands",
+      "url": "https://github.com/All-Hands-AI/OpenHands",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "automation",
+      "repository": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "automation",
+      "repository": "browser-use/browser-use",
+      "url": "https://github.com/browser-use/browser-use",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "automation",
+      "repository": "asweigart/pyautogui",
+      "url": "https://github.com/asweigart/pyautogui",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "automation",
+      "repository": "robotframework/robotframework",
+      "url": "https://github.com/robotframework/robotframework",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "automation",
+      "repository": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "master",
+      "repository_id": "193215554"
+    },
+    {
+      "category": "automation",
+      "repository": "node-red/node-red",
+      "url": "https://github.com/node-red/node-red",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "automation",
+      "repository": "home-assistant/core",
+      "url": "https://github.com/home-assistant/core",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "automation",
+      "repository": "ros2/ros2",
+      "url": "https://github.com/ros2/ros2",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "automation",
+      "repository": "FlowiseAI/Flowise",
+      "url": "https://github.com/FlowiseAI/Flowise",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "automation",
+      "repository": "activepieces/activepieces",
+      "url": "https://github.com/activepieces/activepieces",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "automation",
+      "repository": "temporalio/temporal",
+      "url": "https://github.com/temporalio/temporal",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "knowledge",
+      "repository": "searxng/searxng",
+      "url": "https://github.com/searxng/searxng",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "knowledge",
+      "repository": "unclecode/crawl4ai",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "knowledge",
+      "repository": "docling-project/docling",
+      "url": "https://github.com/docling-project/docling",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "main",
+      "repository_id": "826168160"
+    },
+    {
+      "category": "knowledge",
+      "repository": "apache/tika",
+      "url": "https://github.com/apache/tika",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "knowledge",
+      "repository": "qdrant/qdrant",
+      "url": "https://github.com/qdrant/qdrant",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "knowledge",
+      "repository": "chroma-core/chroma",
+      "url": "https://github.com/chroma-core/chroma",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "knowledge",
+      "repository": "microsoft/graphrag",
+      "url": "https://github.com/microsoft/graphrag",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "knowledge",
+      "repository": "postgres/postgres",
+      "url": "https://github.com/postgres/postgres",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "creative",
+      "repository": "Comfy-Org/ComfyUI",
+      "url": "https://github.com/Comfy-Org/ComfyUI",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "master",
+      "repository_id": "589831718"
+    },
+    {
+      "category": "creative",
+      "repository": "OpenMontageInc/OpenMontage",
+      "url": "https://github.com/OpenMontageInc/OpenMontage",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "creative",
+      "repository": "HKUDS/ViMax",
+      "url": "https://github.com/HKUDS/ViMax",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "creative",
+      "repository": "nodetool-ai/nodetool",
+      "url": "https://github.com/nodetool-ai/nodetool",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "creative",
+      "repository": "blender/blender",
+      "url": "https://github.com/blender/blender",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "creative",
+      "repository": "FFmpeg/FFmpeg",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "creative",
+      "repository": "KwaiVGI/LivePortrait",
+      "url": "https://github.com/KwaiVGI/LivePortrait",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "creative",
+      "repository": "TMElyralab/MuseTalk",
+      "url": "https://github.com/TMElyralab/MuseTalk",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "creative",
+      "repository": "facebookresearch/demucs",
+      "url": "https://github.com/facebookresearch/demucs",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "creative",
+      "repository": "ace-step/ACE-Step",
+      "url": "https://github.com/ace-step/ACE-Step",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "creative",
+      "repository": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "numpy/numpy",
+      "url": "https://github.com/numpy/numpy",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "scipy/scipy",
+      "url": "https://github.com/scipy/scipy",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "main",
+      "repository_id": "1460385"
+    },
+    {
+      "category": "science",
+      "repository": "sympy/sympy",
+      "url": "https://github.com/sympy/sympy",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "pandas-dev/pandas",
+      "url": "https://github.com/pandas-dev/pandas",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "FreeCAD/FreeCAD",
+      "url": "https://github.com/FreeCAD/FreeCAD",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "openscad/openscad",
+      "url": "https://github.com/openscad/openscad",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "projectchrono/chrono",
+      "url": "https://github.com/projectchrono/chrono",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "opencv/opencv",
+      "url": "https://github.com/opencv/opencv",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "dask/dask",
+      "url": "https://github.com/dask/dask",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "jupyterlab/jupyterlab",
+      "url": "https://github.com/jupyterlab/jupyterlab",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "google-deepmind/mujoco",
+      "url": "https://github.com/google-deepmind/mujoco",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "bulletphysics/bullet3",
+      "url": "https://github.com/bulletphysics/bullet3",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "science",
+      "repository": "AtsushiSakai/PythonRobotics",
+      "url": "https://github.com/AtsushiSakai/PythonRobotics",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "mcp",
+      "repository": "modelcontextprotocol/servers",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "main",
+      "repository_id": "890668799"
+    },
+    {
+      "category": "mcp",
+      "repository": "modelcontextprotocol/python-sdk",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "mcp",
+      "repository": "modelcontextprotocol/typescript-sdk",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "mcp",
+      "repository": "github/github-mcp-server",
+      "url": "https://github.com/github/github-mcp-server",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "main",
+      "repository_id": "942771284"
+    },
+    {
+      "category": "mcp",
+      "repository": "ChromeDevTools/chrome-devtools-mcp",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "mcp",
+      "repository": "upstash/context7",
+      "url": "https://github.com/upstash/context7",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "mcp",
+      "repository": "oraios/serena",
+      "url": "https://github.com/oraios/serena",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "skills",
+      "repository": "agentskills/agentskills",
+      "url": "https://github.com/agentskills/agentskills",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "skills",
+      "repository": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "main",
+      "repository_id": "1061953414"
+    },
+    {
+      "category": "skills",
+      "repository": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "skills",
+      "repository": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "skills",
+      "repository": "ComposioHQ/awesome-claude-skills",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "skills",
+      "repository": "K-Dense-AI/scientific-agent-skills",
+      "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "main",
+      "repository_id": "1079456184"
+    },
+    {
+      "category": "skills",
+      "repository": "blotato/contentskills",
+      "url": "https://github.com/blotato/contentskills",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "security",
+      "repository": "gitleaks/gitleaks",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "master",
+      "repository_id": "119190187"
+    },
+    {
+      "category": "security",
+      "repository": "aquasecurity/trivy",
+      "url": "https://github.com/aquasecurity/trivy",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "security",
+      "repository": "anchore/syft",
+      "url": "https://github.com/anchore/syft",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "security",
+      "repository": "anchore/grype",
+      "url": "https://github.com/anchore/grype",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "security",
+      "repository": "open-policy-agent/opa",
+      "url": "https://github.com/open-policy-agent/opa",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "security",
+      "repository": "containers/bubblewrap",
+      "url": "https://github.com/containers/bubblewrap",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "systems",
+      "repository": "moby/moby",
+      "url": "https://github.com/moby/moby",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "systems",
+      "repository": "podman-container-tools/podman",
+      "url": "https://github.com/podman-container-tools/podman",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "main",
+      "repository_id": "109145553"
+    },
+    {
+      "category": "systems",
+      "repository": "kubernetes/kubernetes",
+      "url": "https://github.com/kubernetes/kubernetes",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "systems",
+      "repository": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "systems",
+      "repository": "grafana/grafana",
+      "url": "https://github.com/grafana/grafana",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "systems",
+      "repository": "restic/restic",
+      "url": "https://github.com/restic/restic",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "systems",
+      "repository": "systemd/systemd",
+      "url": "https://github.com/systemd/systemd",
+      "status": "candidate-reference",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "systems",
+      "repository": "torvalds/linux",
+      "url": "https://github.com/torvalds/linux",
+      "status": "repository-verified",
+      "license_status": "review-required",
+      "installation": "not-installed",
+      "archived": false,
+      "default_branch": "master",
+      "repository_id": "2325298"
+    },
+    {
+      "category": "discovery",
+      "repository": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "career-ops-hq/career-ops",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "D4Vinci/Scrapling",
+      "url": "https://github.com/D4Vinci/Scrapling",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "DeusData/codebase-memory-mcp",
+      "url": "https://github.com/DeusData/codebase-memory-mcp",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "bytedance/UI-TARS-desktop",
+      "url": "https://github.com/bytedance/UI-TARS-desktop",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "DayuanJiang/next-ai-draw-io",
+      "url": "https://github.com/DayuanJiang/next-ai-draw-io",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "nomic-ai/gpt4all",
+      "url": "https://github.com/nomic-ai/gpt4all",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "Lightning-AI/litgpt",
+      "url": "https://github.com/Lightning-AI/litgpt",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "bentoml/BentoML",
+      "url": "https://github.com/bentoml/BentoML",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "ai-dynamo/dynamo",
+      "url": "https://github.com/ai-dynamo/dynamo",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "agentscope-ai/agentscope",
+      "url": "https://github.com/agentscope-ai/agentscope",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "Fosowl/agenticSeek",
+      "url": "https://github.com/Fosowl/agenticSeek",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "simplexai-labs/linger",
+      "url": "https://github.com/simplexai-labs/linger",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "xzf-thu/VoiceMem",
+      "url": "https://github.com/xzf-thu/VoiceMem",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "tracel-ai/burn",
+      "url": "https://github.com/tracel-ai/burn",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "gonum/gonum",
+      "url": "https://github.com/gonum/gonum",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "mlpack/mlpack",
+      "url": "https://github.com/mlpack/mlpack",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "spack/spack",
+      "url": "https://github.com/spack/spack",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "rust-ml/linfa",
+      "url": "https://github.com/rust-ml/linfa",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "rust-ndarray/ndarray",
+      "url": "https://github.com/rust-ndarray/ndarray",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "zauberzeug/nicegui",
+      "url": "https://github.com/zauberzeug/nicegui",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "DLR-RM/stable-baselines3",
+      "url": "https://github.com/DLR-RM/stable-baselines3",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "rwaldron/johnny-five",
+      "url": "https://github.com/rwaldron/johnny-five",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "harry0703/MoneyPrinterTurbo",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "ToolJet/ToolJet",
+      "url": "https://github.com/ToolJet/ToolJet",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "conductor-oss/conductor",
+      "url": "https://github.com/conductor-oss/conductor",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "Budibase/budibase",
+      "url": "https://github.com/Budibase/budibase",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "nocobase/nocobase",
+      "url": "https://github.com/nocobase/nocobase",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "enescingoz/awesome-n8n-templates",
+      "url": "https://github.com/enescingoz/awesome-n8n-templates",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "Zackriya-Solutions/meetily",
+      "url": "https://github.com/Zackriya-Solutions/meetily",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "MODSetter/SurfSense",
+      "url": "https://github.com/MODSetter/SurfSense",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "mizorewww/laya-mlx",
+      "url": "https://github.com/mizorewww/laya-mlx",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "Michael-A-Kuykendall/shimmy",
+      "url": "https://github.com/Michael-A-Kuykendall/shimmy",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "Neywa-Labs/mlx-vlm",
+      "url": "https://github.com/Neywa-Labs/mlx-vlm",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    },
+    {
+      "category": "discovery",
+      "repository": "TheJoeFin/Text-Grab",
+      "url": "https://github.com/TheJoeFin/Text-Grab",
+      "status": "search-discovered",
+      "license_status": "review-required",
+      "installation": "not-installed"
+    }
+  ]
+}
