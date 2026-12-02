@@ -1,0 +1,733 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "name": "advanced-reasoning",
+      "category": "reasoning",
+      "description": "Plan and evaluate advanced reasoning for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "logical-deduction",
+      "category": "reasoning",
+      "description": "Plan and evaluate logical deduction for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "critical-thinking",
+      "category": "reasoning",
+      "description": "Plan and evaluate critical thinking for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "strategic-planning",
+      "category": "reasoning",
+      "description": "Plan and evaluate strategic planning for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "decision-intelligence",
+      "category": "reasoning",
+      "description": "Plan and evaluate decision intelligence for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "causal-analysis",
+      "category": "reasoning",
+      "description": "Plan and evaluate causal analysis for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "uncertainty-estimation",
+      "category": "reasoning",
+      "description": "Plan and evaluate uncertainty estimation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "contradiction-detection",
+      "category": "reasoning",
+      "description": "Plan and evaluate contradiction detection for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "hypothesis-testing",
+      "category": "reasoning",
+      "description": "Plan and evaluate hypothesis testing for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "multi-model-debate",
+      "category": "reasoning",
+      "description": "Plan and evaluate multi model debate for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "self-correction",
+      "category": "reasoning",
+      "description": "Plan and evaluate self correction for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "goal-decomposition",
+      "category": "reasoning",
+      "description": "Plan and evaluate goal decomposition for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "context-management",
+      "category": "reasoning",
+      "description": "Plan and evaluate context management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "adaptive-reasoning",
+      "category": "reasoning",
+      "description": "Plan and evaluate adaptive reasoning for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "scientific-method",
+      "category": "reasoning",
+      "description": "Plan and evaluate scientific method for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "simulation-planning",
+      "category": "reasoning",
+      "description": "Plan and evaluate simulation planning for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "mathematical-reasoning",
+      "category": "reasoning",
+      "description": "Plan and evaluate mathematical reasoning for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "knowledge-synthesis",
+      "category": "reasoning",
+      "description": "Plan and evaluate knowledge synthesis for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "common-sense-review",
+      "category": "reasoning",
+      "description": "Plan and evaluate common sense review for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "independent-verification",
+      "category": "reasoning",
+      "description": "Plan and evaluate independent verification for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "State the question, assumptions and alternative interpretations. Build a checkable argument using evidence; test counterexamples and separate conclusions from uncertainty."
+    },
+    {
+      "name": "autonomous-task-planner",
+      "category": "autonomy",
+      "description": "Plan and evaluate autonomous task planner for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "agent-orchestration",
+      "category": "autonomy",
+      "description": "Plan and evaluate agent orchestration for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "agent-to-agent-communication",
+      "category": "autonomy",
+      "description": "Plan and evaluate agent to agent communication for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "dynamic-agent-creation",
+      "category": "autonomy",
+      "description": "Plan and evaluate dynamic agent creation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "task-delegation",
+      "category": "autonomy",
+      "description": "Plan and evaluate task delegation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "task-prioritization",
+      "category": "autonomy",
+      "description": "Plan and evaluate task prioritization for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "parallel-task-execution",
+      "category": "autonomy",
+      "description": "Plan and evaluate parallel task execution for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "long-running-task-management",
+      "category": "autonomy",
+      "description": "Plan and evaluate long running task management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "failure-recovery",
+      "category": "autonomy",
+      "description": "Plan and evaluate failure recovery for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "human-approval-manager",
+      "category": "autonomy",
+      "description": "Plan and evaluate human approval manager for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "goal-progress-monitor",
+      "category": "autonomy",
+      "description": "Plan and evaluate goal progress monitor for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "proactive-assistance",
+      "category": "autonomy",
+      "description": "Plan and evaluate proactive assistance for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "scheduled-intelligence",
+      "category": "autonomy",
+      "description": "Plan and evaluate scheduled intelligence for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "execution-budget-manager",
+      "category": "autonomy",
+      "description": "Plan and evaluate execution budget manager for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "emergency-stop-controller",
+      "category": "autonomy",
+      "description": "Plan and evaluate emergency stop controller for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define a bounded task graph, dependency order, timeout, resource budget and stopping conditions. Require permission for side effects; record actual tool results and support cancellation."
+    },
+    {
+      "name": "real-time-voice-conversation",
+      "category": "voice",
+      "description": "Plan and evaluate real time voice conversation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "wake-word-detection",
+      "category": "voice",
+      "description": "Plan and evaluate wake word detection for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "speaker-recognition",
+      "category": "voice",
+      "description": "Plan and evaluate speaker recognition for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "conversation-interruption",
+      "category": "voice",
+      "description": "Plan and evaluate conversation interruption for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "multilingual-conversation",
+      "category": "voice",
+      "description": "Plan and evaluate multilingual conversation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "real-time-translation",
+      "category": "voice",
+      "description": "Plan and evaluate real time translation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "voice-personality-management",
+      "category": "voice",
+      "description": "Plan and evaluate voice personality management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "conversation-tone-adaptation",
+      "category": "voice",
+      "description": "Plan and evaluate conversation tone adaptation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "contextual-humor",
+      "category": "voice",
+      "description": "Plan and evaluate contextual humor for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "empathetic-communication",
+      "category": "voice",
+      "description": "Plan and evaluate empathetic communication for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "meeting-transcription",
+      "category": "voice",
+      "description": "Plan and evaluate meeting transcription for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "meeting-intelligence",
+      "category": "voice",
+      "description": "Plan and evaluate meeting intelligence for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "voice-command-execution",
+      "category": "voice",
+      "description": "Plan and evaluate voice command execution for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "pronunciation-management",
+      "category": "voice",
+      "description": "Plan and evaluate pronunciation management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define language, audio inputs and latency requirements. Test with synthetic or consented recordings. Check transcription or synthesis quality and provide a text fallback; do not infer identity or emotion without evidence."
+    },
+    {
+      "name": "linux-administration",
+      "category": "systems",
+      "description": "Plan and evaluate linux administration for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "windows-administration",
+      "category": "systems",
+      "description": "Plan and evaluate windows administration for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "desktop-automation",
+      "category": "systems",
+      "description": "Plan and evaluate desktop automation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "browser-automation",
+      "category": "systems",
+      "description": "Plan and evaluate browser automation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "screen-understanding",
+      "category": "systems",
+      "description": "Plan and evaluate screen understanding for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "filesystem-management",
+      "category": "systems",
+      "description": "Plan and evaluate filesystem management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "software-installation",
+      "category": "systems",
+      "description": "Plan and evaluate software installation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "software-update-management",
+      "category": "systems",
+      "description": "Plan and evaluate software update management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "terminal-execution",
+      "category": "systems",
+      "description": "Plan and evaluate terminal execution for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "process-management",
+      "category": "systems",
+      "description": "Plan and evaluate process management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "hardware-diagnostics",
+      "category": "systems",
+      "description": "Plan and evaluate hardware diagnostics for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "gpu-monitoring",
+      "category": "systems",
+      "description": "Plan and evaluate gpu monitoring for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "network-diagnostics",
+      "category": "systems",
+      "description": "Plan and evaluate network diagnostics for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "remote-server-management",
+      "category": "systems",
+      "description": "Plan and evaluate remote server management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "virtual-machine-management",
+      "category": "systems",
+      "description": "Plan and evaluate virtual machine management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "container-management",
+      "category": "systems",
+      "description": "Plan and evaluate container management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "automated-backup",
+      "category": "systems",
+      "description": "Plan and evaluate automated backup for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "system-recovery",
+      "category": "systems",
+      "description": "Plan and evaluate system recovery for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Inspect authorized environment read-only first. Record platform, versions and affected resources. Propose reversible commands, validate in isolation and require approval before consequential changes."
+    },
+    {
+      "name": "distributed-computing",
+      "category": "compute",
+      "description": "Plan and evaluate distributed computing for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "parallel-computing",
+      "category": "compute",
+      "description": "Plan and evaluate parallel computing for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "multi-gpu-inference",
+      "category": "compute",
+      "description": "Plan and evaluate multi gpu inference for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "cuda-development",
+      "category": "compute",
+      "description": "Plan and evaluate cuda development for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "gpu-resource-scheduling",
+      "category": "compute",
+      "description": "Plan and evaluate gpu resource scheduling for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "model-quantization",
+      "category": "compute",
+      "description": "Plan and evaluate model quantization for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "model-benchmarking",
+      "category": "compute",
+      "description": "Plan and evaluate model benchmarking for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "high-performance-computing",
+      "category": "compute",
+      "description": "Plan and evaluate high performance computing for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "numerical-analysis",
+      "category": "compute",
+      "description": "Plan and evaluate numerical analysis for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "linear-algebra",
+      "category": "compute",
+      "description": "Plan and evaluate linear algebra for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "differential-equations",
+      "category": "compute",
+      "description": "Plan and evaluate differential equations for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "monte-carlo-simulation",
+      "category": "compute",
+      "description": "Plan and evaluate monte carlo simulation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "optimization-algorithms",
+      "category": "compute",
+      "description": "Plan and evaluate optimization algorithms for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "operations-research",
+      "category": "compute",
+      "description": "Plan and evaluate operations research for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "time-series-analysis",
+      "category": "compute",
+      "description": "Plan and evaluate time series analysis for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "scientific-computing",
+      "category": "compute",
+      "description": "Plan and evaluate scientific computing for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "computational-fluid-dynamics",
+      "category": "compute",
+      "description": "Plan and evaluate computational fluid dynamics for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "finite-element-analysis",
+      "category": "compute",
+      "description": "Plan and evaluate finite element analysis for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "digital-twin-development",
+      "category": "compute",
+      "description": "Plan and evaluate digital twin development for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Specify units, numerical method, hardware limits, baseline and tolerances. Benchmark with representative synthetic inputs and report reproducible results, resource consumption and limitations."
+    },
+    {
+      "name": "long-term-memory",
+      "category": "memory",
+      "description": "Plan and evaluate long term memory for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "episodic-memory",
+      "category": "memory",
+      "description": "Plan and evaluate episodic memory for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "semantic-memory",
+      "category": "memory",
+      "description": "Plan and evaluate semantic memory for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "procedural-memory",
+      "category": "memory",
+      "description": "Plan and evaluate procedural memory for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "knowledge-graph-builder",
+      "category": "memory",
+      "description": "Plan and evaluate knowledge graph builder for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "retrieval-augmented-generation",
+      "category": "memory",
+      "description": "Plan and evaluate retrieval augmented generation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "graph-rag",
+      "category": "memory",
+      "description": "Plan and evaluate graph rag for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "vector-database-management",
+      "category": "memory",
+      "description": "Plan and evaluate vector database management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "memory-consolidation",
+      "category": "memory",
+      "description": "Plan and evaluate memory consolidation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "memory-conflict-resolution",
+      "category": "memory",
+      "description": "Plan and evaluate memory conflict resolution for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "memory-privacy-management",
+      "category": "memory",
+      "description": "Plan and evaluate memory privacy management for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "knowledge-freshness-check",
+      "category": "memory",
+      "description": "Plan and evaluate knowledge freshness check for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "learning-from-feedback",
+      "category": "memory",
+      "description": "Plan and evaluate learning from feedback for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "skill-discovery",
+      "category": "memory",
+      "description": "Plan and evaluate skill discovery for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "model-fine-tuning",
+      "category": "memory",
+      "description": "Plan and evaluate model fine tuning for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "lora-training",
+      "category": "memory",
+      "description": "Plan and evaluate lora training for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "synthetic-training-data",
+      "category": "memory",
+      "description": "Plan and evaluate synthetic training data for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    },
+    {
+      "name": "continual-evaluation",
+      "category": "memory",
+      "description": "Plan and evaluate continual evaluation for a local AI system.",
+      "status": "instruction-draft",
+      "procedure": "Define permitted data scope, provenance, retention, access controls and deletion. Test retrieval or learning against a held-out evaluation and prevent cross-project leakage."
+    }
+  ]
+}
