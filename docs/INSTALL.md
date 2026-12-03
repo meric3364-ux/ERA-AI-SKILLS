@@ -1,6 +1,6 @@
 # Install ERA AI Skills
 
-Use Python 3.10 or newer and Git on Linux, macOS or Windows. The ERA runtime has zero Python package dependencies. OX discovery works offline. Codex execution also requires a compatible native Codex CLI on PATH, access to a supported account and network connectivity. Windows execution expects `codex.exe`.
+Use Python 3.10 or newer and Git on Linux, macOS or Windows. The ERA runtime has zero Python package dependencies. OX discovery works offline. Codex execution also requires a compatible native Codex CLI on PATH, a writable Codex runtime directory, access to a supported account and network connectivity. Windows execution expects `codex.exe`.
 
 Review the [component audit](AUDIT.md) and the [Codex releases](https://github.com/openai/codex/releases) before installing a publisher binary. Use the CLI's built-in login flow for each account. Treat local authentication files as private.
 
@@ -23,7 +23,9 @@ python tools/era_release.py ox doctor
 python tools/era_release.py ox run "Write a frontend test plan for a fictional profile screen."
 ```
 
-Use `python3` if your platform uses that executable name. `route` previews the match. `run` selects a unique reviewed workflow automatically and passes it to Codex. It handles text-only workflows and uses an isolated working directory, read-only sandbox settings, and a disabled shell tool. A model call sends the supplied task text and workflow instructions to the account's Codex service. Supply public or synthetic text. Use `run -` for stdin input. Discovery includes local drafts and upstream references. Only workflows listed in [the OX manifest](../catalog/ox-runtime.json) can run.
+Use `python3` if your platform uses that executable name. `route` previews the match. `run` selects a unique reviewed workflow automatically and passes it to Codex. It handles text-only workflows and uses an isolated working directory, read-only sandbox settings, and disabled Codex shell and app features. A model call sends the supplied task text and workflow instructions to the account's Codex service. Supply public or synthetic text. Use `run -` for stdin input. Discovery includes local drafts and upstream references. Only workflows listed in [the OX manifest](../catalog/ox-runtime.json) can run.
+
+`doctor` checks local sign-in state. The service can reject a stale session during execution. If OX reports an expired session, sign in again with `codex login`.
 
 ## Upgrade and roll back
 

@@ -50,6 +50,7 @@ class RouterTests(unittest.TestCase):
         args, kwargs = run.call_args
         self.assertIn("read-only", args[0])
         self.assertIn("shell_tool", args[0])
+        self.assertIn("apps", args[0])
         self.assertIn("--ignore-user-config", args[0])
         self.assertNotIn("User-supplied text", args[0])
         self.assertIn("User-supplied text", kwargs["input"])
@@ -61,6 +62,22 @@ class RouterTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "status 2") as error:
             ox.execute("Workflow", "Task")
         self.assertNotIn("hidden", str(error.exception))
+
+    @patch("ox.codex_binary", return_value="/trusted/codex")
+    @patch("ox.subprocess.run")
+    def test_codex_reports_runtime_and_login_failures_without_raw_stderr(self, run, _binary):
+        cases = (
+            ("Your access token could not be refreshed", "session expired"),
+            ("Failed to initialize app server: Read-only file system", "writable runtime directory"),
+        )
+        for diagnostic, expected in cases:
+            with self.subTest(diagnostic=diagnostic):
+                run.return_value = subprocess.CompletedProcess(
+                    [], 1, stdout="", stderr=f"{diagnostic}\nprivate CLI output"
+                )
+                with self.assertRaisesRegex(ValueError, expected) as error:
+                    ox.execute("Workflow", "Task")
+                self.assertNotIn("private CLI output", str(error.exception))
 
 
 class ReleaseTests(unittest.TestCase):

@@ -70,8 +70,9 @@ def codex_binary():
     features = subprocess.run(
         [executable, "features", "list"], capture_output=True, text=True, timeout=15, check=True
     )
-    if not re.search(r"^shell_tool\s", features.stdout, re.MULTILINE):
-        raise ValueError("This Codex CLI cannot disable its shell tool")
+    for feature in ("shell_tool", "apps"):
+        if not re.search(rf"^{feature}\s", features.stdout, re.MULTILINE):
+            raise ValueError(f"This Codex CLI cannot disable the {feature} feature")
     return executable
 
 
@@ -88,13 +89,18 @@ def execute(instruction, task):
         process = subprocess.run(
             [executable, "exec", "--ignore-user-config", "--ephemeral",
              "--sandbox", "read-only", "--skip-git-repo-check",
-             "--disable", "shell_tool", "-c", 'web_search="disabled"',
+             "--disable", "shell_tool", "--disable", "apps", "-c", 'web_search="disabled"',
              "-c", 'approval_policy="never"',
              "-c", 'shell_environment_policy.inherit="none"', "-"],
             cwd=workspace, input=prompt, text=True, encoding="utf-8",
             capture_output=True, timeout=180,
         )
         if process.returncode:
+            stderr = process.stderr.casefold()
+            if "access token could not be refreshed" in stderr:
+                raise ValueError("Codex session expired. Sign in again with codex login.")
+            if "failed to initialize" in stderr and "read-only file system" in stderr:
+                raise ValueError("Codex initialization needs a writable runtime directory.")
             raise ValueError(f"Codex exited with status {process.returncode}. Check Codex login and connectivity.")
         if not process.stdout.strip():
             raise ValueError("Codex returned an empty result")
