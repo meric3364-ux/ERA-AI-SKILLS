@@ -1,0 +1,227 @@
+# SaaS Builders — ERA integration catalog
+
+Source-pinned references, not installed or tested integrations. Review upstream licenses, costs and dependencies before executing code.
+
+## Sources
+
+- [MartinOlivero/saas-builder](https://github.com/MartinOlivero/saas-builder/tree/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349) — multi-CLI agent plugin; MIT declared in README
+- [jatingargiitk/saas-builder](https://github.com/jatingargiitk/saas-builder/tree/9def889b9ce5dc912f3ddade1f3c4ba560ee2e52) — CLI scaffold engine; MIT declared in README
+- [SaaStacked/saastack](https://github.com/SaaStacked/saastack/tree/b6001f05e7b3b15cfe1d7aa3e205cc04a9d5cef0) — .NET starter codebase; review required; free and paid editions advertised
+- [GetStream/awesome-saas-services](https://github.com/GetStream/awesome-saas-services/tree/3aed8a47749c99729f926711cb50893124af1bd3) — curated directory; directory does not establish licenses of linked services
+- [georgezouq/awesome-saas](https://github.com/georgezouq/awesome-saas/tree/5b0f864022a64e5aa46073ce67b66d4600a5430b) — curated directory; directory does not establish licenses of linked services
+
+## Skill routing
+
+- [martin-saas-builder/saas-router](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: saas router
+- [martin-saas-builder/product-discovery](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: product discovery
+- [martin-saas-builder/architecture-primer](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: architecture primer
+- [martin-saas-builder/ui-design](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: ui design
+- [martin-saas-builder/landing-page](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: landing page
+- [martin-saas-builder/design-taste-frontend](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: design taste frontend
+- [martin-saas-builder/image-to-code](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: image to code
+- [martin-saas-builder/api-design](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: api design
+- [martin-saas-builder/data-modeling](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: data modeling
+- [martin-saas-builder/auth](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: auth
+- [martin-saas-builder/multi-tenancy](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: multi tenancy
+- [martin-saas-builder/integrations](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: integrations
+- [martin-saas-builder/ai-features](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: ai features
+- [martin-saas-builder/secure-coding](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: secure coding
+- [martin-saas-builder/payments](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: payments
+- [martin-saas-builder/rls-audit](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: rls audit
+- [martin-saas-builder/frontend-performance](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: frontend performance
+- [martin-saas-builder/accessibility](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: accessibility
+- [martin-saas-builder/technical-seo](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: technical seo
+- [martin-saas-builder/pwa](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: pwa
+- [martin-saas-builder/pre-ship-security](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: pre ship security
+- [martin-saas-builder/deployment](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: deployment
+
+## Engine selection
+
+- Use MartinOlivero for lifecycle planning and implementation guidance.
+- Use jatingargiitk for a disposable React/Flask/SQLite prototype after reviewing its CLI and API credentials.
+- Use SaaStack for .NET projects after checking the edition and license.
+- Treat listed services as discovery candidates, not open-source guarantees or installed plugins.
+- Require tenant isolation, authorization, sandbox payment tests, backup/restore and deployment rollback before production.
+
+## Service directory
+
+- [Stream](https://getstream.io) — Infrastructure, Engineering & APIs
+- [Algolia](https://algolia.com) — Search
+- [Pusher](https://pusher.com/) — SMS & Messaging
+- [Postman](https://getpostman.com) — Infrastructure, Engineering & APIs
+- [SendBird](https://sendbird.com/) — SMS & Messaging
+- [Auth0](https://auth0.com) — Authentication
+- [Digits](https://get.digits.com) — Our Favorites for 2020
+- [Crashlytics](https://try.crashlytics.com) — Data, Analytics & Monitoring
+- [MessageBird](https://www.messagebird.com) — SMS & Messaging
+- [KeenIO](https://keen.io) — Data, Analytics & Monitoring
+- [Calendarific](https://calendarific.com/) — Productivity & Organization
+- [Dataflow kit](https://dataflowkit.com) — Infrastructure, Engineering & APIs
+- [Crawlbase](https://crawlbase.com/) — Data Analysis
+- [Hook0](https://www.hook0.com/) — Infrastructure, Engineering & APIs
+- [Scraper API](https://www.scraperapi.com) — Infrastructure, Engineering & APIs
+- [Plaid](https://plaid.com) — Infrastructure, Engineering & APIs
+- [GitHub](https://github.com) — Infrastructure, Engineering & APIs
+- [GitLab](https://gitlab.com) — Infrastructure, Engineering & APIs
+- [DeveloperHub.io](https://developerhub.io) — Infrastructure, Engineering & APIs
+- [SearchApi](https://www.searchapi.io/) — Infrastructure, Engineering & APIs
+- [SerpApi](https://serpapi.com) — Infrastructure, Engineering & APIs
+- [Frolic](https://github.com/FrolicOrg/Frolic) — Infrastructure, Engineering & APIs
+- [GitLab Pipelines by puzl.cloud](https://gitlab-pipelines.puzl.cloud/) — Infrastructure, Engineering & APIs
+- [HubSpot](https://www.hubspot.com) — Sales
+- [SalesforceIQ](https://www.salesforceiq.com/) — Sales
+- [RealtimeCRM](https://realtimecrm.co.uk/) — Sales
+- [AppSignal](https://appsignal.com) — Data, Analytics & Monitoring
+- [Sentry](https://sentry.io) — Data, Analytics & Monitoring
+- [Datadog](https://datadoghq.com) — Data, Analytics & Monitoring
+- [New Relic](https://newrelic.com/?) — Data, Analytics & Monitoring
+- [Healthchecks.io](https://healthchecks.io) — Data, Analytics & Monitoring
+- [ImgIX](https://imgix.com/) — Image Processing
+- [Cloudinary](https://cloudinary.com) — Image Processing
+- [ExtractTable.com](https://extracttable.com) — Image Processing
+- [Image-Charts](https://www.image-charts.com/) — Image Processing
+- [Slack](https://slack.com/) — Productivity & Organization
+- [Trello](https://trello.com/) — Productivity & Organization
+- [Taskade](https://taskade.com/) — Productivity & Organization
+- [Reminder Bot](https://reminderbot.io/) — Productivity & Organization
+- [Metatask](https://metatask.io/) — Productivity & Organization
+- [Tefter](https://tefter.io) — Productivity & Organization
+- [Twilio](https://twilio.com/) — SMS & Messaging
+- [Layer](https://layer.com) — SMS & Messaging
+- [OneSignal](https://onesignal.com) — SMS & Messaging
+- [Applozic](https://www.applozic.com/) — SMS & Messaging
+- [Form2Channel](https://form2channel.com/) — SMS & Messaging
+- [Cloud-IAM](https://www.cloud-iam.com/) — Authentication
+- [LoginRadius](https://www.loginradius.com) — Authentication
+- [Digits](https://digits.com) — Authentication
+- [Section.io](https://section.io) — Content Delivery Networks (CDNs)
+- [Google Apps (Drive, Docs, Sheets, and Gmail)](https://gsuite.google.com) — Email Hosting
+- [SendGrid](https://sendgrid.com/) — Outgoing Email Services
+- [MailChimp](https://mailchimp.com/) — Outgoing Email Services
+- [Mailgun](https://www.mailgun.com/) — Outgoing Email Services
+- [Mandrill](https://mandrill.com) — Outgoing Email Services
+- [Amazon Elasticsearch (AWS)](https://aws.amazon.com/elasticsearch-service) — Search
+- [Stripe](https://stripe.com) — Payment Processing
+- [Bill](https://bill.com) — Payment Processing
+- [JustWorks](https://justworks.com) — Payroll
+- [Gusto](https://gusto.com) — Payroll
+- [Recruiterbox](http://recruiterbox.com/recruitment-software-demo/) — Recruiting
+- [Mapbox](https://mapbox.com) — Mapping
+- [Stream Chat](https://getstream.io/chat/) — Chat & Support
+- [Intercom](https://intercom.com) — Chat & Support
+- [Desk](https://desk.com) — Chat & Support
+- [Jitbit](https://www.jitbit.com) — Chat & Support
+- [Kommunicate](https://www.kommunicate.io/) — Chat & Support
+- [Buffer](https://buffer.com) — Social Media
+- [Crowdfire](https://crowdfireapp.com) — Social Media
+- [ManageFlitter](https://manageflitter.com/) — Social Media
+- [Amazon Web Services (AWS) Route 53](https://aws.amazon.com/route53/) — DNS
+- [Cloudflare](https://cloudflare.com) — DNS
+- [Compose](https://compose.com) — Database Hosting
+- [Invision](https://www.invisionapp.com/) — Design
+- [Virushee](https://virushee.com/) — Security
+- [IBM Watson](https://developer.ibm.com/watson/) — Machine Learning
+- [Google Prediction API](https://cloud.google.com/prediction/docs) — Machine Learning
+- [Big ML](https://bigml.com/api/) — Machine Learning
+- [Hull](https://www.hull.io/) — Customer Data Management
+- [Tipe](https://tipe.io) — Content Management Systems
+- [SaaS创业路线图](https://book.douban.com/subject/35079444/) — Book
+- [硅谷蓝图](https://book.douban.com/subject/33407572/) — Book
+- [宜搭](https://www.aliwork.com/) — Low & No Code Platform
+- [Linx](https://linx.software) — Low & No Code Platform
+- [Qing Flow](https://qingflow.com/) — Low & No Code Platform
+- [Hipa](https://hipacloud.com/) — Docs
+- [Microsoft Power](https://powerplatform.microsoft.com/en-us/) — Low & No Code Platform
+- [腾讯云微搭](https://cloud.tencent.com/product/weda) — Low & No Code Platform
+- [氚云](https://h3yun.com/) — Low & No Code Platform
+- [简道云](https://www.jiandaoyun.com/) — Low & No Code Platform
+- [IVS](https://www.ivx.cn/) — Low & No Code Platform
+- [teleportHQ](https://teleporthq.io/) — Low & No Code Platform
+- [AppSmith](https://github.com/appsmithorg/appsmith) — Low & No Code Platform
+- [Meetup](https://www.meetup.com/) — Information
+- [Owler](https://corp.owler.com/) — Information
+- [IntelCue](https://www.intelcue.ai) — Information
+- [RemoteClub](https://remoteclub.io/?ref=producthunt) — Information
+- [Baremetrics](https://baremetrics.com/) — Data Analysis
+- [Beton Inspector](https://github.com/getbeton/inspector) — Data Analysis
+- [GrowingIO](https://www.growingio.com/) — Data Analysis
+- [BDP](https://me.bdp.cn/home.html) — Data Analysis
+- [ChartCube](https://chartcube.alipay.com/) — Data Analysis
+- [小葫芦](https://www.xiaohulu.com/gonghui/) — Data Analysis
+- [Notion](https://www.notion.so/product) — Project & Team Management
+- [KissFlow](https://kissflow.com/) — Project & Team Management
+- [Teambition](https://www.teambition.com/) — Project & Team Management
+- [Ones](https://ones.ai/) — Project & Team Management
+- [XDeveloper](https://x-developer.cn/) — Project & Team Management
+- [Taskade](https://www.taskade.com/spaces/rshcAWanYLxmWNq4) — Project & Team Management
+- [PingCode](https://pingcode.com/) — Project & Team Management
+- [DayOneLead](https://dayonelead.com) — Marketing
+- [AnswerLens](https://app.sfdj.net/) — Marketing
+- [WebCoreLab](https://webcorelab.com) — Marketing
+- [灵犀](https://www.getlingxi.com/) — Marketing
+- [智趣百川](https://www.scrmtech.com/marketing.html) — Marketing
+- [微擎](https://www.w7.cc/) — Marketing
+- [CRMEB](http://www.crmeb.com/) — Marketing
+- [framer](https://www.framer.com/) — Marketing
+- [SocialGrep Reddit Alerts](https://socialgrep.com/alerts) — Marketing
+- [Awesome Agentic Commerce](https://github.com/MentionNetwork/awesome-agentic-commerce) — Marketing
+- [SquareSpace](https://www.squarespace.com/) — Marketing
+- [EditorX](https://editorx.com/) — Marketing
+- [findmemail.io](https://findmemail.io) — Marketing
+- [PagesRUs](https://pagesrus.com) — Marketing
+- [SalesLabel](https://sales-label.com) — Marketing
+- [Shotlingo](https://shotlingo.com) — Marketing
+- [Screpy](https://screpy.com/) — Marketing
+- [GetAppNiche](https://getappniche.com/) — Marketing
+- [NotFair](https://github.com/nowork-studio/NotFair) — Marketing
+- [Airtable](https://airtable.com/) — Low & No Code Platform
+- [Huozige](https://www.grapecity.com.cn/solutions/huozige) — Low & No Code Platform
+- [艾拉云](https://www.illacloud.com/zh-CN) — Low & No Code Platform
+- [Storyteller](https://storyteller.webzard.io/?utm_source=juejin&utm_medium=post) — Low & No Code Platform
+- [sunmao](https://github.com/smartxworks/sunmao-ui) — Low & No Code Platform
+- [illa-builder](https://github.com/illacloud/illa-builder) — Low & No Code Platform
+- [nocobase](https://www.nocobase.com/) — Low & No Code Platform
+- [Mautic](https://www.mautic.org) — Low & No Code Platform
+- [Craft](https://www.craft.do/) — Docs
+- [DrawOnPDF](https://www.goodannotations.com/tools/draw-on-pdf) — Docs
+- [MySlide](https://myslide.cn/) — Docs
+- [Prezi](https://prezi.com) — Docs
+- [幕布](https://mubu.com/) — Docs
+- [Dataku](https://dataku.ai/) — Docs
+- [DokuTrak](https://dokutrak.com) — Docs
+- [AnveVoice](https://anvevoice.app) — AI
+- [Donna](https://www.donna.legal/) — AI
+- [Hermes](https://buildwithhermes.com) — AI
+- [Lobe](https://lobe.ai/) — AI
+- [wombo.art](https://app.wombo.art/) — AI
+- [Vedika](https://vedika.io/) — AI
+- [Hellomatik](https://hellomatik.com) — AI
+- [Frame](https://framevr.io/) — VR
+- [Codepen](https://codepen.io/) — Online Coding & Code Share
+- [Figma](https://www.figma.com/) — Product & Design
+- [igly.ai](https://igly.ai/) — Product & Design
+- [Zeplin](https://zeplin.io/) — Product & Design
+- [Whimsical](https://whimsical.com/) — Product & Design
+- [Lanhu](https://lanhuapp.com/web/#/item) — Product & Design
+- [图怪兽](https://818ps.com) — Product & Design
+- [uizard](https://uizard.io/) — Product & Design
+- [proto](https://proto.io/) — Product & Design
+- [包小盒](https://baoxiaohe.com) — Product & Design
+- [MasterGo](https://mastergo.com/) — Product & Design
+- [Disqus](https://disqus.com/) — Discussion
+- [Webflow](https://webflow.com/) — CMS & Website
+- [Linkz.ai](https://linkz.ai) — CMS & Website
+- [LinkyPO](https://linkypo.com) — CMS & Website
+- [Sentry](https://sentry.io/welcome/) — Log Analysis
+- [loggly](https://www.loggly.com/) — Log Analysis
+- [API Status Check](https://apistatuscheck.com) — Log Analysis
+- [Muscula](https://muscula.com/) — Log Analysis
+- [悟空CRM](https://www.bt.cn/) — CRM & HR
+- [DeskLeap](https://deskleap.io) — CRM & HR
+- [北森锐途](https://www.beisen.com/product/evaluation/glzh/?utm_source=GL_bd_cpxf_glrycp&utm_medium=bdsem&utm_term=%E6%B5%8B%E8%AF%84%E4%BA%91-%E7%BB%86%E5%88%86%E8%AF%8D&utm_content=%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%BB%BC%E5%90%88%E6%B5%8B%E8%AF%84&utm_campaign=%E9%94%90%E9%80%94&e_matchtype=1&e_creative=14648159205&e_adposition=cl1&e_pagenum=1&e_keywordid=102315230595&e_keywordid2=102315230595) — CRM & HR
+- [NextCloud](https://nextcloud.com) — Cloud Services
+- [DeployBase](https://deploybase.io) — Cloud Services
+- [影刀](https://www.winrobot360.com/Automation.html) — RPA
+- [Pixilart](https://www.pixilart.com/) — Art & Game Design
+- [UserTesting](https://www.usertesting.com/) — User Experience
+- [MeterCall](https://metercall.ai/?v=c&src=github) — User Experience
