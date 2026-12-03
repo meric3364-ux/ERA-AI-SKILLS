@@ -395,6 +395,18 @@
     },
     {
       "category": "creative",
+      "repository": "openfilm/openfilm",
+      "url": "https://github.com/openfilm/openfilm",
+      "status": "repository-verified",
+      "license_status": "MIT",
+      "installation": "not-installed",
+      "version": "0.5.2",
+      "revision": "8ab695b07a836925ce950fb658fde206bcc16388",
+      "package": "openfilm@0.5.2",
+      "documentation": "OPENFILM.md"
+    },
+    {
+      "category": "creative",
       "repository": "HKUDS/ViMax",
       "url": "https://github.com/HKUDS/ViMax",
       "status": "candidate-reference",

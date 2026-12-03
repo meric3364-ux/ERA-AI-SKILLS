@@ -155,6 +155,15 @@
       "description": "Compare research, designs and code using multiple model providers."
     },
     {
+      "name": "openfilm",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/openfilm/openfilm.git",
+        "sha": "8ab695b07a836925ce950fb658fde206bcc16388"
+      },
+      "description": "Make, edit and render films as web pages with OpenFilm."
+    },
+    {
       "name": "pixelfx",
       "source": {
         "source": "url",

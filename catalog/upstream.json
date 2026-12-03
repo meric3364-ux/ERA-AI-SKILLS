@@ -648,5 +648,33 @@
         "description": "Likely match for Claus. Use the publisher setup for the standalone Claude Code session dashboard."
       }
     ]
+  },
+  {
+    "slug": "openfilm",
+    "repository": "openfilm/openfilm",
+    "revision": "8ab695b07a836925ce950fb658fde206bcc16388",
+    "description": "Browser-based film authoring, media, storyboards and rendering",
+    "skills": [
+      {
+        "name": "openfilm",
+        "path": "skills/openfilm/SKILL.md",
+        "description": "Start OpenFilm and select the guidance for creating, editing or rendering a film."
+      },
+      {
+        "name": "film",
+        "path": "plugins/film/skills/film/SKILL.md",
+        "description": "Author film.html timelines and browser scenes, inspect playback and render the film."
+      },
+      {
+        "name": "media",
+        "path": "plugins/media/skills/media/SKILL.md",
+        "description": "Work with footage, images, voices, music, sound effects and transcripts."
+      },
+      {
+        "name": "canvas",
+        "path": "plugins/canvas/skills/canvas/SKILL.md",
+        "description": "Plan shots, storyboards and character references on the Studio canvas."
+      }
+    ]
   }
 ]

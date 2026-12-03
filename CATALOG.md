@@ -298,6 +298,7 @@ Instruction drafts, not certified or live integrations.
 - [hyperframes-motion-builder](skills/cinema-production/hyperframes-motion-builder/SKILL.md) — Build and render HTML motion graphics with HyperFrames.
 - [lighting-plan](skills/cinema-production/lighting-plan/SKILL.md) — Develop scene lighting intent and equipment assumptions
 - [location-scouting](skills/cinema-production/location-scouting/SKILL.md) — Compare location requirements and verified production restrictions
+- [openfilm-production](skills/cinema-production/openfilm-production/SKILL.md) — Build, edit, preview and render OpenFilm projects, from storyboards and film.html timelines to video delivery.
 - [previsualization](skills/cinema-production/previsualization/SKILL.md) — Translate scene action into timed rough visual coverage
 - [production-design](skills/cinema-production/production-design/SKILL.md) — Define visual world, materials and period consistency
 - [production-scheduler](skills/cinema-production/production-scheduler/SKILL.md) — Group scenes by location, cast and equipment constraints.
@@ -683,6 +684,10 @@ Instruction drafts, not certified or live integrations.
 - [matt-pocock-skills/wizard](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/wizard/SKILL.md) — Guide a user through a series of project decisions.
 - [matt-pocock-skills/writing-for-agents](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/writing-for-agents/SKILL.md) — Write project documentation an agent can navigate and use.
 - [memsearch/memsearch](https://github.com/zilliztech/memsearch/blob/b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf/plugins/claude-code/.claude-plugin/plugin.json) — Store and retrieve session context using Markdown and a vector-backed memory index.
+- [openfilm/canvas](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/canvas/skills/canvas/SKILL.md) — Plan shots, storyboards and character references on the Studio canvas.
+- [openfilm/film](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/film/skills/film/SKILL.md) — Author film.html timelines and browser scenes, inspect playback and render the film.
+- [openfilm/media](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/media/skills/media/SKILL.md) — Work with footage, images, voices, music, sound effects and transcripts.
+- [openfilm/openfilm](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/skills/openfilm/SKILL.md) — Start OpenFilm and select the guidance for creating, editing or rendering a film.
 - [pixelfx/pixelfx](https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/.claude-plugin/plugin.json) — Create and adapt pixel-art effects for games and web projects.
 - [planning-with-files/planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/fcd8e8c6657043b540e92665af2dff56237aa221/.claude-plugin/plugin.json) — Keep plans, findings and progress in project files across sessions.
 - [ponytail/ponytail](https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.claude-plugin/plugin.json) — Guide coding agents toward simpler implementations and less unnecessary code.

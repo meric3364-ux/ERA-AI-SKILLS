@@ -3850,5 +3850,13 @@
     "path": "skills/cybersecurity/defensive-software-analysis/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
+  },
+  {
+    "name": "openfilm-production",
+    "category": "cinema-production",
+    "description": "Build, edit, preview and render OpenFilm projects, from storyboards and film.html timelines to video delivery.",
+    "path": "skills/cinema-production/openfilm-production/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
   }
 ]
