@@ -902,3 +902,8 @@ Instruction drafts, not certified or live integrations.
 - [vibe-wise/vibe-wise](https://github.com/nykooi1/vibe-wise/blob/eefb53df406ab89e31444684ff32c1df205221f8/.claude-plugin/plugin.json) — Learn how a codebase works while the agent makes changes.
 - [voicestudio/voicestudio](https://github.com/debpalash/VoiceStudio/blob/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d/skills/voicestudio/SKILL.md) — Generate, dub and transcribe audio using a local VoiceStudio installation.
 - [voicestudio/voicestudio-maintainer](https://github.com/debpalash/VoiceStudio/blob/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d/skills/voicestudio-maintainer/SKILL.md) — Maintain and release the VoiceStudio desktop application and backend.
+
+
+## SaaS builders and development engines
+
+[SAAS-BUILDERS](catalog/SAAS-BUILDERS.md) — 22 documented upstream lifecycle skills, three development frameworks/plugins, and 180 deduplicated directory references across five source repositories. [Machine-readable registry](catalog/SAAS-BUILDERS.json). References only; installation and testing pending.
