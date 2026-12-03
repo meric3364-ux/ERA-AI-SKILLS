@@ -689,5 +689,1049 @@
         "description": "Install Moli OS, add smart-home devices, migrate from Home Assistant or troubleshoot an installation."
       }
     ]
+  },
+  {
+    "slug": "claude-code-game-studios",
+    "repository": "Donchitos/Claude-Code-Game-Studios",
+    "revision": "abc0de79d6ceb0b5d7aa693945849b3937afbe6a",
+    "description": "Original game development and production workflows.",
+    "skills": [
+      {
+        "name": "adopt",
+        "path": ".claude/skills/adopt/SKILL.md",
+        "description": "Original game development and production workflows. Reference for adopt."
+      },
+      {
+        "name": "architecture-decision",
+        "path": ".claude/skills/architecture-decision/SKILL.md",
+        "description": "Original game development and production workflows. Reference for architecture decision."
+      },
+      {
+        "name": "architecture-review",
+        "path": ".claude/skills/architecture-review/SKILL.md",
+        "description": "Original game development and production workflows. Reference for architecture review."
+      },
+      {
+        "name": "art-bible",
+        "path": ".claude/skills/art-bible/SKILL.md",
+        "description": "Original game development and production workflows. Reference for art bible."
+      },
+      {
+        "name": "asset-audit",
+        "path": ".claude/skills/asset-audit/SKILL.md",
+        "description": "Original game development and production workflows. Reference for asset audit."
+      },
+      {
+        "name": "asset-spec",
+        "path": ".claude/skills/asset-spec/SKILL.md",
+        "description": "Original game development and production workflows. Reference for asset spec."
+      },
+      {
+        "name": "balance-check",
+        "path": ".claude/skills/balance-check/SKILL.md",
+        "description": "Original game development and production workflows. Reference for balance check."
+      },
+      {
+        "name": "brainstorm",
+        "path": ".claude/skills/brainstorm/SKILL.md",
+        "description": "Original game development and production workflows. Reference for brainstorm."
+      },
+      {
+        "name": "bug-report",
+        "path": ".claude/skills/bug-report/SKILL.md",
+        "description": "Original game development and production workflows. Reference for bug report."
+      },
+      {
+        "name": "bug-triage",
+        "path": ".claude/skills/bug-triage/SKILL.md",
+        "description": "Original game development and production workflows. Reference for bug triage."
+      },
+      {
+        "name": "changelog",
+        "path": ".claude/skills/changelog/SKILL.md",
+        "description": "Original game development and production workflows. Reference for changelog."
+      },
+      {
+        "name": "code-review",
+        "path": ".claude/skills/code-review/SKILL.md",
+        "description": "Original game development and production workflows. Reference for code review."
+      },
+      {
+        "name": "consistency-check",
+        "path": ".claude/skills/consistency-check/SKILL.md",
+        "description": "Original game development and production workflows. Reference for consistency check."
+      },
+      {
+        "name": "content-audit",
+        "path": ".claude/skills/content-audit/SKILL.md",
+        "description": "Original game development and production workflows. Reference for content audit."
+      },
+      {
+        "name": "create-architecture",
+        "path": ".claude/skills/create-architecture/SKILL.md",
+        "description": "Original game development and production workflows. Reference for create architecture."
+      },
+      {
+        "name": "create-control-manifest",
+        "path": ".claude/skills/create-control-manifest/SKILL.md",
+        "description": "Original game development and production workflows. Reference for create control manifest."
+      },
+      {
+        "name": "create-epics",
+        "path": ".claude/skills/create-epics/SKILL.md",
+        "description": "Original game development and production workflows. Reference for create epics."
+      },
+      {
+        "name": "create-stories",
+        "path": ".claude/skills/create-stories/SKILL.md",
+        "description": "Original game development and production workflows. Reference for create stories."
+      },
+      {
+        "name": "cut",
+        "path": ".claude/skills/cut/SKILL.md",
+        "description": "Original game development and production workflows. Reference for cut."
+      },
+      {
+        "name": "day-one-patch",
+        "path": ".claude/skills/day-one-patch/SKILL.md",
+        "description": "Original game development and production workflows. Reference for day one patch."
+      },
+      {
+        "name": "design-review",
+        "path": ".claude/skills/design-review/SKILL.md",
+        "description": "Original game development and production workflows. Reference for design review."
+      },
+      {
+        "name": "design-system",
+        "path": ".claude/skills/design-system/SKILL.md",
+        "description": "Original game development and production workflows. Reference for design system."
+      },
+      {
+        "name": "dev-story",
+        "path": ".claude/skills/dev-story/SKILL.md",
+        "description": "Original game development and production workflows. Reference for dev story."
+      },
+      {
+        "name": "estimate",
+        "path": ".claude/skills/estimate/SKILL.md",
+        "description": "Original game development and production workflows. Reference for estimate."
+      },
+      {
+        "name": "gate-check",
+        "path": ".claude/skills/gate-check/SKILL.md",
+        "description": "Original game development and production workflows. Reference for gate check."
+      },
+      {
+        "name": "help",
+        "path": ".claude/skills/help/SKILL.md",
+        "description": "Original game development and production workflows. Reference for help."
+      },
+      {
+        "name": "hotfix",
+        "path": ".claude/skills/hotfix/SKILL.md",
+        "description": "Original game development and production workflows. Reference for hotfix."
+      },
+      {
+        "name": "launch-checklist",
+        "path": ".claude/skills/launch-checklist/SKILL.md",
+        "description": "Original game development and production workflows. Reference for launch checklist."
+      },
+      {
+        "name": "localize",
+        "path": ".claude/skills/localize/SKILL.md",
+        "description": "Original game development and production workflows. Reference for localize."
+      },
+      {
+        "name": "map-systems",
+        "path": ".claude/skills/map-systems/SKILL.md",
+        "description": "Original game development and production workflows. Reference for map systems."
+      },
+      {
+        "name": "milestone-review",
+        "path": ".claude/skills/milestone-review/SKILL.md",
+        "description": "Original game development and production workflows. Reference for milestone review."
+      },
+      {
+        "name": "next-step",
+        "path": ".claude/skills/next-step/SKILL.md",
+        "description": "Original game development and production workflows. Reference for next step."
+      },
+      {
+        "name": "onboard",
+        "path": ".claude/skills/onboard/SKILL.md",
+        "description": "Original game development and production workflows. Reference for onboard."
+      },
+      {
+        "name": "patch-notes",
+        "path": ".claude/skills/patch-notes/SKILL.md",
+        "description": "Original game development and production workflows. Reference for patch notes."
+      },
+      {
+        "name": "perf-profile",
+        "path": ".claude/skills/perf-profile/SKILL.md",
+        "description": "Original game development and production workflows. Reference for perf profile."
+      },
+      {
+        "name": "playtest-report",
+        "path": ".claude/skills/playtest-report/SKILL.md",
+        "description": "Original game development and production workflows. Reference for playtest report."
+      },
+      {
+        "name": "project-settings",
+        "path": ".claude/skills/project-settings/SKILL.md",
+        "description": "Original game development and production workflows. Reference for project settings."
+      },
+      {
+        "name": "project-stage-detect",
+        "path": ".claude/skills/project-stage-detect/SKILL.md",
+        "description": "Original game development and production workflows. Reference for project stage detect."
+      },
+      {
+        "name": "propagate-design-change",
+        "path": ".claude/skills/propagate-design-change/SKILL.md",
+        "description": "Original game development and production workflows. Reference for propagate design change."
+      },
+      {
+        "name": "prototype",
+        "path": ".claude/skills/prototype/SKILL.md",
+        "description": "Original game development and production workflows. Reference for prototype."
+      },
+      {
+        "name": "qa-plan",
+        "path": ".claude/skills/qa-plan/SKILL.md",
+        "description": "Original game development and production workflows. Reference for qa plan."
+      },
+      {
+        "name": "quick-design",
+        "path": ".claude/skills/quick-design/SKILL.md",
+        "description": "Original game development and production workflows. Reference for quick design."
+      },
+      {
+        "name": "regression-suite",
+        "path": ".claude/skills/regression-suite/SKILL.md",
+        "description": "Original game development and production workflows. Reference for regression suite."
+      },
+      {
+        "name": "release-checklist",
+        "path": ".claude/skills/release-checklist/SKILL.md",
+        "description": "Original game development and production workflows. Reference for release checklist."
+      },
+      {
+        "name": "retrospective",
+        "path": ".claude/skills/retrospective/SKILL.md",
+        "description": "Original game development and production workflows. Reference for retrospective."
+      },
+      {
+        "name": "reverse-document",
+        "path": ".claude/skills/reverse-document/SKILL.md",
+        "description": "Original game development and production workflows. Reference for reverse document."
+      },
+      {
+        "name": "review-all-gdds",
+        "path": ".claude/skills/review-all-gdds/SKILL.md",
+        "description": "Original game development and production workflows. Reference for review all gdds."
+      },
+      {
+        "name": "scope-check",
+        "path": ".claude/skills/scope-check/SKILL.md",
+        "description": "Original game development and production workflows. Reference for scope check."
+      },
+      {
+        "name": "security-audit",
+        "path": ".claude/skills/security-audit/SKILL.md",
+        "description": "Original game development and production workflows. Reference for security audit."
+      },
+      {
+        "name": "settings",
+        "path": ".claude/skills/settings/SKILL.md",
+        "description": "Original game development and production workflows. Reference for settings."
+      },
+      {
+        "name": "setup-engine",
+        "path": ".claude/skills/setup-engine/SKILL.md",
+        "description": "Original game development and production workflows. Reference for setup engine."
+      },
+      {
+        "name": "skill-improve",
+        "path": ".claude/skills/skill-improve/SKILL.md",
+        "description": "Original game development and production workflows. Reference for skill improve."
+      },
+      {
+        "name": "skill-test",
+        "path": ".claude/skills/skill-test/SKILL.md",
+        "description": "Original game development and production workflows. Reference for skill test."
+      },
+      {
+        "name": "smoke-check",
+        "path": ".claude/skills/smoke-check/SKILL.md",
+        "description": "Original game development and production workflows. Reference for smoke check."
+      },
+      {
+        "name": "soak-test",
+        "path": ".claude/skills/soak-test/SKILL.md",
+        "description": "Original game development and production workflows. Reference for soak test."
+      },
+      {
+        "name": "sprint-plan",
+        "path": ".claude/skills/sprint-plan/SKILL.md",
+        "description": "Original game development and production workflows. Reference for sprint plan."
+      },
+      {
+        "name": "sprint-status",
+        "path": ".claude/skills/sprint-status/SKILL.md",
+        "description": "Original game development and production workflows. Reference for sprint status."
+      },
+      {
+        "name": "start",
+        "path": ".claude/skills/start/SKILL.md",
+        "description": "Original game development and production workflows. Reference for start."
+      },
+      {
+        "name": "story-done",
+        "path": ".claude/skills/story-done/SKILL.md",
+        "description": "Original game development and production workflows. Reference for story done."
+      },
+      {
+        "name": "story-readiness",
+        "path": ".claude/skills/story-readiness/SKILL.md",
+        "description": "Original game development and production workflows. Reference for story readiness."
+      },
+      {
+        "name": "team-audio",
+        "path": ".claude/skills/team-audio/SKILL.md",
+        "description": "Original game development and production workflows. Reference for team audio."
+      },
+      {
+        "name": "team-combat",
+        "path": ".claude/skills/team-combat/SKILL.md",
+        "description": "Original game development and production workflows. Reference for team combat."
+      },
+      {
+        "name": "team-level",
+        "path": ".claude/skills/team-level/SKILL.md",
+        "description": "Original game development and production workflows. Reference for team level."
+      },
+      {
+        "name": "team-live-ops",
+        "path": ".claude/skills/team-live-ops/SKILL.md",
+        "description": "Original game development and production workflows. Reference for team live ops."
+      },
+      {
+        "name": "team-narrative",
+        "path": ".claude/skills/team-narrative/SKILL.md",
+        "description": "Original game development and production workflows. Reference for team narrative."
+      },
+      {
+        "name": "team-polish",
+        "path": ".claude/skills/team-polish/SKILL.md",
+        "description": "Original game development and production workflows. Reference for team polish."
+      },
+      {
+        "name": "team-qa",
+        "path": ".claude/skills/team-qa/SKILL.md",
+        "description": "Original game development and production workflows. Reference for team qa."
+      },
+      {
+        "name": "team-release",
+        "path": ".claude/skills/team-release/SKILL.md",
+        "description": "Original game development and production workflows. Reference for team release."
+      },
+      {
+        "name": "team-ui",
+        "path": ".claude/skills/team-ui/SKILL.md",
+        "description": "Original game development and production workflows. Reference for team ui."
+      },
+      {
+        "name": "tech-debt",
+        "path": ".claude/skills/tech-debt/SKILL.md",
+        "description": "Original game development and production workflows. Reference for tech debt."
+      },
+      {
+        "name": "test-evidence-review",
+        "path": ".claude/skills/test-evidence-review/SKILL.md",
+        "description": "Original game development and production workflows. Reference for test evidence review."
+      },
+      {
+        "name": "test-flakiness",
+        "path": ".claude/skills/test-flakiness/SKILL.md",
+        "description": "Original game development and production workflows. Reference for test flakiness."
+      },
+      {
+        "name": "test-helpers",
+        "path": ".claude/skills/test-helpers/SKILL.md",
+        "description": "Original game development and production workflows. Reference for test helpers."
+      },
+      {
+        "name": "test-setup",
+        "path": ".claude/skills/test-setup/SKILL.md",
+        "description": "Original game development and production workflows. Reference for test setup."
+      },
+      {
+        "name": "ux-design",
+        "path": ".claude/skills/ux-design/SKILL.md",
+        "description": "Original game development and production workflows. Reference for ux design."
+      },
+      {
+        "name": "ux-review",
+        "path": ".claude/skills/ux-review/SKILL.md",
+        "description": "Original game development and production workflows. Reference for ux review."
+      },
+      {
+        "name": "vertical-slice",
+        "path": ".claude/skills/vertical-slice/SKILL.md",
+        "description": "Original game development and production workflows. Reference for vertical slice."
+      },
+      {
+        "name": "write-changelog",
+        "path": ".claude/skills/write-changelog/SKILL.md",
+        "description": "Original game development and production workflows. Reference for write changelog."
+      }
+    ]
+  },
+  {
+    "slug": "paid-ads",
+    "repository": "AgriciDaniel/claude-ads",
+    "revision": "660b53340df3a0fb58347d3b4ea5bd4feff3145b",
+    "description": "Paid advertising reporting and audit workflows.",
+    "skills": [
+      {
+        "name": "ads-amazon",
+        "path": "plugins/paid-ads/skills/ads-amazon/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads amazon."
+      },
+      {
+        "name": "ads-apple",
+        "path": "plugins/paid-ads/skills/ads-apple/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads apple."
+      },
+      {
+        "name": "ads-attribution",
+        "path": "plugins/paid-ads/skills/ads-attribution/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads attribution."
+      },
+      {
+        "name": "ads-audit",
+        "path": "plugins/paid-ads/skills/ads-audit/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads audit."
+      },
+      {
+        "name": "ads-budget",
+        "path": "plugins/paid-ads/skills/ads-budget/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads budget."
+      },
+      {
+        "name": "ads-competitor",
+        "path": "plugins/paid-ads/skills/ads-competitor/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads competitor."
+      },
+      {
+        "name": "ads-create",
+        "path": "plugins/paid-ads/skills/ads-create/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads create."
+      },
+      {
+        "name": "ads-creative",
+        "path": "plugins/paid-ads/skills/ads-creative/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads creative."
+      },
+      {
+        "name": "ads-dna",
+        "path": "plugins/paid-ads/skills/ads-dna/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads dna."
+      },
+      {
+        "name": "ads-generate",
+        "path": "plugins/paid-ads/skills/ads-generate/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads generate."
+      },
+      {
+        "name": "ads-google",
+        "path": "plugins/paid-ads/skills/ads-google/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads google."
+      },
+      {
+        "name": "ads-landing",
+        "path": "plugins/paid-ads/skills/ads-landing/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads landing."
+      },
+      {
+        "name": "ads-launch",
+        "path": "plugins/paid-ads/skills/ads-launch/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads launch."
+      },
+      {
+        "name": "ads-linkedin",
+        "path": "plugins/paid-ads/skills/ads-linkedin/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads linkedin."
+      },
+      {
+        "name": "ads-math",
+        "path": "plugins/paid-ads/skills/ads-math/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads math."
+      },
+      {
+        "name": "ads-meta",
+        "path": "plugins/paid-ads/skills/ads-meta/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads meta."
+      },
+      {
+        "name": "ads-microsoft",
+        "path": "plugins/paid-ads/skills/ads-microsoft/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads microsoft."
+      },
+      {
+        "name": "ads-monitor",
+        "path": "plugins/paid-ads/skills/ads-monitor/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads monitor."
+      },
+      {
+        "name": "ads-optimize",
+        "path": "plugins/paid-ads/skills/ads-optimize/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads optimize."
+      },
+      {
+        "name": "ads-photoshoot",
+        "path": "plugins/paid-ads/skills/ads-photoshoot/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads photoshoot."
+      },
+      {
+        "name": "ads-pinterest",
+        "path": "plugins/paid-ads/skills/ads-pinterest/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads pinterest."
+      },
+      {
+        "name": "ads-plan",
+        "path": "plugins/paid-ads/skills/ads-plan/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads plan."
+      },
+      {
+        "name": "ads-reddit",
+        "path": "plugins/paid-ads/skills/ads-reddit/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads reddit."
+      },
+      {
+        "name": "ads-report",
+        "path": "plugins/paid-ads/skills/ads-report/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads report."
+      },
+      {
+        "name": "ads-research",
+        "path": "plugins/paid-ads/skills/ads-research/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads research."
+      },
+      {
+        "name": "ads-server-side-tracking",
+        "path": "plugins/paid-ads/skills/ads-server-side-tracking/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads server side tracking."
+      },
+      {
+        "name": "ads-setup",
+        "path": "plugins/paid-ads/skills/ads-setup/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads setup."
+      },
+      {
+        "name": "ads-snapchat",
+        "path": "plugins/paid-ads/skills/ads-snapchat/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads snapchat."
+      },
+      {
+        "name": "ads-test",
+        "path": "plugins/paid-ads/skills/ads-test/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads test."
+      },
+      {
+        "name": "ads-tiktok",
+        "path": "plugins/paid-ads/skills/ads-tiktok/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads tiktok."
+      },
+      {
+        "name": "ads-validate",
+        "path": "plugins/paid-ads/skills/ads-validate/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads validate."
+      },
+      {
+        "name": "ads-x",
+        "path": "plugins/paid-ads/skills/ads-x/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads x."
+      },
+      {
+        "name": "ads-youtube",
+        "path": "plugins/paid-ads/skills/ads-youtube/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads youtube."
+      },
+      {
+        "name": "ads",
+        "path": "plugins/paid-ads/skills/ads/SKILL.md",
+        "description": "Paid advertising reporting and audit workflows. Reference for ads."
+      }
+    ]
+  },
+  {
+    "slug": "vibe-trading",
+    "repository": "HKUDS/Vibe-Trading",
+    "revision": "7ee39fc034287a390dc6e5da4b6095f779660f2b",
+    "description": "Market research and historical simulation workflow references.",
+    "skills": [
+      {
+        "name": "adr-hshare",
+        "path": "agent/src/skills/adr-hshare/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for adr hshare."
+      },
+      {
+        "name": "akshare",
+        "path": "agent/src/skills/akshare/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for akshare."
+      },
+      {
+        "name": "alpha-zoo",
+        "path": "agent/src/skills/alpha-zoo/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for alpha zoo."
+      },
+      {
+        "name": "ashare-pre-st-filter",
+        "path": "agent/src/skills/ashare-pre-st-filter/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for ashare pre st filter."
+      },
+      {
+        "name": "asset-allocation",
+        "path": "agent/src/skills/asset-allocation/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for asset allocation."
+      },
+      {
+        "name": "backtest-diagnose",
+        "path": "agent/src/skills/backtest-diagnose/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for backtest diagnose."
+      },
+      {
+        "name": "behavioral-finance",
+        "path": "agent/src/skills/behavioral-finance/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for behavioral finance."
+      },
+      {
+        "name": "bottleneck-hunter",
+        "path": "agent/src/skills/bottleneck-hunter/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for bottleneck hunter."
+      },
+      {
+        "name": "candlestick",
+        "path": "agent/src/skills/candlestick/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for candlestick."
+      },
+      {
+        "name": "ccxt",
+        "path": "agent/src/skills/ccxt/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for ccxt."
+      },
+      {
+        "name": "chanlun",
+        "path": "agent/src/skills/chanlun/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for chanlun."
+      },
+      {
+        "name": "commodity-analysis",
+        "path": "agent/src/skills/commodity-analysis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for commodity analysis."
+      },
+      {
+        "name": "convertible-bond",
+        "path": "agent/src/skills/convertible-bond/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for convertible bond."
+      },
+      {
+        "name": "corporate-events",
+        "path": "agent/src/skills/corporate-events/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for corporate events."
+      },
+      {
+        "name": "correlation-analysis",
+        "path": "agent/src/skills/correlation-analysis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for correlation analysis."
+      },
+      {
+        "name": "correlation-regime",
+        "path": "agent/src/skills/correlation-regime/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for correlation regime."
+      },
+      {
+        "name": "credit-analysis",
+        "path": "agent/src/skills/credit-analysis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for credit analysis."
+      },
+      {
+        "name": "cross-market-strategy",
+        "path": "agent/src/skills/cross-market-strategy/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for cross market strategy."
+      },
+      {
+        "name": "crypto-derivatives",
+        "path": "agent/src/skills/crypto-derivatives/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for crypto derivatives."
+      },
+      {
+        "name": "data-routing",
+        "path": "agent/src/skills/data-routing/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for data routing."
+      },
+      {
+        "name": "deep-company-series",
+        "path": "agent/src/skills/deep-company-series/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for deep company series."
+      },
+      {
+        "name": "defi-yield",
+        "path": "agent/src/skills/defi-yield/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for defi yield."
+      },
+      {
+        "name": "dividend-analysis",
+        "path": "agent/src/skills/dividend-analysis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for dividend analysis."
+      },
+      {
+        "name": "doc-reader",
+        "path": "agent/src/skills/doc-reader/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for doc reader."
+      },
+      {
+        "name": "earnings-forecast",
+        "path": "agent/src/skills/earnings-forecast/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for earnings forecast."
+      },
+      {
+        "name": "earnings-revision",
+        "path": "agent/src/skills/earnings-revision/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for earnings revision."
+      },
+      {
+        "name": "eastmoney",
+        "path": "agent/src/skills/eastmoney/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for eastmoney."
+      },
+      {
+        "name": "edgar-sec-filings",
+        "path": "agent/src/skills/edgar-sec-filings/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for edgar sec filings."
+      },
+      {
+        "name": "elliott-wave",
+        "path": "agent/src/skills/elliott-wave/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for elliott wave."
+      },
+      {
+        "name": "etf-analysis",
+        "path": "agent/src/skills/etf-analysis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for etf analysis."
+      },
+      {
+        "name": "event-driven",
+        "path": "agent/src/skills/event-driven/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for event driven."
+      },
+      {
+        "name": "execution-model",
+        "path": "agent/src/skills/execution-model/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for execution model."
+      },
+      {
+        "name": "factor-research",
+        "path": "agent/src/skills/factor-research/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for factor research."
+      },
+      {
+        "name": "financial-facts",
+        "path": "agent/src/skills/financial-facts/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for financial facts."
+      },
+      {
+        "name": "financial-statement",
+        "path": "agent/src/skills/financial-statement/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for financial statement."
+      },
+      {
+        "name": "fund-analysis",
+        "path": "agent/src/skills/fund-analysis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for fund analysis."
+      },
+      {
+        "name": "fundamental-filter",
+        "path": "agent/src/skills/fundamental-filter/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for fundamental filter."
+      },
+      {
+        "name": "geopolitical-risk",
+        "path": "agent/src/skills/geopolitical-risk/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for geopolitical risk."
+      },
+      {
+        "name": "global-macro",
+        "path": "agent/src/skills/global-macro/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for global macro."
+      },
+      {
+        "name": "harmonic",
+        "path": "agent/src/skills/harmonic/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for harmonic."
+      },
+      {
+        "name": "hedging-strategy",
+        "path": "agent/src/skills/hedging-strategy/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for hedging strategy."
+      },
+      {
+        "name": "hk-connect-flow",
+        "path": "agent/src/skills/hk-connect-flow/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for hk connect flow."
+      },
+      {
+        "name": "ichimoku",
+        "path": "agent/src/skills/ichimoku/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for ichimoku."
+      },
+      {
+        "name": "investor-lenses",
+        "path": "agent/src/skills/investor-lenses/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for investor lenses."
+      },
+      {
+        "name": "liquidation-heatmap",
+        "path": "agent/src/skills/liquidation-heatmap/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for liquidation heatmap."
+      },
+      {
+        "name": "macro-analysis",
+        "path": "agent/src/skills/macro-analysis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for macro analysis."
+      },
+      {
+        "name": "management-deep-dive",
+        "path": "agent/src/skills/management-deep-dive/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for management deep dive."
+      },
+      {
+        "name": "market-microstructure",
+        "path": "agent/src/skills/market-microstructure/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for market microstructure."
+      },
+      {
+        "name": "minute-analysis",
+        "path": "agent/src/skills/minute-analysis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for minute analysis."
+      },
+      {
+        "name": "ml-strategy",
+        "path": "agent/src/skills/ml-strategy/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for ml strategy."
+      },
+      {
+        "name": "mootdx",
+        "path": "agent/src/skills/mootdx/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for mootdx."
+      },
+      {
+        "name": "multi-factor",
+        "path": "agent/src/skills/multi-factor/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for multi factor."
+      },
+      {
+        "name": "okx-market",
+        "path": "agent/src/skills/okx-market/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for okx market."
+      },
+      {
+        "name": "onchain-analysis",
+        "path": "agent/src/skills/onchain-analysis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for onchain analysis."
+      },
+      {
+        "name": "options-advanced",
+        "path": "agent/src/skills/options-advanced/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for options advanced."
+      },
+      {
+        "name": "options-payoff",
+        "path": "agent/src/skills/options-payoff/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for options payoff."
+      },
+      {
+        "name": "options-strategy",
+        "path": "agent/src/skills/options-strategy/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for options strategy."
+      },
+      {
+        "name": "pair-trading",
+        "path": "agent/src/skills/pair-trading/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for pair trading."
+      },
+      {
+        "name": "performance-attribution",
+        "path": "agent/src/skills/performance-attribution/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for performance attribution."
+      },
+      {
+        "name": "perp-funding-basis",
+        "path": "agent/src/skills/perp-funding-basis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for perp funding basis."
+      },
+      {
+        "name": "pine-script",
+        "path": "agent/src/skills/pine-script/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for pine script."
+      },
+      {
+        "name": "private-company-research",
+        "path": "agent/src/skills/private-company-research/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for private company research."
+      },
+      {
+        "name": "quant-statistics",
+        "path": "agent/src/skills/quant-statistics/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for quant statistics."
+      },
+      {
+        "name": "quantlib-index",
+        "path": "agent/src/skills/quantlib-index/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for quantlib index."
+      },
+      {
+        "name": "regulatory-knowledge",
+        "path": "agent/src/skills/regulatory-knowledge/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for regulatory knowledge."
+      },
+      {
+        "name": "report-generate",
+        "path": "agent/src/skills/report-generate/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for report generate."
+      },
+      {
+        "name": "research-discipline",
+        "path": "agent/src/skills/research-discipline/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for research discipline."
+      },
+      {
+        "name": "research-goal",
+        "path": "agent/src/skills/research-goal/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for research goal."
+      },
+      {
+        "name": "risk-analysis",
+        "path": "agent/src/skills/risk-analysis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for risk analysis."
+      },
+      {
+        "name": "seasonal",
+        "path": "agent/src/skills/seasonal/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for seasonal."
+      },
+      {
+        "name": "sec-edgar",
+        "path": "agent/src/skills/sec-edgar/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for sec edgar."
+      },
+      {
+        "name": "sector-rotation",
+        "path": "agent/src/skills/sector-rotation/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for sector rotation."
+      },
+      {
+        "name": "sentiment-analysis",
+        "path": "agent/src/skills/sentiment-analysis/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for sentiment analysis."
+      },
+      {
+        "name": "shadow-account",
+        "path": "agent/src/skills/shadow-account/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for shadow account."
+      },
+      {
+        "name": "smc",
+        "path": "agent/src/skills/smc/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for smc."
+      },
+      {
+        "name": "social-media-intelligence",
+        "path": "agent/src/skills/social-media-intelligence/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for social media intelligence."
+      },
+      {
+        "name": "stablecoin-flow",
+        "path": "agent/src/skills/stablecoin-flow/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for stablecoin flow."
+      },
+      {
+        "name": "strategy-dev-manager",
+        "path": "agent/src/skills/strategy-dev-manager/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for strategy dev manager."
+      },
+      {
+        "name": "strategy-discovery",
+        "path": "agent/src/skills/strategy-discovery/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for strategy discovery."
+      },
+      {
+        "name": "strategy-generate",
+        "path": "agent/src/skills/strategy-generate/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for strategy generate."
+      },
+      {
+        "name": "technical-basic",
+        "path": "agent/src/skills/technical-basic/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for technical basic."
+      },
+      {
+        "name": "thesis-tracker",
+        "path": "agent/src/skills/thesis-tracker/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for thesis tracker."
+      },
+      {
+        "name": "token-unlock-treasury",
+        "path": "agent/src/skills/token-unlock-treasury/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for token unlock treasury."
+      },
+      {
+        "name": "trade-journal",
+        "path": "agent/src/skills/trade-journal/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for trade journal."
+      },
+      {
+        "name": "trading-plan",
+        "path": "agent/src/skills/trading-plan/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for trading plan."
+      },
+      {
+        "name": "tushare",
+        "path": "agent/src/skills/tushare/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for tushare."
+      },
+      {
+        "name": "us-etf-flow",
+        "path": "agent/src/skills/us-etf-flow/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for us etf flow."
+      },
+      {
+        "name": "valuation-model",
+        "path": "agent/src/skills/valuation-model/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for valuation model."
+      },
+      {
+        "name": "vnpy-export",
+        "path": "agent/src/skills/vnpy-export/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for vnpy export."
+      },
+      {
+        "name": "volatility",
+        "path": "agent/src/skills/volatility/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for volatility."
+      },
+      {
+        "name": "web-reader",
+        "path": "agent/src/skills/web-reader/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for web reader."
+      },
+      {
+        "name": "yfinance",
+        "path": "agent/src/skills/yfinance/SKILL.md",
+        "description": "Market research and historical simulation workflow references. Reference for yfinance."
+      }
+    ]
   }
 ]
