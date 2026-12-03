@@ -1,5 +1,7 @@
 # ERA-AI-SKILLS
 
+<img src="assets/era-ai-skills-icon.svg" alt="ERA AI Skills logo" width="120" height="120">
+
 546 public instruction-based skills. See [catalog](CATALOG.md) and [registry](registry.json).
 
 The [Promptifex workflow collection](PROMPTIFEX.md) covers 42 roles across Build, Design & Animate, Grow, Make and Run.
