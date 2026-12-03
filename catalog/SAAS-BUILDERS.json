@@ -1,0 +1,1870 @@
+{
+  "sources": [
+    {
+      "repo": "MartinOlivero/saas-builder",
+      "sha": "a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349",
+      "type": "multi-CLI agent plugin",
+      "license": "MIT declared in README",
+      "features": [
+        "saas-router",
+        "product-discovery",
+        "architecture-primer",
+        "ui-design",
+        "landing-page",
+        "design-taste-frontend",
+        "image-to-code",
+        "api-design",
+        "data-modeling",
+        "auth",
+        "multi-tenancy",
+        "integrations",
+        "ai-features",
+        "secure-coding",
+        "payments",
+        "rls-audit",
+        "frontend-performance",
+        "accessibility",
+        "technical-seo",
+        "pwa",
+        "pre-ship-security",
+        "deployment"
+      ]
+    },
+    {
+      "repo": "jatingargiitk/saas-builder",
+      "sha": "9def889b9ce5dc912f3ddade1f3c4ba560ee2e52",
+      "type": "CLI scaffold engine",
+      "license": "MIT declared in README",
+      "features": [
+        "React",
+        "TypeScript",
+        "Flask",
+        "SQLite",
+        "authentication",
+        "migrations",
+        "real-time",
+        "e-commerce template",
+        "CRM template",
+        "marketing template",
+        "default template",
+        "frontend-only",
+        "full-stack",
+        "external AI API credentials"
+      ]
+    },
+    {
+      "repo": "SaaStacked/saastack",
+      "sha": "b6001f05e7b3b15cfe1d7aa3e205cc04a9d5cef0",
+      "type": ".NET starter codebase",
+      "license": "review required; free and paid editions advertised",
+      "features": [
+        "modular monolith",
+        "clean architecture",
+        "domain-driven design",
+        "event sourcing",
+        "event-driven architecture",
+        "polyglot persistence",
+        "B2B/B2C multi-tenancy",
+        "authentication",
+        "authorization",
+        "management APIs",
+        "observability",
+        "unit integration E2E tests",
+        "Azure",
+        "AWS",
+        "provider adapters"
+      ]
+    },
+    {
+      "repo": "GetStream/awesome-saas-services",
+      "sha": "3aed8a47749c99729f926711cb50893124af1bd3",
+      "type": "curated directory",
+      "license": "directory does not establish licenses of linked services"
+    },
+    {
+      "repo": "georgezouq/awesome-saas",
+      "sha": "5b0f864022a64e5aa46073ce67b66d4600a5430b",
+      "type": "curated directory",
+      "license": "directory does not establish licenses of linked services"
+    }
+  ],
+  "skills": [
+    {
+      "name": "martin-saas-builder/saas-router",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: saas router"
+    },
+    {
+      "name": "martin-saas-builder/product-discovery",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: product discovery"
+    },
+    {
+      "name": "martin-saas-builder/architecture-primer",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: architecture primer"
+    },
+    {
+      "name": "martin-saas-builder/ui-design",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: ui design"
+    },
+    {
+      "name": "martin-saas-builder/landing-page",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: landing page"
+    },
+    {
+      "name": "martin-saas-builder/design-taste-frontend",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: design taste frontend"
+    },
+    {
+      "name": "martin-saas-builder/image-to-code",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: image to code"
+    },
+    {
+      "name": "martin-saas-builder/api-design",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: api design"
+    },
+    {
+      "name": "martin-saas-builder/data-modeling",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: data modeling"
+    },
+    {
+      "name": "martin-saas-builder/auth",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: auth"
+    },
+    {
+      "name": "martin-saas-builder/multi-tenancy",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: multi tenancy"
+    },
+    {
+      "name": "martin-saas-builder/integrations",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: integrations"
+    },
+    {
+      "name": "martin-saas-builder/ai-features",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: ai features"
+    },
+    {
+      "name": "martin-saas-builder/secure-coding",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: secure coding"
+    },
+    {
+      "name": "martin-saas-builder/payments",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: payments"
+    },
+    {
+      "name": "martin-saas-builder/rls-audit",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: rls audit"
+    },
+    {
+      "name": "martin-saas-builder/frontend-performance",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: frontend performance"
+    },
+    {
+      "name": "martin-saas-builder/accessibility",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: accessibility"
+    },
+    {
+      "name": "martin-saas-builder/technical-seo",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: technical seo"
+    },
+    {
+      "name": "martin-saas-builder/pwa",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: pwa"
+    },
+    {
+      "name": "martin-saas-builder/pre-ship-security",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: pre ship security"
+    },
+    {
+      "name": "martin-saas-builder/deployment",
+      "category": "saas-builder",
+      "status": "documented-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
+      "description": "Upstream SaaS lifecycle skill: deployment"
+    }
+  ],
+  "services": [
+    {
+      "name": "Stream",
+      "url": "https://getstream.io",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Algolia",
+      "url": "https://algolia.com",
+      "category": "Search",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Pusher",
+      "url": "https://pusher.com/",
+      "category": "SMS & Messaging",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Postman",
+      "url": "https://getpostman.com",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "SendBird",
+      "url": "https://sendbird.com/",
+      "category": "SMS & Messaging",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Auth0",
+      "url": "https://auth0.com",
+      "category": "Authentication",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Digits",
+      "url": "https://get.digits.com",
+      "category": "Our Favorites for 2020",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Crashlytics",
+      "url": "https://try.crashlytics.com",
+      "category": "Data, Analytics & Monitoring",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "MessageBird",
+      "url": "https://www.messagebird.com",
+      "category": "SMS & Messaging",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "KeenIO",
+      "url": "https://keen.io",
+      "category": "Data, Analytics & Monitoring",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Calendarific",
+      "url": "https://calendarific.com/",
+      "category": "Productivity & Organization",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Dataflow kit",
+      "url": "https://dataflowkit.com",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Crawlbase",
+      "url": "https://crawlbase.com/",
+      "category": "Data Analysis",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Hook0",
+      "url": "https://www.hook0.com/",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Scraper API",
+      "url": "https://www.scraperapi.com",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Plaid",
+      "url": "https://plaid.com",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "GitLab",
+      "url": "https://gitlab.com",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "DeveloperHub.io",
+      "url": "https://developerhub.io",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "SearchApi",
+      "url": "https://www.searchapi.io/",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "SerpApi",
+      "url": "https://serpapi.com",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Frolic",
+      "url": "https://github.com/FrolicOrg/Frolic",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "GitLab Pipelines by puzl.cloud",
+      "url": "https://gitlab-pipelines.puzl.cloud/",
+      "category": "Infrastructure, Engineering & APIs",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "HubSpot",
+      "url": "https://www.hubspot.com",
+      "category": "Sales",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "SalesforceIQ",
+      "url": "https://www.salesforceiq.com/",
+      "category": "Sales",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "RealtimeCRM",
+      "url": "https://realtimecrm.co.uk/",
+      "category": "Sales",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "AppSignal",
+      "url": "https://appsignal.com",
+      "category": "Data, Analytics & Monitoring",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Sentry",
+      "url": "https://sentry.io",
+      "category": "Data, Analytics & Monitoring",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Datadog",
+      "url": "https://datadoghq.com",
+      "category": "Data, Analytics & Monitoring",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "New Relic",
+      "url": "https://newrelic.com/?",
+      "category": "Data, Analytics & Monitoring",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Healthchecks.io",
+      "url": "https://healthchecks.io",
+      "category": "Data, Analytics & Monitoring",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "ImgIX",
+      "url": "https://imgix.com/",
+      "category": "Image Processing",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Cloudinary",
+      "url": "https://cloudinary.com",
+      "category": "Image Processing",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "ExtractTable.com",
+      "url": "https://extracttable.com",
+      "category": "Image Processing",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Image-Charts",
+      "url": "https://www.image-charts.com/",
+      "category": "Image Processing",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Slack",
+      "url": "https://slack.com/",
+      "category": "Productivity & Organization",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Trello",
+      "url": "https://trello.com/",
+      "category": "Productivity & Organization",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Taskade",
+      "url": "https://taskade.com/",
+      "category": "Productivity & Organization",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Reminder Bot",
+      "url": "https://reminderbot.io/",
+      "category": "Productivity & Organization",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Metatask",
+      "url": "https://metatask.io/",
+      "category": "Productivity & Organization",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Tefter",
+      "url": "https://tefter.io",
+      "category": "Productivity & Organization",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Twilio",
+      "url": "https://twilio.com/",
+      "category": "SMS & Messaging",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Layer",
+      "url": "https://layer.com",
+      "category": "SMS & Messaging",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "OneSignal",
+      "url": "https://onesignal.com",
+      "category": "SMS & Messaging",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Applozic",
+      "url": "https://www.applozic.com/",
+      "category": "SMS & Messaging",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Form2Channel",
+      "url": "https://form2channel.com/",
+      "category": "SMS & Messaging",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Cloud-IAM",
+      "url": "https://www.cloud-iam.com/",
+      "category": "Authentication",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "LoginRadius",
+      "url": "https://www.loginradius.com",
+      "category": "Authentication",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Digits",
+      "url": "https://digits.com",
+      "category": "Authentication",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Section.io",
+      "url": "https://section.io",
+      "category": "Content Delivery Networks (CDNs)",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Google Apps (Drive, Docs, Sheets, and Gmail)",
+      "url": "https://gsuite.google.com",
+      "category": "Email Hosting",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "SendGrid",
+      "url": "https://sendgrid.com/",
+      "category": "Outgoing Email Services",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "MailChimp",
+      "url": "https://mailchimp.com/",
+      "category": "Outgoing Email Services",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Mailgun",
+      "url": "https://www.mailgun.com/",
+      "category": "Outgoing Email Services",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Mandrill",
+      "url": "https://mandrill.com",
+      "category": "Outgoing Email Services",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Amazon Elasticsearch (AWS)",
+      "url": "https://aws.amazon.com/elasticsearch-service",
+      "category": "Search",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Stripe",
+      "url": "https://stripe.com",
+      "category": "Payment Processing",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Bill",
+      "url": "https://bill.com",
+      "category": "Payment Processing",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "JustWorks",
+      "url": "https://justworks.com",
+      "category": "Payroll",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Gusto",
+      "url": "https://gusto.com",
+      "category": "Payroll",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Recruiterbox",
+      "url": "http://recruiterbox.com/recruitment-software-demo/",
+      "category": "Recruiting",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Mapbox",
+      "url": "https://mapbox.com",
+      "category": "Mapping",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Stream Chat",
+      "url": "https://getstream.io/chat/",
+      "category": "Chat & Support",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Intercom",
+      "url": "https://intercom.com",
+      "category": "Chat & Support",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Desk",
+      "url": "https://desk.com",
+      "category": "Chat & Support",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Jitbit",
+      "url": "https://www.jitbit.com",
+      "category": "Chat & Support",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Kommunicate",
+      "url": "https://www.kommunicate.io/",
+      "category": "Chat & Support",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Buffer",
+      "url": "https://buffer.com",
+      "category": "Social Media",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Crowdfire",
+      "url": "https://crowdfireapp.com",
+      "category": "Social Media",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "ManageFlitter",
+      "url": "https://manageflitter.com/",
+      "category": "Social Media",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Amazon Web Services (AWS) Route 53",
+      "url": "https://aws.amazon.com/route53/",
+      "category": "DNS",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Cloudflare",
+      "url": "https://cloudflare.com",
+      "category": "DNS",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Compose",
+      "url": "https://compose.com",
+      "category": "Database Hosting",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Invision",
+      "url": "https://www.invisionapp.com/",
+      "category": "Design",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Virushee",
+      "url": "https://virushee.com/",
+      "category": "Security",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "IBM Watson",
+      "url": "https://developer.ibm.com/watson/",
+      "category": "Machine Learning",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Google Prediction API",
+      "url": "https://cloud.google.com/prediction/docs",
+      "category": "Machine Learning",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Big ML",
+      "url": "https://bigml.com/api/",
+      "category": "Machine Learning",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Hull",
+      "url": "https://www.hull.io/",
+      "category": "Customer Data Management",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Tipe",
+      "url": "https://tipe.io",
+      "category": "Content Management Systems",
+      "source": "https://github.com/GetStream/awesome-saas-services/blob/3aed8a47749c99729f926711cb50893124af1bd3/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "SaaS创业路线图",
+      "url": "https://book.douban.com/subject/35079444/",
+      "category": "Book",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "硅谷蓝图",
+      "url": "https://book.douban.com/subject/33407572/",
+      "category": "Book",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "宜搭",
+      "url": "https://www.aliwork.com/",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Linx",
+      "url": "https://linx.software",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Qing Flow",
+      "url": "https://qingflow.com/",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Hipa",
+      "url": "https://hipacloud.com/",
+      "category": "Docs",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Microsoft Power",
+      "url": "https://powerplatform.microsoft.com/en-us/",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "腾讯云微搭",
+      "url": "https://cloud.tencent.com/product/weda",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "氚云",
+      "url": "https://h3yun.com/",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "简道云",
+      "url": "https://www.jiandaoyun.com/",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "IVS",
+      "url": "https://www.ivx.cn/",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "teleportHQ",
+      "url": "https://teleporthq.io/",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "AppSmith",
+      "url": "https://github.com/appsmithorg/appsmith",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Meetup",
+      "url": "https://www.meetup.com/",
+      "category": "Information",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Owler",
+      "url": "https://corp.owler.com/",
+      "category": "Information",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "IntelCue",
+      "url": "https://www.intelcue.ai",
+      "category": "Information",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "RemoteClub",
+      "url": "https://remoteclub.io/?ref=producthunt",
+      "category": "Information",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Baremetrics",
+      "url": "https://baremetrics.com/",
+      "category": "Data Analysis",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Beton Inspector",
+      "url": "https://github.com/getbeton/inspector",
+      "category": "Data Analysis",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "GrowingIO",
+      "url": "https://www.growingio.com/",
+      "category": "Data Analysis",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "BDP",
+      "url": "https://me.bdp.cn/home.html",
+      "category": "Data Analysis",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "ChartCube",
+      "url": "https://chartcube.alipay.com/",
+      "category": "Data Analysis",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "小葫芦",
+      "url": "https://www.xiaohulu.com/gonghui/",
+      "category": "Data Analysis",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Notion",
+      "url": "https://www.notion.so/product",
+      "category": "Project & Team Management",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "KissFlow",
+      "url": "https://kissflow.com/",
+      "category": "Project & Team Management",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Teambition",
+      "url": "https://www.teambition.com/",
+      "category": "Project & Team Management",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Ones",
+      "url": "https://ones.ai/",
+      "category": "Project & Team Management",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "XDeveloper",
+      "url": "https://x-developer.cn/",
+      "category": "Project & Team Management",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Taskade",
+      "url": "https://www.taskade.com/spaces/rshcAWanYLxmWNq4",
+      "category": "Project & Team Management",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "PingCode",
+      "url": "https://pingcode.com/",
+      "category": "Project & Team Management",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "DayOneLead",
+      "url": "https://dayonelead.com",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "AnswerLens",
+      "url": "https://app.sfdj.net/",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "WebCoreLab",
+      "url": "https://webcorelab.com",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "灵犀",
+      "url": "https://www.getlingxi.com/",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "智趣百川",
+      "url": "https://www.scrmtech.com/marketing.html",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "微擎",
+      "url": "https://www.w7.cc/",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "CRMEB",
+      "url": "http://www.crmeb.com/",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "framer",
+      "url": "https://www.framer.com/",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "SocialGrep Reddit Alerts",
+      "url": "https://socialgrep.com/alerts",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Awesome Agentic Commerce",
+      "url": "https://github.com/MentionNetwork/awesome-agentic-commerce",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "SquareSpace",
+      "url": "https://www.squarespace.com/",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "EditorX",
+      "url": "https://editorx.com/",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "findmemail.io",
+      "url": "https://findmemail.io",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "PagesRUs",
+      "url": "https://pagesrus.com",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "SalesLabel",
+      "url": "https://sales-label.com",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Shotlingo",
+      "url": "https://shotlingo.com",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Screpy",
+      "url": "https://screpy.com/",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "GetAppNiche",
+      "url": "https://getappniche.com/",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "NotFair",
+      "url": "https://github.com/nowork-studio/NotFair",
+      "category": "Marketing",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Airtable",
+      "url": "https://airtable.com/",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Huozige",
+      "url": "https://www.grapecity.com.cn/solutions/huozige",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "艾拉云",
+      "url": "https://www.illacloud.com/zh-CN",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Storyteller",
+      "url": "https://storyteller.webzard.io/?utm_source=juejin&utm_medium=post",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "sunmao",
+      "url": "https://github.com/smartxworks/sunmao-ui",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "illa-builder",
+      "url": "https://github.com/illacloud/illa-builder",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "nocobase",
+      "url": "https://www.nocobase.com/",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Mautic",
+      "url": "https://www.mautic.org",
+      "category": "Low & No Code Platform",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Craft",
+      "url": "https://www.craft.do/",
+      "category": "Docs",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "DrawOnPDF",
+      "url": "https://www.goodannotations.com/tools/draw-on-pdf",
+      "category": "Docs",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "MySlide",
+      "url": "https://myslide.cn/",
+      "category": "Docs",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Prezi",
+      "url": "https://prezi.com",
+      "category": "Docs",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "幕布",
+      "url": "https://mubu.com/",
+      "category": "Docs",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Dataku",
+      "url": "https://dataku.ai/",
+      "category": "Docs",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "DokuTrak",
+      "url": "https://dokutrak.com",
+      "category": "Docs",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "AnveVoice",
+      "url": "https://anvevoice.app",
+      "category": "AI",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Donna",
+      "url": "https://www.donna.legal/",
+      "category": "AI",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Hermes",
+      "url": "https://buildwithhermes.com",
+      "category": "AI",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Lobe",
+      "url": "https://lobe.ai/",
+      "category": "AI",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "wombo.art",
+      "url": "https://app.wombo.art/",
+      "category": "AI",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Vedika",
+      "url": "https://vedika.io/",
+      "category": "AI",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Hellomatik",
+      "url": "https://hellomatik.com",
+      "category": "AI",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Frame",
+      "url": "https://framevr.io/",
+      "category": "VR",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Codepen",
+      "url": "https://codepen.io/",
+      "category": "Online Coding & Code Share",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Figma",
+      "url": "https://www.figma.com/",
+      "category": "Product & Design",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "igly.ai",
+      "url": "https://igly.ai/",
+      "category": "Product & Design",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Zeplin",
+      "url": "https://zeplin.io/",
+      "category": "Product & Design",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Whimsical",
+      "url": "https://whimsical.com/",
+      "category": "Product & Design",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Lanhu",
+      "url": "https://lanhuapp.com/web/#/item",
+      "category": "Product & Design",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "图怪兽",
+      "url": "https://818ps.com",
+      "category": "Product & Design",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "uizard",
+      "url": "https://uizard.io/",
+      "category": "Product & Design",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "proto",
+      "url": "https://proto.io/",
+      "category": "Product & Design",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "包小盒",
+      "url": "https://baoxiaohe.com",
+      "category": "Product & Design",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "MasterGo",
+      "url": "https://mastergo.com/",
+      "category": "Product & Design",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Disqus",
+      "url": "https://disqus.com/",
+      "category": "Discussion",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Webflow",
+      "url": "https://webflow.com/",
+      "category": "CMS & Website",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Linkz.ai",
+      "url": "https://linkz.ai",
+      "category": "CMS & Website",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "LinkyPO",
+      "url": "https://linkypo.com",
+      "category": "CMS & Website",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Sentry",
+      "url": "https://sentry.io/welcome/",
+      "category": "Log Analysis",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "loggly",
+      "url": "https://www.loggly.com/",
+      "category": "Log Analysis",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "API Status Check",
+      "url": "https://apistatuscheck.com",
+      "category": "Log Analysis",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Muscula",
+      "url": "https://muscula.com/",
+      "category": "Log Analysis",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "悟空CRM",
+      "url": "https://www.bt.cn/",
+      "category": "CRM & HR",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "DeskLeap",
+      "url": "https://deskleap.io",
+      "category": "CRM & HR",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "北森锐途",
+      "url": "https://www.beisen.com/product/evaluation/glzh/?utm_source=GL_bd_cpxf_glrycp&utm_medium=bdsem&utm_term=%E6%B5%8B%E8%AF%84%E4%BA%91-%E7%BB%86%E5%88%86%E8%AF%8D&utm_content=%E7%AE%A1%E7%90%86%E4%BA%BA%E5%91%98%E7%BB%BC%E5%90%88%E6%B5%8B%E8%AF%84&utm_campaign=%E9%94%90%E9%80%94&e_matchtype=1&e_creative=14648159205&e_adposition=cl1&e_pagenum=1&e_keywordid=102315230595&e_keywordid2=102315230595",
+      "category": "CRM & HR",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "NextCloud",
+      "url": "https://nextcloud.com",
+      "category": "Cloud Services",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "DeployBase",
+      "url": "https://deploybase.io",
+      "category": "Cloud Services",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "影刀",
+      "url": "https://www.winrobot360.com/Automation.html",
+      "category": "RPA",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "Pixilart",
+      "url": "https://www.pixilart.com/",
+      "category": "Art & Game Design",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "UserTesting",
+      "url": "https://www.usertesting.com/",
+      "category": "User Experience",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    },
+    {
+      "name": "MeterCall",
+      "url": "https://metercall.ai/?v=c&src=github",
+      "category": "User Experience",
+      "source": "https://github.com/georgezouq/awesome-saas/blob/5b0f864022a64e5aa46073ce67b66d4600a5430b/README.md",
+      "status": "directory-reference-unverified",
+      "license": "unknown",
+      "installed": false
+    }
+  ],
+  "notes": "Source references only. No upstream code installed. Service availability, licensing and costs must be checked. README skill count discrepancies resolved by enumerating table entries."
+}
