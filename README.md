@@ -12,7 +12,20 @@ The [plugin and skill collection](catalog/UPSTREAM.md) covers OpenFilm, Blotato 
 
 Install selected Claude Code plugins through the [ERA Claude Code marketplace](catalog/UPSTREAM.md#claude-code-marketplace).
 
-## Discover and install
+## Discover and run with OX
+
+OX searches the ERA registry and upstream indexes, then routes supported text workflows to Codex. Run it from the checkout or install a reviewed revision with the [cross-platform installation guide](docs/INSTALL.md).
+
+```sh
+python3 tools/ox.py discover license
+python3 tools/ox.py route "Write a frontend test plan"
+python3 tools/ox.py doctor
+python3 tools/ox.py run "Write a frontend test plan for a fictional profile screen."
+```
+
+See the [component and dependency audit](docs/AUDIT.md) for implementation status, reviewed execution routes, generated catalogs and upstream prerequisites.
+
+## Discover and install individual skills
 
 Python 3.9 or newer. No third-party dependencies.
 

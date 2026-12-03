@@ -1,0 +1,4 @@
+*.sh text eol=lf
+skills/quality-assurance/skill-license-review/SKILL.md text eol=lf
+skills/skill-factory/skill-documentation/SKILL.md text eol=lf
+skills/*/frontend-test-plan/SKILL.md text eol=lf
