@@ -676,5 +676,18 @@
         "description": "Plan shots, storyboards and character references on the Studio canvas."
       }
     ]
+  },
+  {
+    "slug": "moli-os",
+    "repository": "rudy-io/moli-os",
+    "revision": "01f4345e91eb0e82c93b6453519b924c435ebd90",
+    "description": "Agent-native home automation in Rust with a dashboard, device integrations and MCP.",
+    "skills": [
+      {
+        "name": "installer-moli",
+        "path": ".claude/skills/installer-moli/SKILL.md",
+        "description": "Install Moli OS, add smart-home devices, migrate from Home Assistant or troubleshoot an installation."
+      }
+    ]
   }
 ]

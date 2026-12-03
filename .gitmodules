@@ -1,0 +1,3 @@
+[submodule "vendor/moli-os"]
+	path = vendor/moli-os
+	url = https://github.com/rudy-io/moli-os.git
