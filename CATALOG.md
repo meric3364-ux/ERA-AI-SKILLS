@@ -609,6 +609,12 @@ Instruction drafts, not certified or live integrations.
 
 ## upstream
 
+- [agent-reach/setup](https://github.com/Panniantong/Agent-Reach/blob/8d9ecc1f5521fe7d223cde782aaa4005695e2671/docs/install.md) — Standalone tools for retrieving public web content through supported sources.
+- [agents/accessibility-compliance](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/accessibility-compliance/.claude-plugin/plugin.json) — Review and test accessibility.
+- [agents/documentation-standards](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/.claude-plugin/plugin.json) — Document internal systems and keep source provenance.
+- [agents/marketplace](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/.claude-plugin/marketplace.json) — Claude Code Workflows, a collection of engineering plugins and agents.
+- [agents/unit-testing](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/unit-testing/.claude-plugin/plugin.json) — Design and maintain unit tests.
+- [autoharness/autoharness](https://github.com/tigerless-labs/autoharness/blob/33eeb0bce0f5b5cf2958797edcc90024f5f285eb/.claude-plugin/plugin.json) — Extract reusable skills from agent work and feedback.
 - [blotato-contentskills/brand-brief](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/brand-brief/SKILL.md) — Define the audience, brand voice, content pillars, and messaging for a creator or brand.
 - [blotato-contentskills/content-coach](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/content-coach/SKILL.md) — Select topics and formats and turn content goals into a practical plan.
 - [blotato-contentskills/generate](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/generate/SKILL.md) — Generate optional AI footage for video projects using a connected generation service.
@@ -621,7 +627,23 @@ Instruction drafts, not certified or live integrations.
 - [blotato-contentskills/repurpose](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/repurpose/SKILL.md) — Adapt a long-form source into platform-specific posts and short video scripts.
 - [blotato-contentskills/setup](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/setup/SKILL.md) — Set up the ContentSkills local video tools and dashboard.
 - [blotato-contentskills/viral-hooks](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/viral-hooks/SKILL.md) — Draft opening lines for social posts and short-form videos.
+- [career-ops/career-ops](https://github.com/career-ops-hq/career-ops/blob/e74d769c0b1582b0a9efa1e99183a0b3dc8b5d40/.claude-plugin/plugin.json) — Research roles and prepare CVs, cover letters and interview materials.
+- [cc-safety-net/cc-safety-net](https://github.com/kenryu42/cc-safety-net/blob/d67809786563b8da7ea58808b9e55ed8ea277e5f/.claude-plugin/plugin.json) — Block destructive commands and protect secrets through a pre-execution hook.
+- [claude-mem/setup](https://github.com/thedotmack/claude-mem/blob/09f100c2b428451f40825ee34d482ed892d01634/README.md) — Capture and retrieve useful Claude Code session context across sessions.
+- [claude-octopus/octo](https://github.com/nyldn/claude-octopus/blob/e9b8107f1d09ec9012dc36e1958161dfacff049c/.claude-plugin/plugin.json) — Compare research, designs and code using multiple model providers.
+- [claude-plugins-official/frontend-design](https://github.com/anthropics/claude-plugins-official/blob/e599fbcef8b361848e833ec5e3f5de10f450dac7/plugins/frontend-design/.claude-plugin/plugin.json) — Create distinctive frontend interfaces.
+- [claude-plugins-official/marketplace](https://github.com/anthropics/claude-plugins-official/blob/e599fbcef8b361848e833ec5e3f5de10f450dac7/.claude-plugin/marketplace.json) — Anthropic's plugin collection. Its own marketplace lists the complete set.
+- [claude-plugins-official/plugin-dev](https://github.com/anthropics/claude-plugins-official/blob/e599fbcef8b361848e833ec5e3f5de10f450dac7/plugins/plugin-dev/.claude-plugin/plugin.json) — Develop and validate Claude Code plugins.
+- [claude-skills/marketplace](https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/.claude-plugin/marketplace.json) — Product, marketing and operational skill collections.
+- [claude-skills/product-skills](https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/product-team/.claude-plugin/plugin.json) — Plan product discovery, research, experiments and roadmaps.
+- [claus/setup](https://github.com/clrgit/claude-claus/blob/8c5f6218c95f01ead9f658358859734e1d99a8f7/README.md) — Likely match for Claus. Use the publisher setup for the standalone Claude Code session dashboard.
+- [compound-engineering/compound-engineering](https://github.com/EveryInc/compound-engineering-plugin/blob/2346bcd68bb2958fc6404e894ecf1f98ceb44e45/.claude-plugin/plugin.json) — Plan, review and capture reusable engineering decisions.
+- [design-extract/designlang](https://github.com/Manavarya09/design-extract/blob/19a8b53c09c2e9dbc1f69c488b6bb14db4797a23/.claude-plugin/plugin.json) — Extract design tokens and audit accessibility on sites you are authorized to analyze.
 - [diagram-design/diagram-design](https://github.com/cathrynlavery/diagram-design/blob/528743494ac53dcbeef847597145b7d604601efb/skills/diagram-design/SKILL.md) — Create a branded diagram or redraw a supplied diagram as standalone HTML with SVG.
+- [elephant-goldfish-model/egm](https://github.com/google/elephant-goldfish-model/blob/41e31c5b748f8cfabd3a4c8030c2a5c6b8dbffaf/.claude-plugin/plugin.json) — Draft and independently review software specifications.
+- [fast-jev-compaction/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction/blob/e3f262a7f4d42bd8dd32ced30d26176f7cb545b0/.claude-plugin/plugin.json) — Use TypeSafe Jev to compact Claude Code session context.
+- [floorplan/floorplan](https://github.com/haydenschmitty/floorplan/blob/94f81b463b7617e06d873ac71323ce71644c8399/.claude-plugin/plugin.json) — Create an interactive architecture map for a codebase.
+- [harness/harness](https://github.com/revfactory/harness/blob/92d9f1b29e7af81acebf51a9fcd1832e739a1414/.claude-plugin/plugin.json) — Design specialized agent teams and their skills.
 - [hyperframes/figma](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/figma/SKILL.md) — Turn Figma designs into motion-ready HyperFrames compositions.
 - [hyperframes/hyperframes](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/hyperframes/SKILL.md) — Author HTML video compositions with captions, voiceovers and animation.
 - [hyperframes/hyperframes-cli](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/hyperframes-cli/SKILL.md) — Manage HyperFrames projects with the rendering and validation CLI.
@@ -631,6 +653,8 @@ Instruction drafts, not certified or live integrations.
 - [hyperframes/reverse-any-video](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/reverse-any-video/SKILL.md) — Study the structure and motion of video footage you own or have permission to use.
 - [hyperframes/slideshow](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/slideshow/SKILL.md) — Build HTML slide decks with presenter mode.
 - [hyperframes/style-sampling](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/style-sampling/SKILL.md) — Explore distinct visual directions for a video series.
+- [i-have-adhd/i-have-adhd](https://github.com/ayghri/i-have-adhd/blob/08ef2113990e2578f5f3097763211f0d53dc0f87/.claude-plugin/plugin.json) — Make coding-assistant responses easier to scan and act on.
+- [marketingskills/marketing-skills](https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/.claude-plugin/plugin.json) — Apply marketing workflows for copy, SEO, analytics and conversion.
 - [matt-pocock-skills/ask-matt](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/ask-matt/SKILL.md) — Apply engineering guidance to a concrete development decision.
 - [matt-pocock-skills/code-review](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/code-review/SKILL.md) — Review changes for defects, regressions and test gaps.
 - [matt-pocock-skills/codebase-design](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/codebase-design/SKILL.md) — Design a codebase around modules and their interfaces.
@@ -658,5 +682,12 @@ Instruction drafts, not certified or live integrations.
 - [matt-pocock-skills/wayfinder](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/wayfinder/SKILL.md) — Orient an agent in a codebase and find relevant project context.
 - [matt-pocock-skills/wizard](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/wizard/SKILL.md) — Guide a user through a series of project decisions.
 - [matt-pocock-skills/writing-for-agents](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/writing-for-agents/SKILL.md) — Write project documentation an agent can navigate and use.
+- [memsearch/memsearch](https://github.com/zilliztech/memsearch/blob/b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf/plugins/claude-code/.claude-plugin/plugin.json) — Store and retrieve session context using Markdown and a vector-backed memory index.
+- [pixelfx/pixelfx](https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/.claude-plugin/plugin.json) — Create and adapt pixel-art effects for games and web projects.
+- [planning-with-files/planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/fcd8e8c6657043b540e92665af2dff56237aa221/.claude-plugin/plugin.json) — Keep plans, findings and progress in project files across sessions.
+- [ponytail/ponytail](https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.claude-plugin/plugin.json) — Guide coding agents toward simpler implementations and less unnecessary code.
+- [universal-modder/universal-modder](https://github.com/rehan-remade/universal-modder/blob/a34eae75732d7fd5e7810abde188063e72829525/.claude-plugin/plugin.json) — Build assets, mods and showcases for owned games in supported modding environments.
+- [unslop/unslop](https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/.claude-plugin/plugin.json) — Review and refine web interface design.
+- [vibe-wise/vibe-wise](https://github.com/nykooi1/vibe-wise/blob/eefb53df406ab89e31444684ff32c1df205221f8/.claude-plugin/plugin.json) — Learn how a codebase works while the agent makes changes.
 - [voicestudio/voicestudio](https://github.com/debpalash/VoiceStudio/blob/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d/skills/voicestudio/SKILL.md) — Generate, dub and transcribe audio using a local VoiceStudio installation.
 - [voicestudio/voicestudio-maintainer](https://github.com/debpalash/VoiceStudio/blob/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d/skills/voicestudio-maintainer/SKILL.md) — Maintain and release the VoiceStudio desktop application and backend.

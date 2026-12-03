@@ -15,6 +15,48 @@ The links below point to the publishers’ setup instructions. In the [catalog](
 
 Search with `python3 tools/search_skills.py --category upstream` or use the same category in the ERA MCP `search_skills` tool. The Matt Pocock references cover the upstream `engineering` and `productivity` collections. HyperFrames references cover the published root `skills/` collection.
 
+## Claude Code marketplace
+
+Add the ERA marketplace in Claude Code or from your terminal. Install the plugin IDs you want from the table below.
+
+```sh
+claude plugin marketplace add https://github.com/meric3364-ux/ERA-AI-SKILLS.git
+claude plugin install planning-with-files@era-ai-skills
+claude plugin list
+```
+
+Each marketplace entry points to a specific upstream commit. After a new ERA release, run `claude plugin marketplace update era-ai-skills` followed by `claude plugin update <id>@era-ai-skills` for the plugins you use. Review the publisher's setup for runtime dependencies and service configuration. Claude Mem and Memsearch retain session context. Fast Jev Compaction uses a TypeSafe API key and sends session context to that service. Claude Octopus can use separately configured model providers.
+
+| Project | ERA plugin ID | Purpose |
+| --- | --- | --- |
+| [agent-reach](https://github.com/Panniantong/Agent-Reach) | Publisher setup | Standalone tools for retrieving public web content through supported sources. |
+| [agents](https://github.com/wshobson/agents) | `accessibility-compliance`, `documentation-standards`, `unit-testing` | Claude Code Workflows, a collection of engineering plugins and agents. |
+| [autoharness](https://github.com/tigerless-labs/autoharness) | `autoharness` | Extract reusable skills from agent work and feedback. |
+| [career-ops](https://github.com/career-ops-hq/career-ops) | `career-ops` | Research roles and prepare CVs, cover letters and interview materials. |
+| [cc-safety-net](https://github.com/kenryu42/cc-safety-net) | `cc-safety-net` | Block destructive commands and protect secrets through a pre-execution hook. |
+| [claude-mem](https://github.com/thedotmack/claude-mem#installation) | Publisher setup | Capture and retrieve useful Claude Code session context across sessions. |
+| [claude-octopus](https://github.com/nyldn/claude-octopus) | `octo` | Compare research, designs and code using multiple model providers. |
+| [claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | `frontend-design`, `plugin-dev` | Anthropic's plugin collection. Its own marketplace lists the complete set. |
+| [claude-skills](https://github.com/alirezarezvani/claude-skills) | `product-skills` | Product, marketing and operational skill collections. |
+| [claus](https://github.com/clrgit/claude-claus) | Publisher setup | Likely match for the captured Claus entry. Runs and monitors Claude Code sessions in a browser. |
+| [compound-engineering](https://github.com/EveryInc/compound-engineering-plugin) | `compound-engineering` | Plan, review and capture reusable engineering decisions. |
+| [design-extract](https://github.com/Manavarya09/design-extract) | `designlang` | Extract design tokens and audit accessibility on sites you are authorized to analyze. |
+| [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | `egm` | Draft and independently review software specifications. |
+| [fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) | `fast-jev-compaction` | Use TypeSafe Jev to compact Claude Code session context. |
+| [floorplan](https://github.com/haydenschmitty/floorplan) | `floorplan` | Create an interactive architecture map for a codebase. |
+| [harness](https://github.com/revfactory/harness) | `harness` | Design specialized agent teams and their skills. |
+| [i-have-adhd](https://github.com/ayghri/i-have-adhd) | `i-have-adhd` | Make coding-assistant responses easier to scan and act on. |
+| [marketingskills](https://github.com/coreyhaines31/marketingskills) | `marketing-skills` | Apply marketing workflows for copy, SEO, analytics and conversion. |
+| [memsearch](https://github.com/zilliztech/memsearch) | `memsearch` | Store and retrieve session context using Markdown and a vector-backed memory index. |
+| [pixelfx](https://github.com/patch-gg/pixelfx) | `pixelfx` | Create and adapt pixel-art effects for games and web projects. |
+| [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | `planning-with-files` | Keep plans, findings and progress in project files across sessions. |
+| [ponytail](https://github.com/DietrichGebert/ponytail) | `ponytail` | Guide coding agents toward simpler implementations and less unnecessary code. |
+| [universal-modder](https://github.com/rehan-remade/universal-modder) | `universal-modder` | Build assets, mods and showcases for owned games in supported modding environments. |
+| [unslop](https://github.com/heydamir/unslop) | `unslop` | Review and refine web interface design. |
+| [vibe-wise](https://github.com/nykooi1/vibe-wise) | `vibe-wise` | Learn how a codebase works while the agent makes changes. |
+
+Anthropic, Agents and Claude Skills maintain larger marketplaces. ERA provides the plugins listed above and indexes the publishers' marketplace manifests for their remaining entries. Agent Reach and Claus use standalone installations. Claude Code reserves the `claude-mem` name for new third-party marketplace entries, so use the publisher's installation instructions for Claude Mem.
+
 ## Blotato integrations and resources
 
 | Resource | What it provides | Source |

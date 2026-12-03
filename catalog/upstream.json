@@ -293,5 +293,360 @@
         "description": "Draft opening lines for social posts and short-form videos."
       }
     ]
+  },
+  {
+    "slug": "ponytail",
+    "repository": "DietrichGebert/ponytail",
+    "revision": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+    "description": "Guide coding agents toward simpler implementations and less unnecessary code.",
+    "skills": [
+      {
+        "name": "ponytail",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Guide coding agents toward simpler implementations and less unnecessary code."
+      }
+    ]
+  },
+  {
+    "slug": "i-have-adhd",
+    "repository": "ayghri/i-have-adhd",
+    "revision": "08ef2113990e2578f5f3097763211f0d53dc0f87",
+    "description": "Make coding-assistant responses easier to scan and act on.",
+    "skills": [
+      {
+        "name": "i-have-adhd",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Make coding-assistant responses easier to scan and act on."
+      }
+    ]
+  },
+  {
+    "slug": "planning-with-files",
+    "repository": "OthmanAdi/planning-with-files",
+    "revision": "fcd8e8c6657043b540e92665af2dff56237aa221",
+    "description": "Keep plans, findings and progress in project files across sessions.",
+    "skills": [
+      {
+        "name": "planning-with-files",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Keep plans, findings and progress in project files across sessions."
+      }
+    ]
+  },
+  {
+    "slug": "universal-modder",
+    "repository": "rehan-remade/universal-modder",
+    "revision": "a34eae75732d7fd5e7810abde188063e72829525",
+    "description": "Build assets, mods and showcases for owned games in supported modding environments.",
+    "skills": [
+      {
+        "name": "universal-modder",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Build assets, mods and showcases for owned games in supported modding environments."
+      }
+    ]
+  },
+  {
+    "slug": "design-extract",
+    "repository": "Manavarya09/design-extract",
+    "revision": "19a8b53c09c2e9dbc1f69c488b6bb14db4797a23",
+    "description": "Extract design tokens and audit accessibility on sites you are authorized to analyze.",
+    "skills": [
+      {
+        "name": "designlang",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Extract design tokens and audit accessibility on sites you are authorized to analyze."
+      }
+    ]
+  },
+  {
+    "slug": "compound-engineering",
+    "repository": "EveryInc/compound-engineering-plugin",
+    "revision": "2346bcd68bb2958fc6404e894ecf1f98ceb44e45",
+    "description": "Plan, review and capture reusable engineering decisions.",
+    "skills": [
+      {
+        "name": "compound-engineering",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Plan, review and capture reusable engineering decisions."
+      }
+    ]
+  },
+  {
+    "slug": "pixelfx",
+    "repository": "patch-gg/pixelfx",
+    "revision": "5294518ce7c72e48b6100a744596e0acf57f2826",
+    "description": "Create and adapt pixel-art effects for games and web projects.",
+    "skills": [
+      {
+        "name": "pixelfx",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Create and adapt pixel-art effects for games and web projects."
+      }
+    ]
+  },
+  {
+    "slug": "claude-octopus",
+    "repository": "nyldn/claude-octopus",
+    "revision": "e9b8107f1d09ec9012dc36e1958161dfacff049c",
+    "description": "Compare research, designs and code using multiple model providers.",
+    "skills": [
+      {
+        "name": "octo",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Compare research, designs and code using multiple model providers."
+      }
+    ]
+  },
+  {
+    "slug": "elephant-goldfish-model",
+    "repository": "google/elephant-goldfish-model",
+    "revision": "41e31c5b748f8cfabd3a4c8030c2a5c6b8dbffaf",
+    "description": "Draft and independently review software specifications.",
+    "skills": [
+      {
+        "name": "egm",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Draft and independently review software specifications."
+      }
+    ]
+  },
+  {
+    "slug": "harness",
+    "repository": "revfactory/harness",
+    "revision": "92d9f1b29e7af81acebf51a9fcd1832e739a1414",
+    "description": "Design specialized agent teams and their skills.",
+    "skills": [
+      {
+        "name": "harness",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Design specialized agent teams and their skills."
+      }
+    ]
+  },
+  {
+    "slug": "vibe-wise",
+    "repository": "nykooi1/vibe-wise",
+    "revision": "eefb53df406ab89e31444684ff32c1df205221f8",
+    "description": "Learn how a codebase works while the agent makes changes.",
+    "skills": [
+      {
+        "name": "vibe-wise",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Learn how a codebase works while the agent makes changes."
+      }
+    ]
+  },
+  {
+    "slug": "career-ops",
+    "repository": "career-ops-hq/career-ops",
+    "revision": "e74d769c0b1582b0a9efa1e99183a0b3dc8b5d40",
+    "description": "Research roles and prepare CVs, cover letters and interview materials.",
+    "skills": [
+      {
+        "name": "career-ops",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Research roles and prepare CVs, cover letters and interview materials."
+      }
+    ]
+  },
+  {
+    "slug": "marketingskills",
+    "repository": "coreyhaines31/marketingskills",
+    "revision": "68882ca594fc09dccb6385118df4b06ded66a26e",
+    "description": "Apply marketing workflows for copy, SEO, analytics and conversion.",
+    "skills": [
+      {
+        "name": "marketing-skills",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Apply marketing workflows for copy, SEO, analytics and conversion."
+      }
+    ]
+  },
+  {
+    "slug": "unslop",
+    "repository": "heydamir/unslop",
+    "revision": "620163eedb3529d9cd23a3994ed8d287d06f760d",
+    "description": "Review and refine web interface design.",
+    "skills": [
+      {
+        "name": "unslop",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Review and refine web interface design."
+      }
+    ]
+  },
+  {
+    "slug": "fast-jev-compaction",
+    "repository": "tamaratran/fast-jev-compaction",
+    "revision": "e3f262a7f4d42bd8dd32ced30d26176f7cb545b0",
+    "description": "Use TypeSafe Jev to compact Claude Code session context.",
+    "skills": [
+      {
+        "name": "fast-jev-compaction",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Use TypeSafe Jev to compact Claude Code session context."
+      }
+    ]
+  },
+  {
+    "slug": "autoharness",
+    "repository": "tigerless-labs/autoharness",
+    "revision": "33eeb0bce0f5b5cf2958797edcc90024f5f285eb",
+    "description": "Extract reusable skills from agent work and feedback.",
+    "skills": [
+      {
+        "name": "autoharness",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Extract reusable skills from agent work and feedback."
+      }
+    ]
+  },
+  {
+    "slug": "floorplan",
+    "repository": "haydenschmitty/floorplan",
+    "revision": "94f81b463b7617e06d873ac71323ce71644c8399",
+    "description": "Create an interactive architecture map for a codebase.",
+    "skills": [
+      {
+        "name": "floorplan",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Create an interactive architecture map for a codebase."
+      }
+    ]
+  },
+  {
+    "slug": "claude-mem",
+    "repository": "thedotmack/claude-mem",
+    "revision": "09f100c2b428451f40825ee34d482ed892d01634",
+    "description": "Capture and retrieve useful Claude Code session context across sessions.",
+    "skills": [
+      {
+        "name": "setup",
+        "path": "README.md",
+        "description": "Capture and retrieve useful Claude Code session context across sessions."
+      }
+    ]
+  },
+  {
+    "slug": "memsearch",
+    "repository": "zilliztech/memsearch",
+    "revision": "b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf",
+    "description": "Store and retrieve session context using Markdown and a vector-backed memory index.",
+    "skills": [
+      {
+        "name": "memsearch",
+        "path": "plugins/claude-code/.claude-plugin/plugin.json",
+        "description": "Store and retrieve session context using Markdown and a vector-backed memory index."
+      }
+    ]
+  },
+  {
+    "slug": "cc-safety-net",
+    "repository": "kenryu42/cc-safety-net",
+    "revision": "d67809786563b8da7ea58808b9e55ed8ea277e5f",
+    "description": "Block destructive commands and protect secrets through a pre-execution hook.",
+    "skills": [
+      {
+        "name": "cc-safety-net",
+        "path": ".claude-plugin/plugin.json",
+        "description": "Block destructive commands and protect secrets through a pre-execution hook."
+      }
+    ]
+  },
+  {
+    "slug": "agent-reach",
+    "repository": "Panniantong/Agent-Reach",
+    "revision": "8d9ecc1f5521fe7d223cde782aaa4005695e2671",
+    "description": "Standalone tools for retrieving public web content through supported sources.",
+    "skills": [
+      {
+        "name": "setup",
+        "path": "docs/install.md",
+        "description": "Standalone tools for retrieving public web content through supported sources."
+      }
+    ]
+  },
+  {
+    "slug": "claude-plugins-official",
+    "repository": "anthropics/claude-plugins-official",
+    "revision": "e599fbcef8b361848e833ec5e3f5de10f450dac7",
+    "description": "Anthropic's plugin collection. Its own marketplace lists the complete set.",
+    "skills": [
+      {
+        "name": "frontend-design",
+        "path": "plugins/frontend-design/.claude-plugin/plugin.json",
+        "description": "Create distinctive frontend interfaces."
+      },
+      {
+        "name": "plugin-dev",
+        "path": "plugins/plugin-dev/.claude-plugin/plugin.json",
+        "description": "Develop and validate Claude Code plugins."
+      },
+      {
+        "name": "marketplace",
+        "path": ".claude-plugin/marketplace.json",
+        "description": "Anthropic's plugin collection. Its own marketplace lists the complete set."
+      }
+    ]
+  },
+  {
+    "slug": "agents",
+    "repository": "wshobson/agents",
+    "revision": "e66c24f24d475dff3d34cc3042038b4003ced44e",
+    "description": "Claude Code Workflows, a collection of engineering plugins and agents.",
+    "skills": [
+      {
+        "name": "accessibility-compliance",
+        "path": "plugins/accessibility-compliance/.claude-plugin/plugin.json",
+        "description": "Review and test accessibility."
+      },
+      {
+        "name": "documentation-standards",
+        "path": "plugins/documentation-standards/.claude-plugin/plugin.json",
+        "description": "Document internal systems and keep source provenance."
+      },
+      {
+        "name": "unit-testing",
+        "path": "plugins/unit-testing/.claude-plugin/plugin.json",
+        "description": "Design and maintain unit tests."
+      },
+      {
+        "name": "marketplace",
+        "path": ".claude-plugin/marketplace.json",
+        "description": "Claude Code Workflows, a collection of engineering plugins and agents."
+      }
+    ]
+  },
+  {
+    "slug": "claude-skills",
+    "repository": "alirezarezvani/claude-skills",
+    "revision": "b0f2dfc1c27038155a910f7bc045d68b6e583a93",
+    "description": "Product, marketing and operational skill collections.",
+    "skills": [
+      {
+        "name": "product-skills",
+        "path": "product-team/.claude-plugin/plugin.json",
+        "description": "Plan product discovery, research, experiments and roadmaps."
+      },
+      {
+        "name": "marketplace",
+        "path": ".claude-plugin/marketplace.json",
+        "description": "Product, marketing and operational skill collections."
+      }
+    ]
+  },
+  {
+    "slug": "claus",
+    "repository": "clrgit/claude-claus",
+    "revision": "8c5f6218c95f01ead9f658358859734e1d99a8f7",
+    "description": "Standalone browser dashboard for multiple Claude Code sessions.",
+    "skills": [
+      {
+        "name": "setup",
+        "path": "README.md",
+        "description": "Likely match for Claus. Use the publisher setup for the standalone Claude Code session dashboard."
+      }
+    ]
   }
 ]

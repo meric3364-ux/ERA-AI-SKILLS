@@ -8,6 +8,8 @@ The [ECC skill collection](catalog/ECC.md) adds 331 upstream references from Eve
 
 The [plugin and skill collection](catalog/UPSTREAM.md) covers Blotato ContentSkills, VoiceStudio, HyperFrames, Matt Pocock Skills, Laya, Paper Shaders, Diagram Design and a defensive software analysis workflow.
 
+Install selected Claude Code plugins through the [ERA Claude Code marketplace](catalog/UPSTREAM.md#claude-code-marketplace).
+
 ## Discover and install
 
 Python 3.9 or newer. No third-party dependencies.
@@ -55,7 +57,7 @@ python3 tools/rebuild_catalog.py
 python3 tools/validate.py
 ```
 
-GitHub Actions runs limited structural validation. Instruction drafts are not behavior-tested or certified integrations. No third-party plugin imports or live financial operations are included. Never commit credentials or confidential data.
+GitHub Actions runs limited structural validation. Instruction drafts are not behavior-tested or certified integrations. Marketplace entries fetch third-party plugins from their upstream sources. Live financial operations are outside the scope of the catalog. Never commit credentials or confidential data.
 
 ## Scalable catalog — phases 4–9
 

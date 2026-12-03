@@ -1,0 +1,242 @@
+{
+  "name": "era-ai-skills",
+  "owner": {
+    "name": "ERA AI Skills"
+  },
+  "description": "Claude Code plugins indexed by ERA AI Skills and pinned to upstream commits.",
+  "plugins": [
+    {
+      "name": "accessibility-compliance",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/wshobson/agents.git",
+        "path": "plugins/accessibility-compliance",
+        "sha": "e66c24f24d475dff3d34cc3042038b4003ced44e"
+      },
+      "description": "Review and test accessibility."
+    },
+    {
+      "name": "autoharness",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tigerless-labs/autoharness.git",
+        "sha": "33eeb0bce0f5b5cf2958797edcc90024f5f285eb"
+      },
+      "description": "Extract reusable skills from agent work and feedback."
+    },
+    {
+      "name": "career-ops",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/career-ops-hq/career-ops.git",
+        "sha": "e74d769c0b1582b0a9efa1e99183a0b3dc8b5d40"
+      },
+      "description": "Research roles and prepare CVs, cover letters and interview materials."
+    },
+    {
+      "name": "cc-safety-net",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/kenryu42/cc-safety-net.git",
+        "ref": "plugin",
+        "sha": "d67809786563b8da7ea58808b9e55ed8ea277e5f"
+      },
+      "description": "Block destructive commands and protect secrets through a pre-execution hook."
+    },
+    {
+      "name": "compound-engineering",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/EveryInc/compound-engineering-plugin.git",
+        "sha": "2346bcd68bb2958fc6404e894ecf1f98ceb44e45"
+      },
+      "description": "Plan, review and capture reusable engineering decisions."
+    },
+    {
+      "name": "designlang",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Manavarya09/design-extract.git",
+        "sha": "19a8b53c09c2e9dbc1f69c488b6bb14db4797a23"
+      },
+      "description": "Extract design tokens and audit accessibility on sites you are authorized to analyze."
+    },
+    {
+      "name": "documentation-standards",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/wshobson/agents.git",
+        "path": "plugins/documentation-standards",
+        "sha": "e66c24f24d475dff3d34cc3042038b4003ced44e"
+      },
+      "description": "Document internal systems and keep source provenance."
+    },
+    {
+      "name": "egm",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/google/elephant-goldfish-model.git",
+        "sha": "41e31c5b748f8cfabd3a4c8030c2a5c6b8dbffaf"
+      },
+      "description": "Draft and independently review software specifications."
+    },
+    {
+      "name": "fast-jev-compaction",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tamaratran/fast-jev-compaction.git",
+        "sha": "e3f262a7f4d42bd8dd32ced30d26176f7cb545b0"
+      },
+      "description": "Use TypeSafe Jev to compact Claude Code session context."
+    },
+    {
+      "name": "floorplan",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/haydenschmitty/floorplan.git",
+        "sha": "94f81b463b7617e06d873ac71323ce71644c8399"
+      },
+      "description": "Create an interactive architecture map for a codebase."
+    },
+    {
+      "name": "frontend-design",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/frontend-design",
+        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+      },
+      "description": "Create distinctive frontend interfaces."
+    },
+    {
+      "name": "harness",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/revfactory/harness.git",
+        "sha": "92d9f1b29e7af81acebf51a9fcd1832e739a1414"
+      },
+      "description": "Design specialized agent teams and their skills."
+    },
+    {
+      "name": "i-have-adhd",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/ayghri/i-have-adhd.git",
+        "sha": "08ef2113990e2578f5f3097763211f0d53dc0f87"
+      },
+      "description": "Make coding-assistant responses easier to scan and act on."
+    },
+    {
+      "name": "marketing-skills",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/coreyhaines31/marketingskills.git",
+        "sha": "68882ca594fc09dccb6385118df4b06ded66a26e"
+      },
+      "description": "Apply marketing workflows for copy, SEO, analytics and conversion."
+    },
+    {
+      "name": "memsearch",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/zilliztech/memsearch.git",
+        "path": "plugins/claude-code",
+        "sha": "b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf"
+      },
+      "description": "Store and retrieve session context using Markdown and a vector-backed memory index."
+    },
+    {
+      "name": "octo",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nyldn/claude-octopus.git",
+        "sha": "e9b8107f1d09ec9012dc36e1958161dfacff049c"
+      },
+      "description": "Compare research, designs and code using multiple model providers."
+    },
+    {
+      "name": "pixelfx",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/patch-gg/pixelfx.git",
+        "sha": "5294518ce7c72e48b6100a744596e0acf57f2826"
+      },
+      "description": "Create and adapt pixel-art effects for games and web projects."
+    },
+    {
+      "name": "planning-with-files",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/OthmanAdi/planning-with-files.git",
+        "sha": "fcd8e8c6657043b540e92665af2dff56237aa221"
+      },
+      "description": "Keep plans, findings and progress in project files across sessions."
+    },
+    {
+      "name": "plugin-dev",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/anthropics/claude-plugins-official.git",
+        "path": "plugins/plugin-dev",
+        "sha": "e599fbcef8b361848e833ec5e3f5de10f450dac7"
+      },
+      "description": "Develop and validate Claude Code plugins."
+    },
+    {
+      "name": "ponytail",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DietrichGebert/ponytail.git",
+        "sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+      },
+      "description": "Guide coding agents toward simpler implementations and less unnecessary code."
+    },
+    {
+      "name": "product-skills",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/alirezarezvani/claude-skills.git",
+        "path": "product-team",
+        "sha": "b0f2dfc1c27038155a910f7bc045d68b6e583a93"
+      },
+      "description": "Plan product discovery, research, experiments and roadmaps."
+    },
+    {
+      "name": "unit-testing",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/wshobson/agents.git",
+        "path": "plugins/unit-testing",
+        "sha": "e66c24f24d475dff3d34cc3042038b4003ced44e"
+      },
+      "description": "Design and maintain unit tests."
+    },
+    {
+      "name": "universal-modder",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/rehan-remade/universal-modder.git",
+        "sha": "a34eae75732d7fd5e7810abde188063e72829525"
+      },
+      "description": "Build assets, mods and showcases for owned games in supported modding environments."
+    },
+    {
+      "name": "unslop",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/heydamir/unslop.git",
+        "sha": "620163eedb3529d9cd23a3994ed8d287d06f760d"
+      },
+      "description": "Review and refine web interface design."
+    },
+    {
+      "name": "vibe-wise",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nykooi1/vibe-wise.git",
+        "sha": "eefb53df406ab89e31444684ff32c1df205221f8"
+      },
+      "description": "Learn how a codebase works while the agent makes changes."
+    }
+  ]
+}
