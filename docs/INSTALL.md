@@ -17,13 +17,13 @@ On Linux and macOS run `sh scripts/install.sh <reviewed-sha>`. On Windows PowerS
 ```text
 python tools/era_release.py status
 python tools/era_release.py ox doctor --catalog-only
-python tools/era_release.py ox discover --category quality-assurance license
+python tools/era_release.py ox discover --local --category quality-assurance license
 python tools/era_release.py ox route "Write a frontend test plan"
 python tools/era_release.py ox doctor
 python tools/era_release.py ox run "Write a frontend test plan for a fictional profile screen."
 ```
 
-Use `python3` if your platform uses that executable name. `route` previews the match. `run` selects a unique reviewed workflow automatically and passes it to Codex. It handles text-only workflows and uses an isolated working directory, read-only sandbox settings, and disabled Codex shell and app features. A model call sends the supplied task text and workflow instructions to the account's Codex service. Supply public or synthetic text. Use `run -` for stdin input. Discovery includes local drafts and upstream references. Only workflows listed in [the OX manifest](../catalog/ox-runtime.json) can run.
+Use `python3` if your platform uses that executable name. `route` previews the match. Given task text, `run` selects a unique reviewed workflow and passes it to Codex. It handles text-only workflows and uses an isolated working directory, read-only sandbox settings, and disabled Codex shell and app features. A model call sends the supplied task text and workflow instructions to the account's Codex service. Supply public or synthetic text. Use `run -` for stdin input. Discovery includes local drafts and upstream references. The [OX manifest](../catalog/ox-runtime.json) lists the workflows available to Codex. For MCP discovery and exact workflow IDs that run local repository checks, see the [Codex and OX bootstrap guide](CODEX-SETUP.md).
 
 `doctor` checks local sign-in state. The service can reject a stale session during execution. If OX reports an expired session, sign in again with `codex login`.
 

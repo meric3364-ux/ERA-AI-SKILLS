@@ -1,5 +1,10 @@
-"""Discover ERA skills and run reviewed, read-only workflows through Codex."""
+# /// script
+# requires-python = ">=3.10"
+# dependencies = ["mcp==1.29.0"]
+# ///
+"""Discover ERA skills and run reviewed workflows through OX."""
 import argparse
+import asyncio
 import hashlib
 import json
 import re
@@ -9,6 +14,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+from ox_workflows import WORKFLOWS, RouteError, Workflow, plan, run
 from search_skills import ROOT, load_records, match_skills
 
 PLATFORMS = {"linux", "darwin", "win32"}
@@ -107,52 +113,118 @@ def execute(instruction, task):
         return process.stdout.strip()
 
 
+async def read_catalog(tool, arguments):
+    """Call the repository's existing MCP server over local stdio."""
+    from anyio import fail_after
+    from mcp import ClientSession, StdioServerParameters
+    from mcp.client.stdio import stdio_client
+
+    server = StdioServerParameters(
+        command=sys.executable,
+        args=[str(ROOT / "tools" / "serve_mcp.py")],
+    )
+    async with stdio_client(server) as (reader, writer):
+        async with ClientSession(reader, writer) as session:
+            try:
+                with fail_after(10):
+                    await session.initialize()
+                    result = await session.call_tool(tool, arguments)
+            except TimeoutError:
+                result = None
+    if result is None:
+        raise RouteError("Catalogue request timed out")
+    if result.isError or result.structuredContent is None:
+        raise RouteError(f"Catalogue request failed: {tool}")
+    return result.structuredContent
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
-    discovery = commands.add_parser("discover")
-    discovery.add_argument("query", nargs="?", default="")
-    discovery.add_argument("--category")
-    discovery.add_argument("--limit", type=int, choices=range(1, 51), default=10)
-    for command in ("route", "run"):
-        commands.add_parser(command).add_argument("task")
-    doctor = commands.add_parser("doctor")
+    discover = commands.add_parser("discover", help="Search the read-only catalog")
+    discover.add_argument("query", nargs="?", default="")
+    discover.add_argument("--category")
+    discover.add_argument("--limit", type=int, choices=range(1, 51), default=5, metavar="1-50")
+    discover.add_argument("--offset", type=int, default=0)
+    discover.add_argument("--local", action="store_true", help="Read the registry directly without MCP")
+    select = commands.add_parser("select", help="Retrieve an exact skill name through MCP")
+    select.add_argument("name")
+
+    commands.add_parser("workflows", help="List executable repository workflows")
+    planning = commands.add_parser("plan", help="Resolve a repository workflow and its dependencies")
+    planning.add_argument("target", choices=WORKFLOWS)
+    routing = commands.add_parser("route", help="Preview the reviewed Codex route for a task")
+    routing.add_argument("task")
+    execution = commands.add_parser("run", help="Run a repository workflow ID or a reviewed Codex task")
+    execution.add_argument("task")
+    permissions = sorted(set().union(*(workflow.permissions for workflow in WORKFLOWS.values())))
+    execution.add_argument("--grant", action="append", choices=permissions, default=[])
+    execution.add_argument("--log-dir", type=Path)
+    doctor = commands.add_parser("doctor", help="Check the catalog and Codex runtime")
     doctor.add_argument("--catalog-only", action="store_true")
+
     args = parser.parse_args()
     try:
         if sys.version_info < (3, 10) or sys.platform not in PLATFORMS:
             raise ValueError("OX requires Python 3.10+ on Linux, macOS or Windows")
-        records = load_records()
-        routes = load_routes(records)
-        if args.command == "doctor":
-            if not args.catalog_only:
-                executable = codex_binary()
-                subprocess.run(
-                    [executable, "login", "status"], capture_output=True, timeout=15, check=True
-                )
-            print(f"Catalog OK. {len(routes)} reviewed routes. " + (
-                "Codex check skipped." if args.catalog_only else "Codex options and login OK."
-            ))
-        elif args.command == "discover":
-            matches = match_skills(records, args.query, args.category)
-            for row in matches[:args.limit]:
-                label = "Codex route available" if row["name"] in routes else "discovery only"
-                print(f"{row['name']} [{row['status']}; {label}] {row['description']}")
-                if "url" in row:
-                    print(row["url"])
+        if args.command == "workflows":
+            result = {name: workflow.description for name, workflow in WORKFLOWS.items()}
+        elif args.command == "plan":
+            result = [
+                {"workflow": name, "permissions": sorted(WORKFLOWS[name].permissions)}
+                for name in plan(args.target, WORKFLOWS)
+            ]
+        elif args.command == "select":
+            result = asyncio.run(read_catalog("get_skill", {"name": args.name}))
+        elif args.command == "discover" and not args.local:
+            if args.offset < 0:
+                discover.error("--offset must be nonnegative")
+            result = asyncio.run(read_catalog("search_skills", {
+                "query": args.query, "category": args.category,
+                "limit": args.limit, "offset": args.offset,
+            }))
+        elif args.command == "run" and (args.task in WORKFLOWS or args.log_dir is not None or args.grant):
+            if args.log_dir is None:
+                execution.error("--log-dir is required for repository workflows")
+            run(args.task, set(args.grant), args.log_dir)
+            return 0
         else:
-            task = sys.stdin.read(16001) if args.task == "-" else args.task
-            if not task.strip() or len(task) > 16000:
-                raise ValueError("Supply between 1 and 16,000 characters of task text")
-            name = select_route(task, routes)
-            if name is None:
-                raise ValueError("No unique reviewed route. Use discover or specify a reviewed workflow name in the task.")
-            print(name if args.command == "route" else execute(routes[name]["instruction"], task))
-    except (OSError, ValueError, KeyError, subprocess.SubprocessError) as exc:
-        if isinstance(exc, subprocess.SubprocessError):
-            parser.exit(1, "OX: subprocess check failed. Verify the installed Git/Codex CLI or account login.\n")
+            records = load_records()
+            routes = load_routes(records)
+            if args.command == "doctor":
+                if not args.catalog_only:
+                    executable = codex_binary()
+                    subprocess.run(
+                        [executable, "login", "status"], capture_output=True, timeout=15, check=True
+                    )
+                print(f"Catalog OK. {len(routes)} reviewed routes. " + (
+                    "Codex check skipped." if args.catalog_only else "Codex options and login OK."
+                ))
+            elif args.command == "discover":
+                if args.offset < 0:
+                    discover.error("--offset must be nonnegative")
+                matches = match_skills(records, args.query, args.category)
+                for row in matches[args.offset:args.offset + args.limit]:
+                    label = "Codex route available" if row["name"] in routes else "discovery only"
+                    print(f"{row['name']} [{row['status']}; {label}] {row['description']}")
+                    if "url" in row:
+                        print(row["url"])
+            else:
+                task = sys.stdin.read(16001) if args.task == "-" else args.task
+                if not task.strip() or len(task) > 16000:
+                    raise ValueError("Supply between 1 and 16,000 characters of task text")
+                name = select_route(task, routes)
+                if name is None:
+                    raise ValueError("No unique reviewed route. Use discover or specify a reviewed workflow name in the task.")
+                print(name if args.command == "route" else execute(routes[name]["instruction"], task))
+            return 0
+    except subprocess.SubprocessError:
+        parser.exit(1, "OX: subprocess check failed. Verify the installed Git/Codex CLI or account login.\n")
+    except (OSError, ValueError, RuntimeError, ImportError, KeyError) as exc:
         parser.exit(1, f"OX: {exc}\n")
+    print(json.dumps(result, indent=2, ensure_ascii=False))
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
