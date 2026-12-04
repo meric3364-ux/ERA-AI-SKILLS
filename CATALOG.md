@@ -611,6 +611,7 @@ Instruction drafts, not certified or live integrations.
 
 ## upstream
 
+- [ace-step/project](https://github.com/ACE-Music/ACE-Step/blob/1bee4c9f5b43e30995f8d4d33b3919197ce1bd68/README.md) — Music generation from lyrics and style descriptions.
 - [agent-reach/setup](https://github.com/Panniantong/Agent-Reach/blob/8d9ecc1f5521fe7d223cde782aaa4005695e2671/docs/install.md) — Standalone tools for retrieving public web content through supported sources.
 - [agents/accessibility-compliance](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/accessibility-compliance/.claude-plugin/plugin.json) — Review and test accessibility.
 - [agents/documentation-standards](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/.claude-plugin/plugin.json) — Document internal systems and keep source provenance.
@@ -736,7 +737,9 @@ Instruction drafts, not certified or live integrations.
 - [dify/project](https://github.com/langgenius/dify/blob/409314a4a15236276b18f6aa7ed895695569f5d0/README.md) — AI application and workflow platform.
 - [elephant-goldfish-model/egm](https://github.com/google/elephant-goldfish-model/blob/41e31c5b748f8cfabd3a4c8030c2a5c6b8dbffaf/.claude-plugin/plugin.json) — Draft and independently review software specifications.
 - [fast-jev-compaction/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction/blob/e3f262a7f4d42bd8dd32ced30d26176f7cb545b0/.claude-plugin/plugin.json) — Use TypeSafe Jev to compact Claude Code session context.
+- [fibo-2-edit/project](https://github.com/Bria-AI/FIBO/blob/70e8fb299d7cb320e1770fccc1ec7b30c0608f1a/README.md) — Prompt-based image editing and inpainting.
 - [floorplan/floorplan](https://github.com/haydenschmitty/floorplan/blob/94f81b463b7617e06d873ac71323ce71644c8399/.claude-plugin/plugin.json) — Create an interactive architecture map for a codebase.
+- [flux-kontext/project](https://github.com/black-forest-labs/flux/blob/802fb4713906133fcbd0d8dc5351620ca4773036/README.md) — Instruction-based image editing.
 - [gemini-cli/antigravity-support](https://github.com/google-gemini/gemini-cli/blob/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/skills/builtin/antigravity-support/SKILL.md) — Gemini CLI skill for antigravity support.
 - [gemini-cli/project](https://github.com/google-gemini/gemini-cli/blob/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/README.md) — Terminal coding assistant.
 - [gemini-cli/skill-creator](https://github.com/google-gemini/gemini-cli/blob/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/skills/builtin/skill-creator/SKILL.md) — Gemini CLI skill for skill creator.
@@ -751,8 +754,14 @@ Instruction drafts, not certified or live integrations.
 - [hyperframes/slideshow](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/slideshow/SKILL.md) — Build HTML slide decks with presenter mode.
 - [hyperframes/style-sampling](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/style-sampling/SKILL.md) — Explore distinct visual directions for a video series.
 - [i-have-adhd/i-have-adhd](https://github.com/ayghri/i-have-adhd/blob/08ef2113990e2578f5f3097763211f0d53dc0f87/.claude-plugin/plugin.json) — Make coding-assistant responses easier to scan and act on.
+- [ic-light/project](https://github.com/lllyasviel/IC-Light/blob/bcf3f29ca85be8a4686215f477b546f5030be8b7/README.md) — Image relighting using text or a background reference.
+- [inworld-voice-isolator/integrate](https://github.com/inworld-ai/voice-isolator/blob/c73b3fab81a870410cbac50d2f05f25edc4d10aa/.agents/skills/integrate/SKILL.md) — Integrate Inworld speech isolation in Python or call its CLI with the appropriate model and audio format.
+- [inworld-voice-isolator/project](https://github.com/inworld-ai/voice-isolator/blob/c73b3fab81a870410cbac50d2f05f25edc4d10aa/README.md) — Speech isolation for recorded and live audio.
+- [inworld-voice-isolator/run-demo](https://github.com/inworld-ai/voice-isolator/blob/c73b3fab81a870410cbac50d2f05f25edc4d10aa/.agents/skills/run-demo/SKILL.md) — Run and evaluate Inworld Voice Isolator using local files or a microphone.
 - [langchain/project](https://github.com/langchain-ai/langchain/blob/92755211c7b991226b0ff42dfdfffce1b5c7968f/README.md) — Agent and LLM application framework.
 - [langflow/project](https://github.com/langflow-ai/langflow/blob/66d04042248d9474cc406de67680b163d302d2c5/README.md) — Visual AI workflow builder.
+- [liveportrait/project](https://github.com/KlingAIResearch/LivePortrait/blob/9b294b3d0536135442ea73cb01e6cb3ca7029dd3/readme.md) — Portrait animation driven by a reference video or motion template.
+- [longcat-avatar/project](https://github.com/meituan-longcat/LongCat-Video/blob/58eb336edc5c8c63389838727e40b8c18434e54e/README.md) — Audio-driven single- and multi-character video animation.
 - [mailflare/project](https://github.com/hieunc229/mailflare/blob/df2bcf41da3d68a82d5bb1e431b029a2e5cc5759/README.md) — Self-hosted email, calendar, files and scheduling.
 - [marketingskills/marketing-skills](https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/.claude-plugin/plugin.json) — Apply marketing workflows for copy, SEO, analytics and conversion.
 - [matt-pocock-skills/ask-matt](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/ask-matt/SKILL.md) — Apply engineering guidance to a concrete development decision.
@@ -957,10 +966,12 @@ Instruction drafts, not certified or live integrations.
 - [pixelfx/pixelfx](https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/.claude-plugin/plugin.json) — Create and adapt pixel-art effects for games and web projects.
 - [planning-with-files/planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/fcd8e8c6657043b540e92665af2dff56237aa221/.claude-plugin/plugin.json) — Keep plans, findings and progress in project files across sessions.
 - [ponytail/ponytail](https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.claude-plugin/plugin.json) — Guide coding agents toward simpler implementations and less unnecessary code.
+- [qwen3-tts/project](https://github.com/QwenLM/Qwen3-TTS/blob/022e286b98fbec7e1e916cb940cdf532cd9f488e/README.md) — Text-to-speech, voice design, and reference-voice synthesis.
 - [ragflow/project](https://github.com/infiniflow/ragflow/blob/89a42372675afd022de94a415e941e7bbe1200f2/README.md) — Retrieval-augmented generation platform.
 - [ragflow/ragflow-deploy](https://github.com/infiniflow/ragflow/blob/89a42372675afd022de94a415e941e7bbe1200f2/plugins/ragflow/skills/ragflow-deploy/SKILL.md) — RAGFlow skill for ragflow deploy.
 - [ragflow/ragflow-mcp](https://github.com/infiniflow/ragflow/blob/89a42372675afd022de94a415e941e7bbe1200f2/plugins/ragflow/skills/ragflow-mcp/SKILL.md) — RAGFlow skill for ragflow mcp.
 - [ragflow/ragflow-python-sdk](https://github.com/infiniflow/ragflow/blob/89a42372675afd022de94a415e941e7bbe1200f2/plugins/ragflow/skills/ragflow-python-sdk/SKILL.md) — RAGFlow skill for ragflow python sdk.
+- [trellis-2/project](https://github.com/microsoft/TRELLIS.2/blob/75fbf0183001ed9876c8dbb35de6b68552ee08bd/README.md) — Image-to-3D reconstruction with textured mesh export.
 - [ui-ux-pro-max/banner-design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6bebbb93e759b849b259e86804f1b281aacd3ddc/.claude/skills/banner-design/SKILL.md) — UI UX Pro Max skill for banner design.
 - [ui-ux-pro-max/brand](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6bebbb93e759b849b259e86804f1b281aacd3ddc/.claude/skills/brand/SKILL.md) — UI UX Pro Max skill for brand.
 - [ui-ux-pro-max/design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6bebbb93e759b849b259e86804f1b281aacd3ddc/.claude/skills/design/SKILL.md) — UI UX Pro Max skill for design.
@@ -1067,6 +1078,8 @@ Instruction drafts, not certified or live integrations.
 - [vitest/project](https://github.com/vitest-dev/vitest/blob/fa8530230d0b7845c71b148954c171e1fd03cc85/README.md) — Vite-native JavaScript and TypeScript testing.
 - [voicestudio/voicestudio](https://github.com/debpalash/VoiceStudio/blob/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d/skills/voicestudio/SKILL.md) — Generate, dub and transcribe audio using a local VoiceStudio installation.
 - [voicestudio/voicestudio-maintainer](https://github.com/debpalash/VoiceStudio/blob/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d/skills/voicestudio-maintainer/SKILL.md) — Maintain and release the VoiceStudio desktop application and backend.
+- [wan-22-lightning/project](https://github.com/ModelTC/LightX2V-Wan2.2-Lightning/blob/4c6086dc3f4cd038af4ef93f98e8c4dae82ec2fc/README.md) — Accelerated four-step Wan 2.2 variants from LightX2V.
+- [wan-22/project](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md) — Text-, image-, and audio-driven video generation.
 
 
 ## SaaS builders and development engines

@@ -16,6 +16,7 @@ The links below point to the publishers’ setup instructions. In the [catalog](
 | Diagram Design | One published skill for branded, self-contained HTML and SVG diagrams. | [Plugins and standalone skill](https://github.com/cathrynlavery/diagram-design#install) |
 | Screenshot toolkit | Fifteen projects, Git and Git LFS, plus pinned upstream skill inventories for Game Studios, Paid Ads, and Vibe Trading. | [Project inventory](../skills/software-development/era-screenshot-toolkit/references/projects.md) · [Git reference](../skills/software-development/era-screenshot-toolkit/references/git.md) |
 | AI tools from screenshots | Pinned AI runtimes, development tools, creative apps and publisher skills, plus a prompt-shortcut reference. | [Project inventory and setup](SCREENSHOT-AI-TOOLS.md) |
+| Creative AI models from screenshots | Eleven pinned sources for ten tools and two upstream Inworld skills. | [Model and workflow inventory](SCREENSHOT-MEDIA-MODELS.md) |
 
 Search with `python3 tools/search_skills.py --category upstream` or use the same category in the ERA MCP `search_skills` tool. The Matt Pocock references cover the upstream `engineering` and `productivity` collections. HyperFrames references cover the published root `skills/` collection.
 

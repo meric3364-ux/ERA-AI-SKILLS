@@ -64,3 +64,36 @@
 [submodule "vendor/screenshot-tools/vitest"]
 	path = vendor/screenshot-tools/vitest
 	url = https://github.com/vitest-dev/vitest.git
+[submodule "vendor/screenshot-tools/ace-step"]
+	path = vendor/screenshot-tools/ace-step
+	url = https://github.com/ACE-Music/ACE-Step.git
+[submodule "vendor/screenshot-tools/fibo-2-edit"]
+	path = vendor/screenshot-tools/fibo-2-edit
+	url = https://github.com/Bria-AI/FIBO.git
+[submodule "vendor/screenshot-tools/flux-kontext"]
+	path = vendor/screenshot-tools/flux-kontext
+	url = https://github.com/black-forest-labs/flux.git
+[submodule "vendor/screenshot-tools/ic-light"]
+	path = vendor/screenshot-tools/ic-light
+	url = https://github.com/lllyasviel/IC-Light.git
+[submodule "vendor/screenshot-tools/inworld-voice-isolator"]
+	path = vendor/screenshot-tools/inworld-voice-isolator
+	url = https://github.com/inworld-ai/voice-isolator.git
+[submodule "vendor/screenshot-tools/liveportrait"]
+	path = vendor/screenshot-tools/liveportrait
+	url = https://github.com/KlingAIResearch/LivePortrait.git
+[submodule "vendor/screenshot-tools/longcat-avatar"]
+	path = vendor/screenshot-tools/longcat-avatar
+	url = https://github.com/meituan-longcat/LongCat-Video.git
+[submodule "vendor/screenshot-tools/qwen3-tts"]
+	path = vendor/screenshot-tools/qwen3-tts
+	url = https://github.com/QwenLM/Qwen3-TTS.git
+[submodule "vendor/screenshot-tools/trellis-2"]
+	path = vendor/screenshot-tools/trellis-2
+	url = https://github.com/microsoft/TRELLIS.2.git
+[submodule "vendor/screenshot-tools/wan-22"]
+	path = vendor/screenshot-tools/wan-22
+	url = https://github.com/Wan-Video/Wan2.2.git
+[submodule "vendor/screenshot-tools/wan-22-lightning"]
+	path = vendor/screenshot-tools/wan-22-lightning
+	url = https://github.com/ModelTC/LightX2V-Wan2.2-Lightning.git

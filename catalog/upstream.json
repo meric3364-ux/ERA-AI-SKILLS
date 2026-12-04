@@ -2726,5 +2726,158 @@
         "description": "Coding assistant pictured as an OmniRoute client."
       }
     ]
+  },
+  {
+    "slug": "wan-22",
+    "repository": "Wan-Video/Wan2.2",
+    "revision": "1ea34ff48f87168174e12956e200b1d908b1c5ff",
+    "description": "Text-, image-, and audio-driven video generation",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Text-, image-, and audio-driven video generation."
+      }
+    ]
+  },
+  {
+    "slug": "qwen3-tts",
+    "repository": "QwenLM/Qwen3-TTS",
+    "revision": "022e286b98fbec7e1e916cb940cdf532cd9f488e",
+    "description": "Text-to-speech, voice design, and reference-voice synthesis",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Text-to-speech, voice design, and reference-voice synthesis."
+      }
+    ]
+  },
+  {
+    "slug": "longcat-avatar",
+    "repository": "meituan-longcat/LongCat-Video",
+    "revision": "58eb336edc5c8c63389838727e40b8c18434e54e",
+    "description": "Audio-driven single- and multi-character video animation",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Audio-driven single- and multi-character video animation."
+      }
+    ]
+  },
+  {
+    "slug": "liveportrait",
+    "repository": "KlingAIResearch/LivePortrait",
+    "revision": "9b294b3d0536135442ea73cb01e6cb3ca7029dd3",
+    "description": "Portrait animation driven by a reference video or motion template",
+    "skills": [
+      {
+        "name": "project",
+        "path": "readme.md",
+        "description": "Portrait animation driven by a reference video or motion template."
+      }
+    ]
+  },
+  {
+    "slug": "flux-kontext",
+    "repository": "black-forest-labs/flux",
+    "revision": "802fb4713906133fcbd0d8dc5351620ca4773036",
+    "description": "Instruction-based image editing",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Instruction-based image editing."
+      }
+    ]
+  },
+  {
+    "slug": "ace-step",
+    "repository": "ACE-Music/ACE-Step",
+    "revision": "1bee4c9f5b43e30995f8d4d33b3919197ce1bd68",
+    "description": "Music generation from lyrics and style descriptions",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Music generation from lyrics and style descriptions."
+      }
+    ]
+  },
+  {
+    "slug": "trellis-2",
+    "repository": "microsoft/TRELLIS.2",
+    "revision": "75fbf0183001ed9876c8dbb35de6b68552ee08bd",
+    "description": "Image-to-3D reconstruction with textured mesh export",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Image-to-3D reconstruction with textured mesh export."
+      }
+    ]
+  },
+  {
+    "slug": "ic-light",
+    "repository": "lllyasviel/IC-Light",
+    "revision": "bcf3f29ca85be8a4686215f477b546f5030be8b7",
+    "description": "Image relighting using text or a background reference",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Image relighting using text or a background reference."
+      }
+    ]
+  },
+  {
+    "slug": "inworld-voice-isolator",
+    "repository": "inworld-ai/voice-isolator",
+    "revision": "c73b3fab81a870410cbac50d2f05f25edc4d10aa",
+    "description": "Speech isolation for recorded and live audio",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Speech isolation for recorded and live audio."
+      },
+      {
+        "name": "integrate",
+        "path": ".agents/skills/integrate/SKILL.md",
+        "description": "Integrate Inworld speech isolation in Python or call its CLI with the appropriate model and audio format."
+      },
+      {
+        "name": "run-demo",
+        "path": ".agents/skills/run-demo/SKILL.md",
+        "description": "Run and evaluate Inworld Voice Isolator using local files or a microphone."
+      }
+    ]
+  },
+  {
+    "slug": "fibo-2-edit",
+    "repository": "Bria-AI/FIBO",
+    "revision": "70e8fb299d7cb320e1770fccc1ec7b30c0608f1a",
+    "description": "Prompt-based image editing and inpainting",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Prompt-based image editing and inpainting."
+      }
+    ]
+  },
+  {
+    "slug": "wan-22-lightning",
+    "repository": "ModelTC/LightX2V-Wan2.2-Lightning",
+    "revision": "4c6086dc3f4cd038af4ef93f98e8c4dae82ec2fc",
+    "description": "Accelerated four-step Wan 2.2 variants from LightX2V",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Accelerated four-step Wan 2.2 variants from LightX2V."
+      }
+    ]
   }
 ]

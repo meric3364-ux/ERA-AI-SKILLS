@@ -49,3 +49,5 @@ Pass `vendor/screenshot-tools` to that command to fetch the complete collection.
 ## Prompt shortcuts
 
 The screenshot’s [50 prompt shortcuts](PROMPT-SHORTCUTS.md) are examples of natural-language instructions for chat.
+
+See [Creative AI models from the screenshots](SCREENSHOT-MEDIA-MODELS.md) for the follow-up collection on video, voice, music, image editing, and 3D.
