@@ -1,3 +1,66 @@
 [submodule "vendor/moli-os"]
 	path = vendor/moli-os
 	url = https://github.com/rudy-io/moli-os.git
+[submodule "vendor/screenshot-tools/arcane"]
+	path = vendor/screenshot-tools/arcane
+	url = https://github.com/getarcaneapp/arcane.git
+[submodule "vendor/screenshot-tools/browser-use"]
+	path = vendor/screenshot-tools/browser-use
+	url = https://github.com/browser-use/browser-use.git
+[submodule "vendor/screenshot-tools/claude-code"]
+	path = vendor/screenshot-tools/claude-code
+	url = https://github.com/anthropics/claude-code.git
+[submodule "vendor/screenshot-tools/cline"]
+	path = vendor/screenshot-tools/cline
+	url = https://github.com/cline/cline.git
+[submodule "vendor/screenshot-tools/codex"]
+	path = vendor/screenshot-tools/codex
+	url = https://github.com/openai/codex.git
+[submodule "vendor/screenshot-tools/crewai"]
+	path = vendor/screenshot-tools/crewai
+	url = https://github.com/crewAIInc/crewAI.git
+[submodule "vendor/screenshot-tools/deepseek-v3"]
+	path = vendor/screenshot-tools/deepseek-v3
+	url = https://github.com/deepseek-ai/DeepSeek-V3.git
+[submodule "vendor/screenshot-tools/dify"]
+	path = vendor/screenshot-tools/dify
+	url = https://github.com/langgenius/dify.git
+[submodule "vendor/screenshot-tools/gemini-cli"]
+	path = vendor/screenshot-tools/gemini-cli
+	url = https://github.com/google-gemini/gemini-cli.git
+[submodule "vendor/screenshot-tools/langchain"]
+	path = vendor/screenshot-tools/langchain
+	url = https://github.com/langchain-ai/langchain.git
+[submodule "vendor/screenshot-tools/langflow"]
+	path = vendor/screenshot-tools/langflow
+	url = https://github.com/langflow-ai/langflow.git
+[submodule "vendor/screenshot-tools/mailflare"]
+	path = vendor/screenshot-tools/mailflare
+	url = https://github.com/hieunc229/mailflare.git
+[submodule "vendor/screenshot-tools/n8n"]
+	path = vendor/screenshot-tools/n8n
+	url = https://github.com/n8n-io/n8n.git
+[submodule "vendor/screenshot-tools/ollama"]
+	path = vendor/screenshot-tools/ollama
+	url = https://github.com/ollama/ollama.git
+[submodule "vendor/screenshot-tools/omniroute"]
+	path = vendor/screenshot-tools/omniroute
+	url = https://github.com/cheaper-inference/OmniRoute.git
+[submodule "vendor/screenshot-tools/open-generative-ai"]
+	path = vendor/screenshot-tools/open-generative-ai
+	url = https://github.com/Anil-matcha/Open-Generative-AI.git
+[submodule "vendor/screenshot-tools/open-webui"]
+	path = vendor/screenshot-tools/open-webui
+	url = https://github.com/open-webui/open-webui.git
+[submodule "vendor/screenshot-tools/openclaw"]
+	path = vendor/screenshot-tools/openclaw
+	url = https://github.com/openclaw/openclaw.git
+[submodule "vendor/screenshot-tools/ragflow"]
+	path = vendor/screenshot-tools/ragflow
+	url = https://github.com/infiniflow/ragflow.git
+[submodule "vendor/screenshot-tools/ui-ux-pro-max"]
+	path = vendor/screenshot-tools/ui-ux-pro-max
+	url = https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git
+[submodule "vendor/screenshot-tools/vitest"]
+	path = vendor/screenshot-tools/vitest
+	url = https://github.com/vitest-dev/vitest.git

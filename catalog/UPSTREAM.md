@@ -15,6 +15,7 @@ The links below point to the publishers’ setup instructions. In the [catalog](
 | Reverse Engineer Anything | An [ERA defensive software analysis workflow](../skills/cybersecurity/defensive-software-analysis/SKILL.md) for documenting owned code using source and existing tests. | ERA workflow |
 | Diagram Design | One published skill for branded, self-contained HTML and SVG diagrams. | [Plugins and standalone skill](https://github.com/cathrynlavery/diagram-design#install) |
 | Screenshot toolkit | Fifteen projects, Git and Git LFS, plus pinned upstream skill inventories for Game Studios, Paid Ads, and Vibe Trading. | [Project inventory](../skills/software-development/era-screenshot-toolkit/references/projects.md) · [Git reference](../skills/software-development/era-screenshot-toolkit/references/git.md) |
+| AI tools from screenshots | Pinned AI runtimes, development tools, creative apps and publisher skills, plus a prompt-shortcut reference. | [Project inventory and setup](SCREENSHOT-AI-TOOLS.md) |
 
 Search with `python3 tools/search_skills.py --category upstream` or use the same category in the ERA MCP `search_skills` tool. The Matt Pocock references cover the upstream `engineering` and `productivity` collections. HyperFrames references cover the published root `skills/` collection.
 
@@ -55,6 +56,8 @@ Each marketplace entry points to a specific upstream commit. After a new ERA rel
 | [pixelfx](https://github.com/patch-gg/pixelfx) | `pixelfx` | Create and adapt pixel-art effects for games and web projects. |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | `planning-with-files` | Keep plans, findings and progress in project files across sessions. |
 | [ponytail](https://github.com/DietrichGebert/ponytail) | `ponytail` | Guide coding agents toward simpler implementations and less unnecessary code. |
+| [RAGFlow](https://github.com/infiniflow/ragflow) | `ragflow` | Deploy RAGFlow and use its Python SDK and MCP retrieval tools. |
+| [UI UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `ui-ux-pro-max` | Design accessible user interfaces, brand assets and design systems. |
 | [universal-modder](https://github.com/rehan-remade/universal-modder) | `universal-modder` | Build assets, mods and showcases for owned games in supported modding environments. |
 | [unslop](https://github.com/heydamir/unslop) | `unslop` | Review and refine web interface design. |
 | [vibe-wise](https://github.com/nykooi1/vibe-wise) | `vibe-wise` | Learn how a codebase works while the agent makes changes. |

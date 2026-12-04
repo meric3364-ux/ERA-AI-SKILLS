@@ -1733,5 +1733,998 @@
         "description": "Market research and historical simulation workflow references. Reference for yfinance."
       }
     ]
+  },
+  {
+    "slug": "mailflare",
+    "repository": "hieunc229/mailflare",
+    "revision": "df2bcf41da3d68a82d5bb1e431b029a2e5cc5759",
+    "description": "Self-hosted email, calendar, files and scheduling",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Self-hosted email, calendar, files and scheduling."
+      }
+    ]
+  },
+  {
+    "slug": "arcane",
+    "repository": "getarcaneapp/arcane",
+    "revision": "996065702aa95efb596b10d2268a40e90fbc80f4",
+    "description": "Docker management dashboard",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Docker management dashboard."
+      }
+    ]
+  },
+  {
+    "slug": "vitest",
+    "repository": "vitest-dev/vitest",
+    "revision": "fa8530230d0b7845c71b148954c171e1fd03cc85",
+    "description": "Vite-native JavaScript and TypeScript testing",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Vite-native JavaScript and TypeScript testing."
+      }
+    ]
+  },
+  {
+    "slug": "browser-use",
+    "repository": "browser-use/browser-use",
+    "revision": "f109c3840bbbc707277928d5ffc0b3d3626f261b",
+    "description": "Browser automation library for agents",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Browser automation library for agents."
+      },
+      {
+        "name": "browser-use",
+        "path": "skills/browser-use/SKILL.md",
+        "description": "Browser Use skill for browser use."
+      },
+      {
+        "name": "cloud",
+        "path": "skills/cloud/SKILL.md",
+        "description": "Browser Use skill for cloud."
+      },
+      {
+        "name": "open-source",
+        "path": "skills/open-source/SKILL.md",
+        "description": "Browser Use skill for open source."
+      },
+      {
+        "name": "qa",
+        "path": "skills/qa/SKILL.md",
+        "description": "Browser Use skill for qa."
+      },
+      {
+        "name": "remote-browser",
+        "path": "skills/remote-browser/SKILL.md",
+        "description": "Browser Use skill for remote browser."
+      },
+      {
+        "name": "x402",
+        "path": "skills/x402/SKILL.md",
+        "description": "Browser Use skill for x402."
+      }
+    ]
+  },
+  {
+    "slug": "ui-ux-pro-max",
+    "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "revision": "6bebbb93e759b849b259e86804f1b281aacd3ddc",
+    "description": "Agent skill and design-system toolkit",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Agent skill and design-system toolkit."
+      },
+      {
+        "name": "banner-design",
+        "path": ".claude/skills/banner-design/SKILL.md",
+        "description": "UI UX Pro Max skill for banner design."
+      },
+      {
+        "name": "brand",
+        "path": ".claude/skills/brand/SKILL.md",
+        "description": "UI UX Pro Max skill for brand."
+      },
+      {
+        "name": "design-system",
+        "path": ".claude/skills/design-system/SKILL.md",
+        "description": "UI UX Pro Max skill for design system."
+      },
+      {
+        "name": "design",
+        "path": ".claude/skills/design/SKILL.md",
+        "description": "UI UX Pro Max skill for design."
+      },
+      {
+        "name": "slides",
+        "path": ".claude/skills/slides/SKILL.md",
+        "description": "UI UX Pro Max skill for slides."
+      },
+      {
+        "name": "ui-styling",
+        "path": ".claude/skills/ui-styling/SKILL.md",
+        "description": "UI UX Pro Max skill for ui styling."
+      },
+      {
+        "name": "ui-ux-pro-max",
+        "path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+        "description": "UI UX Pro Max skill for ui ux pro max."
+      }
+    ]
+  },
+  {
+    "slug": "openclaw",
+    "repository": "openclaw/openclaw",
+    "revision": "c53f4feca1864a7f8f270b8dbd6b992c8da78419",
+    "description": "Personal AI assistant and bundled skills",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Personal AI assistant and bundled skills."
+      },
+      {
+        "name": "acp-router",
+        "path": "extensions/acpx/skills/acp-router/SKILL.md",
+        "description": "OpenClaw skill for acp router."
+      },
+      {
+        "name": "browser-automation",
+        "path": "extensions/browser/skills/browser-automation/SKILL.md",
+        "description": "OpenClaw skill for browser automation."
+      },
+      {
+        "name": "canvas",
+        "path": "extensions/canvas/skills/canvas/SKILL.md",
+        "description": "OpenClaw skill for canvas."
+      },
+      {
+        "name": "crabbox-apps",
+        "path": "extensions/crabbox/skills/crabbox-apps/SKILL.md",
+        "description": "OpenClaw skill for crabbox apps."
+      },
+      {
+        "name": "diffs",
+        "path": "extensions/diffs/skills/diffs/SKILL.md",
+        "description": "OpenClaw skill for diffs."
+      },
+      {
+        "name": "discord",
+        "path": "extensions/discord/skills/discord/SKILL.md",
+        "description": "OpenClaw skill for discord."
+      },
+      {
+        "name": "facetime",
+        "path": "extensions/facetime/skills/facetime/SKILL.md",
+        "description": "OpenClaw skill for facetime."
+      },
+      {
+        "name": "feishu-doc",
+        "path": "extensions/feishu/skills/feishu-doc/SKILL.md",
+        "description": "OpenClaw skill for feishu doc."
+      },
+      {
+        "name": "feishu-drive",
+        "path": "extensions/feishu/skills/feishu-drive/SKILL.md",
+        "description": "OpenClaw skill for feishu drive."
+      },
+      {
+        "name": "feishu-perm",
+        "path": "extensions/feishu/skills/feishu-perm/SKILL.md",
+        "description": "OpenClaw skill for feishu perm."
+      },
+      {
+        "name": "feishu-wiki",
+        "path": "extensions/feishu/skills/feishu-wiki/SKILL.md",
+        "description": "OpenClaw skill for feishu wiki."
+      },
+      {
+        "name": "imsg",
+        "path": "extensions/imessage/skills/imsg/SKILL.md",
+        "description": "OpenClaw skill for imsg."
+      },
+      {
+        "name": "knowledge-automation",
+        "path": "extensions/knowledge/skills/knowledge-automation/SKILL.md",
+        "description": "OpenClaw skill for knowledge automation."
+      },
+      {
+        "name": "knowledge-capture",
+        "path": "extensions/knowledge/skills/knowledge-capture/SKILL.md",
+        "description": "OpenClaw skill for knowledge capture."
+      },
+      {
+        "name": "knowledge-claim-consolidation",
+        "path": "extensions/knowledge/skills/knowledge-claim-consolidation/SKILL.md",
+        "description": "OpenClaw skill for knowledge claim consolidation."
+      },
+      {
+        "name": "knowledge-correct",
+        "path": "extensions/knowledge/skills/knowledge-correct/SKILL.md",
+        "description": "OpenClaw skill for knowledge correct."
+      },
+      {
+        "name": "knowledge-entities",
+        "path": "extensions/knowledge/skills/knowledge-entities/SKILL.md",
+        "description": "OpenClaw skill for knowledge entities."
+      },
+      {
+        "name": "knowledge-ingest",
+        "path": "extensions/knowledge/skills/knowledge-ingest/SKILL.md",
+        "description": "OpenClaw skill for knowledge ingest."
+      },
+      {
+        "name": "knowledge-meeting-ingest",
+        "path": "extensions/knowledge/skills/knowledge-meeting-ingest/SKILL.md",
+        "description": "OpenClaw skill for knowledge meeting ingest."
+      },
+      {
+        "name": "knowledge-recall",
+        "path": "extensions/knowledge/skills/knowledge-recall/SKILL.md",
+        "description": "OpenClaw skill for knowledge recall."
+      },
+      {
+        "name": "knowledge-source-ingest",
+        "path": "extensions/knowledge/skills/knowledge-source-ingest/SKILL.md",
+        "description": "OpenClaw skill for knowledge source ingest."
+      },
+      {
+        "name": "obsidian-vault-maintainer",
+        "path": "extensions/memory-wiki/skills/obsidian-vault-maintainer/SKILL.md",
+        "description": "OpenClaw skill for obsidian vault maintainer."
+      },
+      {
+        "name": "wiki-maintainer",
+        "path": "extensions/memory-wiki/skills/wiki-maintainer/SKILL.md",
+        "description": "OpenClaw skill for wiki maintainer."
+      },
+      {
+        "name": "block-kit",
+        "path": "extensions/slack/skills/block-kit/SKILL.md",
+        "description": "OpenClaw skill for block kit."
+      },
+      {
+        "name": "slack",
+        "path": "extensions/slack/skills/slack/SKILL.md",
+        "description": "OpenClaw skill for slack."
+      },
+      {
+        "name": "tavily",
+        "path": "extensions/tavily/skills/tavily/SKILL.md",
+        "description": "OpenClaw skill for tavily."
+      },
+      {
+        "name": "voice-call",
+        "path": "extensions/voice-call/skills/voice-call/SKILL.md",
+        "description": "OpenClaw skill for voice call."
+      },
+      {
+        "name": "wacli",
+        "path": "extensions/whatsapp/skills/wacli/SKILL.md",
+        "description": "OpenClaw skill for wacli."
+      },
+      {
+        "name": "1password",
+        "path": "skills/1password/SKILL.md",
+        "description": "OpenClaw skill for 1password."
+      },
+      {
+        "name": "apple-notes",
+        "path": "skills/apple-notes/SKILL.md",
+        "description": "OpenClaw skill for apple notes."
+      },
+      {
+        "name": "apple-reminders",
+        "path": "skills/apple-reminders/SKILL.md",
+        "description": "OpenClaw skill for apple reminders."
+      },
+      {
+        "name": "bear-notes",
+        "path": "skills/bear-notes/SKILL.md",
+        "description": "OpenClaw skill for bear notes."
+      },
+      {
+        "name": "blogwatcher",
+        "path": "skills/blogwatcher/SKILL.md",
+        "description": "OpenClaw skill for blogwatcher."
+      },
+      {
+        "name": "blucli",
+        "path": "skills/blucli/SKILL.md",
+        "description": "OpenClaw skill for blucli."
+      },
+      {
+        "name": "camsnap",
+        "path": "skills/camsnap/SKILL.md",
+        "description": "OpenClaw skill for camsnap."
+      },
+      {
+        "name": "clawhub",
+        "path": "skills/clawhub/SKILL.md",
+        "description": "OpenClaw skill for clawhub."
+      },
+      {
+        "name": "coding-agent",
+        "path": "skills/coding-agent/SKILL.md",
+        "description": "OpenClaw skill for coding agent."
+      },
+      {
+        "name": "control-ui",
+        "path": "skills/control-ui/SKILL.md",
+        "description": "OpenClaw skill for control ui."
+      },
+      {
+        "name": "create-blobster",
+        "path": "skills/create-blobster/SKILL.md",
+        "description": "OpenClaw skill for create blobster."
+      },
+      {
+        "name": "create-template",
+        "path": "skills/create-template/SKILL.md",
+        "description": "OpenClaw skill for create template."
+      },
+      {
+        "name": "creative-project",
+        "path": "skills/creative-project/SKILL.md",
+        "description": "OpenClaw skill for creative project."
+      },
+      {
+        "name": "diagram-maker",
+        "path": "skills/diagram-maker/SKILL.md",
+        "description": "OpenClaw skill for diagram maker."
+      },
+      {
+        "name": "eightctl",
+        "path": "skills/eightctl/SKILL.md",
+        "description": "OpenClaw skill for eightctl."
+      },
+      {
+        "name": "gemini",
+        "path": "skills/gemini/SKILL.md",
+        "description": "OpenClaw skill for gemini."
+      },
+      {
+        "name": "gh-issues",
+        "path": "skills/gh-issues/SKILL.md",
+        "description": "OpenClaw skill for gh issues."
+      },
+      {
+        "name": "gifgrep",
+        "path": "skills/gifgrep/SKILL.md",
+        "description": "OpenClaw skill for gifgrep."
+      },
+      {
+        "name": "github",
+        "path": "skills/github/SKILL.md",
+        "description": "OpenClaw skill for github."
+      },
+      {
+        "name": "gog",
+        "path": "skills/gog/SKILL.md",
+        "description": "OpenClaw skill for gog."
+      },
+      {
+        "name": "goplaces",
+        "path": "skills/goplaces/SKILL.md",
+        "description": "OpenClaw skill for goplaces."
+      },
+      {
+        "name": "healthcheck",
+        "path": "skills/healthcheck/SKILL.md",
+        "description": "OpenClaw skill for healthcheck."
+      },
+      {
+        "name": "himalaya",
+        "path": "skills/himalaya/SKILL.md",
+        "description": "OpenClaw skill for himalaya."
+      },
+      {
+        "name": "mcporter",
+        "path": "skills/mcporter/SKILL.md",
+        "description": "OpenClaw skill for mcporter."
+      },
+      {
+        "name": "meme-maker",
+        "path": "skills/meme-maker/SKILL.md",
+        "description": "OpenClaw skill for meme maker."
+      },
+      {
+        "name": "model-usage",
+        "path": "skills/model-usage/SKILL.md",
+        "description": "OpenClaw skill for model usage."
+      },
+      {
+        "name": "nano-pdf",
+        "path": "skills/nano-pdf/SKILL.md",
+        "description": "OpenClaw skill for nano pdf."
+      },
+      {
+        "name": "node-connect",
+        "path": "skills/node-connect/SKILL.md",
+        "description": "OpenClaw skill for node connect."
+      },
+      {
+        "name": "node-inspect-debugger",
+        "path": "skills/node-inspect-debugger/SKILL.md",
+        "description": "OpenClaw skill for node inspect debugger."
+      },
+      {
+        "name": "notion",
+        "path": "skills/notion/SKILL.md",
+        "description": "OpenClaw skill for notion."
+      },
+      {
+        "name": "obsidian",
+        "path": "skills/obsidian/SKILL.md",
+        "description": "OpenClaw skill for obsidian."
+      },
+      {
+        "name": "openai-whisper-api",
+        "path": "skills/openai-whisper-api/SKILL.md",
+        "description": "OpenClaw skill for openai whisper api."
+      },
+      {
+        "name": "openai-whisper",
+        "path": "skills/openai-whisper/SKILL.md",
+        "description": "OpenClaw skill for openai whisper."
+      },
+      {
+        "name": "openhue",
+        "path": "skills/openhue/SKILL.md",
+        "description": "OpenClaw skill for openhue."
+      },
+      {
+        "name": "oracle",
+        "path": "skills/oracle/SKILL.md",
+        "description": "OpenClaw skill for oracle."
+      },
+      {
+        "name": "ordercli",
+        "path": "skills/ordercli/SKILL.md",
+        "description": "OpenClaw skill for ordercli."
+      },
+      {
+        "name": "peekaboo",
+        "path": "skills/peekaboo/SKILL.md",
+        "description": "OpenClaw skill for peekaboo."
+      },
+      {
+        "name": "python-debugpy",
+        "path": "skills/python-debugpy/SKILL.md",
+        "description": "OpenClaw skill for python debugpy."
+      },
+      {
+        "name": "sag",
+        "path": "skills/sag/SKILL.md",
+        "description": "OpenClaw skill for sag."
+      },
+      {
+        "name": "sherpa-onnx-tts",
+        "path": "skills/sherpa-onnx-tts/SKILL.md",
+        "description": "OpenClaw skill for sherpa onnx tts."
+      },
+      {
+        "name": "skill-creator",
+        "path": "skills/skill-creator/SKILL.md",
+        "description": "OpenClaw skill for skill creator."
+      },
+      {
+        "name": "songsee",
+        "path": "skills/songsee/SKILL.md",
+        "description": "OpenClaw skill for songsee."
+      },
+      {
+        "name": "sonoscli",
+        "path": "skills/sonoscli/SKILL.md",
+        "description": "OpenClaw skill for sonoscli."
+      },
+      {
+        "name": "spike",
+        "path": "skills/spike/SKILL.md",
+        "description": "OpenClaw skill for spike."
+      },
+      {
+        "name": "spotify-player",
+        "path": "skills/spotify-player/SKILL.md",
+        "description": "OpenClaw skill for spotify player."
+      },
+      {
+        "name": "summarize",
+        "path": "skills/summarize/SKILL.md",
+        "description": "OpenClaw skill for summarize."
+      },
+      {
+        "name": "things-mac",
+        "path": "skills/things-mac/SKILL.md",
+        "description": "OpenClaw skill for things mac."
+      },
+      {
+        "name": "tmux",
+        "path": "skills/tmux/SKILL.md",
+        "description": "OpenClaw skill for tmux."
+      },
+      {
+        "name": "trello",
+        "path": "skills/trello/SKILL.md",
+        "description": "OpenClaw skill for trello."
+      },
+      {
+        "name": "visualize",
+        "path": "skills/visualize/SKILL.md",
+        "description": "OpenClaw skill for visualize."
+      },
+      {
+        "name": "weather",
+        "path": "skills/weather/SKILL.md",
+        "description": "OpenClaw skill for weather."
+      },
+      {
+        "name": "xurl",
+        "path": "skills/xurl/SKILL.md",
+        "description": "OpenClaw skill for xurl."
+      }
+    ]
+  },
+  {
+    "slug": "n8n",
+    "repository": "n8n-io/n8n",
+    "revision": "e0b4b5ed95e6211c51189cb15cb92b7e5e04764d",
+    "description": "Workflow automation platform",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Workflow automation platform."
+      }
+    ]
+  },
+  {
+    "slug": "ollama",
+    "repository": "ollama/ollama",
+    "revision": "34806436b3d9a7fc0772526eef073535a299bc2e",
+    "description": "Local model runtime",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Local model runtime."
+      }
+    ]
+  },
+  {
+    "slug": "langflow",
+    "repository": "langflow-ai/langflow",
+    "revision": "66d04042248d9474cc406de67680b163d302d2c5",
+    "description": "Visual AI workflow builder",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Visual AI workflow builder."
+      }
+    ]
+  },
+  {
+    "slug": "dify",
+    "repository": "langgenius/dify",
+    "revision": "409314a4a15236276b18f6aa7ed895695569f5d0",
+    "description": "AI application and workflow platform",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "AI application and workflow platform."
+      }
+    ]
+  },
+  {
+    "slug": "langchain",
+    "repository": "langchain-ai/langchain",
+    "revision": "92755211c7b991226b0ff42dfdfffce1b5c7968f",
+    "description": "Agent and LLM application framework",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Agent and LLM application framework."
+      }
+    ]
+  },
+  {
+    "slug": "open-webui",
+    "repository": "open-webui/open-webui",
+    "revision": "926f826eaef6179c092a936eede6c7363e425975",
+    "description": "Self-hosted model interface",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Self-hosted model interface."
+      }
+    ]
+  },
+  {
+    "slug": "deepseek-v3",
+    "repository": "deepseek-ai/DeepSeek-V3",
+    "revision": "9b4e9788e4a3a731f7567338ed15d3ec549ce03b",
+    "description": "Model reference code and documentation",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Model reference code and documentation."
+      }
+    ]
+  },
+  {
+    "slug": "gemini-cli",
+    "repository": "google-gemini/gemini-cli",
+    "revision": "8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6",
+    "description": "Terminal coding assistant",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Terminal coding assistant."
+      },
+      {
+        "name": "antigravity-support",
+        "path": "packages/core/src/skills/builtin/antigravity-support/SKILL.md",
+        "description": "Gemini CLI skill for antigravity support."
+      },
+      {
+        "name": "skill-creator",
+        "path": "packages/core/src/skills/builtin/skill-creator/SKILL.md",
+        "description": "Gemini CLI skill for skill creator."
+      }
+    ]
+  },
+  {
+    "slug": "ragflow",
+    "repository": "infiniflow/ragflow",
+    "revision": "89a42372675afd022de94a415e941e7bbe1200f2",
+    "description": "Retrieval-augmented generation platform",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Retrieval-augmented generation platform."
+      },
+      {
+        "name": "ragflow-deploy",
+        "path": "plugins/ragflow/skills/ragflow-deploy/SKILL.md",
+        "description": "RAGFlow skill for ragflow deploy."
+      },
+      {
+        "name": "ragflow-mcp",
+        "path": "plugins/ragflow/skills/ragflow-mcp/SKILL.md",
+        "description": "RAGFlow skill for ragflow mcp."
+      },
+      {
+        "name": "ragflow-python-sdk",
+        "path": "plugins/ragflow/skills/ragflow-python-sdk/SKILL.md",
+        "description": "RAGFlow skill for ragflow python sdk."
+      }
+    ]
+  },
+  {
+    "slug": "claude-code",
+    "repository": "anthropics/claude-code",
+    "revision": "9daa0338746179e23e82fb698b5a0518809759a7",
+    "description": "Official documentation, examples and plugins for Anthropic’s distributed CLI",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Official documentation, examples and plugins for Anthropic’s distributed CLI."
+      }
+    ]
+  },
+  {
+    "slug": "crewai",
+    "repository": "crewAIInc/crewAI",
+    "revision": "4a8b2e56c9d81348f1cfc2eea899eb3e6c079946",
+    "description": "Multi-agent orchestration framework",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Multi-agent orchestration framework."
+      }
+    ]
+  },
+  {
+    "slug": "open-generative-ai",
+    "repository": "Anil-matcha/Open-Generative-AI",
+    "revision": "ecb9c7373371b4165acebdc213a010c8e4a300a4",
+    "description": "Image, video, audio, lip-sync and creative workflow studio",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Image, video, audio, lip-sync and creative workflow studio."
+      }
+    ]
+  },
+  {
+    "slug": "omniroute",
+    "repository": "cheaper-inference/OmniRoute",
+    "revision": "e5853e435d2c3f613ef20f7d983e14bf0c318ac8",
+    "description": "Multi-provider AI gateway",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Multi-provider AI gateway."
+      },
+      {
+        "name": "cli-a2a",
+        "path": "skills/cli-a2a/SKILL.md",
+        "description": "OmniRoute skill for cli a2a."
+      },
+      {
+        "name": "cli-backup-sync",
+        "path": "skills/cli-backup-sync/SKILL.md",
+        "description": "OmniRoute skill for cli backup sync."
+      },
+      {
+        "name": "cli-batches",
+        "path": "skills/cli-batches/SKILL.md",
+        "description": "OmniRoute skill for cli batches."
+      },
+      {
+        "name": "cli-chat",
+        "path": "skills/cli-chat/SKILL.md",
+        "description": "OmniRoute skill for cli chat."
+      },
+      {
+        "name": "cli-compression",
+        "path": "skills/cli-compression/SKILL.md",
+        "description": "OmniRoute skill for cli compression."
+      },
+      {
+        "name": "cli-contexts",
+        "path": "skills/cli-contexts/SKILL.md",
+        "description": "OmniRoute skill for cli contexts."
+      },
+      {
+        "name": "cli-cost-usage",
+        "path": "skills/cli-cost-usage/SKILL.md",
+        "description": "OmniRoute skill for cli cost usage."
+      },
+      {
+        "name": "cli-eval",
+        "path": "skills/cli-eval/SKILL.md",
+        "description": "OmniRoute skill for cli eval."
+      },
+      {
+        "name": "cli-health",
+        "path": "skills/cli-health/SKILL.md",
+        "description": "OmniRoute skill for cli health."
+      },
+      {
+        "name": "cli-keys",
+        "path": "skills/cli-keys/SKILL.md",
+        "description": "OmniRoute skill for cli keys."
+      },
+      {
+        "name": "cli-mcp",
+        "path": "skills/cli-mcp/SKILL.md",
+        "description": "OmniRoute skill for cli mcp."
+      },
+      {
+        "name": "cli-models",
+        "path": "skills/cli-models/SKILL.md",
+        "description": "OmniRoute skill for cli models."
+      },
+      {
+        "name": "cli-plugins-skills",
+        "path": "skills/cli-plugins-skills/SKILL.md",
+        "description": "OmniRoute skill for cli plugins skills."
+      },
+      {
+        "name": "cli-policy-audit",
+        "path": "skills/cli-policy-audit/SKILL.md",
+        "description": "OmniRoute skill for cli policy audit."
+      },
+      {
+        "name": "cli-providers",
+        "path": "skills/cli-providers/SKILL.md",
+        "description": "OmniRoute skill for cli providers."
+      },
+      {
+        "name": "cli-resilience",
+        "path": "skills/cli-resilience/SKILL.md",
+        "description": "OmniRoute skill for cli resilience."
+      },
+      {
+        "name": "cli-routing",
+        "path": "skills/cli-routing/SKILL.md",
+        "description": "OmniRoute skill for cli routing."
+      },
+      {
+        "name": "cli-serve",
+        "path": "skills/cli-serve/SKILL.md",
+        "description": "OmniRoute skill for cli serve."
+      },
+      {
+        "name": "cli-setup",
+        "path": "skills/cli-setup/SKILL.md",
+        "description": "OmniRoute skill for cli setup."
+      },
+      {
+        "name": "cli-skill-collector",
+        "path": "skills/cli-skill-collector/SKILL.md",
+        "description": "OmniRoute skill for cli skill collector."
+      },
+      {
+        "name": "cli-tunnel",
+        "path": "skills/cli-tunnel/SKILL.md",
+        "description": "OmniRoute skill for cli tunnel."
+      },
+      {
+        "name": "config-codex-cli",
+        "path": "skills/config-codex-cli/SKILL.md",
+        "description": "OmniRoute skill for config codex cli."
+      },
+      {
+        "name": "omni-agents-a2a",
+        "path": "skills/omni-agents-a2a/SKILL.md",
+        "description": "OmniRoute skill for omni agents a2a."
+      },
+      {
+        "name": "omni-api-keys",
+        "path": "skills/omni-api-keys/SKILL.md",
+        "description": "OmniRoute skill for omni api keys."
+      },
+      {
+        "name": "omni-auth",
+        "path": "skills/omni-auth/SKILL.md",
+        "description": "OmniRoute skill for omni auth."
+      },
+      {
+        "name": "omni-budget",
+        "path": "skills/omni-budget/SKILL.md",
+        "description": "OmniRoute skill for omni budget."
+      },
+      {
+        "name": "omni-cache",
+        "path": "skills/omni-cache/SKILL.md",
+        "description": "OmniRoute skill for omni cache."
+      },
+      {
+        "name": "omni-cli-tools",
+        "path": "skills/omni-cli-tools/SKILL.md",
+        "description": "OmniRoute skill for omni cli tools."
+      },
+      {
+        "name": "omni-combos-routing",
+        "path": "skills/omni-combos-routing/SKILL.md",
+        "description": "OmniRoute skill for omni combos routing."
+      },
+      {
+        "name": "omni-compression",
+        "path": "skills/omni-compression/SKILL.md",
+        "description": "OmniRoute skill for omni compression."
+      },
+      {
+        "name": "omni-context-rtk",
+        "path": "skills/omni-context-rtk/SKILL.md",
+        "description": "OmniRoute skill for omni context rtk."
+      },
+      {
+        "name": "omni-db-backups",
+        "path": "skills/omni-db-backups/SKILL.md",
+        "description": "OmniRoute skill for omni db backups."
+      },
+      {
+        "name": "omni-github-skills",
+        "path": "skills/omni-github-skills/SKILL.md",
+        "description": "OmniRoute skill for omni github skills."
+      },
+      {
+        "name": "omni-inference",
+        "path": "skills/omni-inference/SKILL.md",
+        "description": "OmniRoute skill for omni inference."
+      },
+      {
+        "name": "omni-mcp",
+        "path": "skills/omni-mcp/SKILL.md",
+        "description": "OmniRoute skill for omni mcp."
+      },
+      {
+        "name": "omni-models",
+        "path": "skills/omni-models/SKILL.md",
+        "description": "OmniRoute skill for omni models."
+      },
+      {
+        "name": "omni-providers",
+        "path": "skills/omni-providers/SKILL.md",
+        "description": "OmniRoute skill for omni providers."
+      },
+      {
+        "name": "omni-proxies",
+        "path": "skills/omni-proxies/SKILL.md",
+        "description": "OmniRoute skill for omni proxies."
+      },
+      {
+        "name": "omni-resilience",
+        "path": "skills/omni-resilience/SKILL.md",
+        "description": "OmniRoute skill for omni resilience."
+      },
+      {
+        "name": "omni-settings",
+        "path": "skills/omni-settings/SKILL.md",
+        "description": "OmniRoute skill for omni settings."
+      },
+      {
+        "name": "omni-sync-cloud",
+        "path": "skills/omni-sync-cloud/SKILL.md",
+        "description": "OmniRoute skill for omni sync cloud."
+      },
+      {
+        "name": "omni-tunnels",
+        "path": "skills/omni-tunnels/SKILL.md",
+        "description": "OmniRoute skill for omni tunnels."
+      },
+      {
+        "name": "omni-usage-logs",
+        "path": "skills/omni-usage-logs/SKILL.md",
+        "description": "OmniRoute skill for omni usage logs."
+      },
+      {
+        "name": "omni-version-manager",
+        "path": "skills/omni-version-manager/SKILL.md",
+        "description": "OmniRoute skill for omni version manager."
+      },
+      {
+        "name": "omni-webhooks",
+        "path": "skills/omni-webhooks/SKILL.md",
+        "description": "OmniRoute skill for omni webhooks."
+      },
+      {
+        "name": "ponytail",
+        "path": "skills/ponytail/SKILL.md",
+        "description": "OmniRoute skill for ponytail."
+      }
+    ]
+  },
+  {
+    "slug": "codex",
+    "repository": "openai/codex",
+    "revision": "396cf6b0d1c84b426aa6c7b5771d4e111393d12d",
+    "description": "Terminal coding assistant pictured as an OmniRoute client",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Terminal coding assistant pictured as an OmniRoute client."
+      }
+    ]
+  },
+  {
+    "slug": "cline",
+    "repository": "cline/cline",
+    "revision": "fa6a3452b84b64cf6b04c59aebdb42f1386c540a",
+    "description": "Coding assistant pictured as an OmniRoute client",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Coding assistant pictured as an OmniRoute client."
+      }
+    ]
   }
 ]
