@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA Customer Operations"
+  short_description: "Build and test customer journeys"
+  default_prompt: "Use $era-customer-operations for my current project and report what was verified."

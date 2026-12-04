@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA Artist Outreach"
+  short_description: "Prepare artist pitches and track replies"
+  default_prompt: "Use $era-artist-outreach for my current project and report what was verified."

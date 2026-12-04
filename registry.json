@@ -3866,5 +3866,198 @@
     "path": "skills/software-development/era-screenshot-toolkit/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
+  },
+  {
+    "name": "era-music-release",
+    "category": "music-production",
+    "description": "Use for artist releases, album or single updates, track credits, streaming metadata, artwork, and coordinated artist site changes.",
+    "path": "skills/music-production/era-music-release/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false,
+    "workflow": {
+      "components": [
+        "track-metadata-review",
+        "distribution-metadata",
+        "album-art-consistency",
+        "audio-format-review",
+        "music-rights-audit"
+      ],
+      "followons": [
+        "era-web-release",
+        "era-content-distribution",
+        "era-artist-outreach"
+      ]
+    }
+  },
+  {
+    "name": "era-artist-outreach",
+    "category": "music-production",
+    "description": "Use for artist bookings, radio or playlist submissions, label pitches, promoter outreach, and reply tracking.",
+    "path": "skills/music-production/era-artist-outreach/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false,
+    "workflow": {
+      "components": [
+        "dj-promotion",
+        "artist-press-kit",
+        "radio-outreach",
+        "label-outreach",
+        "radio-submission-tracker"
+      ],
+      "followons": []
+    }
+  },
+  {
+    "name": "era-content-distribution",
+    "category": "marketing-seo",
+    "description": "Use for YouTube campaigns, Shorts, cross-channel repurposing, on-brand posts, publishing calendars, and performance reviews.",
+    "path": "skills/marketing-seo/era-content-distribution/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false,
+    "workflow": {
+      "components": [
+        "content-strategy",
+        "video-seo",
+        "social-content-plan",
+        "editorial-calendar",
+        "campaign-reporting"
+      ],
+      "followons": []
+    }
+  },
+  {
+    "name": "era-writers-room",
+    "category": "cinema-production",
+    "description": "Use for episode reviews, season arcs, film outlines, writers’ notes, screenplay revisions, and continuity decisions.",
+    "path": "skills/cinema-production/era-writers-room/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false,
+    "workflow": {
+      "components": [
+        "series-bible",
+        "writers-room-review",
+        "tv-episode-outline",
+        "season-story-arc",
+        "script-coverage",
+        "character-continuity"
+      ],
+      "followons": [
+        "era-media-production"
+      ]
+    }
+  },
+  {
+    "name": "era-media-production",
+    "category": "cinema-production",
+    "description": "Use for film sequences, music videos, storyboards, album art, visual continuity, voice, lip sync, or rendered campaign media.",
+    "path": "skills/cinema-production/era-media-production/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false,
+    "workflow": {
+      "components": [
+        "storyboard-planner",
+        "shot-list-generator",
+        "character-continuity",
+        "openfilm-production",
+        "remotion-video-engineer",
+        "film-delivery-qc"
+      ],
+      "followons": []
+    }
+  },
+  {
+    "name": "era-customer-operations",
+    "category": "ai-agents",
+    "description": "Use for receptionist, voice, WhatsApp, CRM, bookings, catalog lookups, quotes, handoffs, and customer follow-ups.",
+    "path": "skills/ai-agents/era-customer-operations/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false,
+    "workflow": {
+      "components": [
+        "customer-receptionist",
+        "appointment-booking",
+        "crm-workflow",
+        "calendar-workflow-design",
+        "agent-handoff-design",
+        "n8n-workflow-builder"
+      ],
+      "followons": [
+        "era-automation-operations"
+      ]
+    }
+  },
+  {
+    "name": "era-web-release",
+    "category": "software-development",
+    "description": "Use for site updates involving media, translations, metadata, accessibility, navigation, previews, deployment, and release verification.",
+    "path": "skills/software-development/era-web-release/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false,
+    "workflow": {
+      "components": [
+        "accessibility-audit",
+        "technical-seo-audit",
+        "multilingual-content",
+        "structured-data-review",
+        "github-release-workflow"
+      ],
+      "followons": []
+    }
+  },
+  {
+    "name": "era-automation-operations",
+    "category": "automation",
+    "description": "Use for n8n, scheduled automations, webhooks, credentials, retries, alerting, handoffs, and import verification.",
+    "path": "skills/automation/era-automation-operations/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false,
+    "workflow": {
+      "components": [
+        "n8n-workflow-builder",
+        "n8n-credential-plan",
+        "n8n-error-handler",
+        "n8n-approval-workflow",
+        "workflow-monitoring",
+        "workflow-version-control"
+      ],
+      "followons": []
+    }
+  },
+  {
+    "name": "era-finance-diligence",
+    "category": "banking-finance",
+    "description": "Use for investment scenarios, acquisitions, licensing research, financing comparisons, and transaction diligence documentation.",
+    "path": "skills/banking-finance/era-finance-diligence/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false,
+    "workflow": {
+      "components": [
+        "investment-scenario-review",
+        "banking-sandbox-plan",
+        "payment-reconciliation"
+      ],
+      "followons": []
+    }
+  },
+  {
+    "name": "era-foundation-programs",
+    "category": "humanitarian",
+    "description": "Use for foundation country pages, humanitarian programs, donor updates, translations, impact reports, and publication review.",
+    "path": "skills/humanitarian/era-foundation-programs/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false,
+    "workflow": {
+      "components": [
+        "country-program-profile",
+        "project-evidence-register",
+        "beneficiary-privacy-review",
+        "foundation-country-page",
+        "donor-communication",
+        "impact-measurement"
+      ],
+      "followons": [
+        "era-web-release"
+      ]
+    }
   }
 ]

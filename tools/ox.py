@@ -147,6 +147,28 @@ async def read_catalog(tool, arguments):
     return result.structuredContent
 
 
+
+def workflow_guides(name=None):
+    """Return local instruction guides and their catalog references."""
+    records = {record["name"]: record for record in load_records() if "path" in record}
+    guides = {
+        key: {
+            "name": key,
+            "description": record["description"],
+            "path": record["path"],
+            "components": record["workflow"]["components"],
+            "followons": record["workflow"]["followons"],
+        }
+        for key, record in sorted(records.items())
+        if "workflow" in record
+    }
+    if name is None:
+        return list(guides.values())
+    if name not in guides:
+        raise RouteError(f"Unknown workflow guide: {name}")
+    return {**guides[name], "markdown": (ROOT / guides[name]["path"]).read_text(encoding="utf-8")}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -157,6 +179,9 @@ def main():
     discover.add_argument("--offset", type=int, default=0)
     select = commands.add_parser("select", help="Retrieve a skill by its exact catalogue name")
     select.add_argument("name")
+
+    guides = commands.add_parser("guides", help="List or open ERA workflow skill instructions")
+    guides.add_argument("name", nargs="?")
 
     commands.add_parser("workflows", help="List executable workflows")
     planning = commands.add_parser("plan", help="Resolve a workflow and its dependencies")
@@ -178,6 +203,8 @@ def main():
             }))
         elif args.command == "select":
             result = asyncio.run(read_catalog("get_skill", {"name": args.name}))
+        elif args.command == "guides":
+            result = workflow_guides(args.name)
         elif args.command == "workflows":
             result = {name: workflow.description for name, workflow in WORKFLOWS.items()}
         elif args.command == "plan":

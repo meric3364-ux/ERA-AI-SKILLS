@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA Automation Operations"
+  short_description: "Design and verify reliable automations"
+  default_prompt: "Use $era-automation-operations for my current project and report what was verified."

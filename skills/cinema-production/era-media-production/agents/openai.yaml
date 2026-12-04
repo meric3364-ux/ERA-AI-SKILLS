@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA Media Production"
+  short_description: "Plan shots and deliver reviewed media"
+  default_prompt: "Use $era-media-production for my current project and report what was verified."
