@@ -611,11 +611,13 @@ Instruction drafts, not certified or live integrations.
 
 ## upstream
 
+- [ace-step/project](https://github.com/ACE-Music/ACE-Step/blob/1bee4c9f5b43e30995f8d4d33b3919197ce1bd68/README.md) — Music generation from lyrics and style descriptions.
 - [agent-reach/setup](https://github.com/Panniantong/Agent-Reach/blob/8d9ecc1f5521fe7d223cde782aaa4005695e2671/docs/install.md) — Standalone tools for retrieving public web content through supported sources.
 - [agents/accessibility-compliance](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/accessibility-compliance/.claude-plugin/plugin.json) — Review and test accessibility.
 - [agents/documentation-standards](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/.claude-plugin/plugin.json) — Document internal systems and keep source provenance.
 - [agents/marketplace](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/.claude-plugin/marketplace.json) — Claude Code Workflows, a collection of engineering plugins and agents.
 - [agents/unit-testing](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/unit-testing/.claude-plugin/plugin.json) — Design and maintain unit tests.
+- [arcane/project](https://github.com/getarcaneapp/arcane/blob/996065702aa95efb596b10d2268a40e90fbc80f4/README.md) — Docker management dashboard.
 - [autoharness/autoharness](https://github.com/tigerless-labs/autoharness/blob/33eeb0bce0f5b5cf2958797edcc90024f5f285eb/.claude-plugin/plugin.json) — Extract reusable skills from agent work and feedback.
 - [blotato-contentskills/brand-brief](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/brand-brief/SKILL.md) — Define the audience, brand voice, content pillars, and messaging for a creator or brand.
 - [blotato-contentskills/content-coach](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/content-coach/SKILL.md) — Select topics and formats and turn content goals into a practical plan.
@@ -629,6 +631,13 @@ Instruction drafts, not certified or live integrations.
 - [blotato-contentskills/repurpose](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/repurpose/SKILL.md) — Adapt a long-form source into platform-specific posts and short video scripts.
 - [blotato-contentskills/setup](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/setup/SKILL.md) — Set up the ContentSkills local video tools and dashboard.
 - [blotato-contentskills/viral-hooks](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/viral-hooks/SKILL.md) — Draft opening lines for social posts and short-form videos.
+- [browser-use/browser-use](https://github.com/browser-use/browser-use/blob/f109c3840bbbc707277928d5ffc0b3d3626f261b/skills/browser-use/SKILL.md) — Browser Use skill for browser use.
+- [browser-use/cloud](https://github.com/browser-use/browser-use/blob/f109c3840bbbc707277928d5ffc0b3d3626f261b/skills/cloud/SKILL.md) — Browser Use skill for cloud.
+- [browser-use/open-source](https://github.com/browser-use/browser-use/blob/f109c3840bbbc707277928d5ffc0b3d3626f261b/skills/open-source/SKILL.md) — Browser Use skill for open source.
+- [browser-use/project](https://github.com/browser-use/browser-use/blob/f109c3840bbbc707277928d5ffc0b3d3626f261b/README.md) — Browser automation library for agents.
+- [browser-use/qa](https://github.com/browser-use/browser-use/blob/f109c3840bbbc707277928d5ffc0b3d3626f261b/skills/qa/SKILL.md) — Browser Use skill for qa.
+- [browser-use/remote-browser](https://github.com/browser-use/browser-use/blob/f109c3840bbbc707277928d5ffc0b3d3626f261b/skills/remote-browser/SKILL.md) — Browser Use skill for remote browser.
+- [browser-use/x402](https://github.com/browser-use/browser-use/blob/f109c3840bbbc707277928d5ffc0b3d3626f261b/skills/x402/SKILL.md) — Browser Use skill for x402.
 - [career-ops/career-ops](https://github.com/career-ops-hq/career-ops/blob/e74d769c0b1582b0a9efa1e99183a0b3dc8b5d40/.claude-plugin/plugin.json) — Research roles and prepare CVs, cover letters and interview materials.
 - [cc-safety-net/cc-safety-net](https://github.com/kenryu42/cc-safety-net/blob/d67809786563b8da7ea58808b9e55ed8ea277e5f/.claude-plugin/plugin.json) — Block destructive commands and protect secrets through a pre-execution hook.
 - [claude-code-game-studios/adopt](https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/adopt/SKILL.md) — Original game development and production workflows. Reference for adopt.
@@ -709,6 +718,7 @@ Instruction drafts, not certified or live integrations.
 - [claude-code-game-studios/ux-review](https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/ux-review/SKILL.md) — Original game development and production workflows. Reference for ux review.
 - [claude-code-game-studios/vertical-slice](https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/vertical-slice/SKILL.md) — Original game development and production workflows. Reference for vertical slice.
 - [claude-code-game-studios/write-changelog](https://github.com/Donchitos/Claude-Code-Game-Studios/blob/abc0de79d6ceb0b5d7aa693945849b3937afbe6a/.claude/skills/write-changelog/SKILL.md) — Original game development and production workflows. Reference for write changelog.
+- [claude-code/project](https://github.com/anthropics/claude-code/blob/9daa0338746179e23e82fb698b5a0518809759a7/README.md) — Official documentation, examples and plugins for Anthropic’s distributed CLI.
 - [claude-mem/setup](https://github.com/thedotmack/claude-mem/blob/09f100c2b428451f40825ee34d482ed892d01634/README.md) — Capture and retrieve useful Claude Code session context across sessions.
 - [claude-octopus/octo](https://github.com/nyldn/claude-octopus/blob/e9b8107f1d09ec9012dc36e1958161dfacff049c/.claude-plugin/plugin.json) — Compare research, designs and code using multiple model providers.
 - [claude-plugins-official/frontend-design](https://github.com/anthropics/claude-plugins-official/blob/e599fbcef8b361848e833ec5e3f5de10f450dac7/plugins/frontend-design/.claude-plugin/plugin.json) — Create distinctive frontend interfaces.
@@ -717,12 +727,22 @@ Instruction drafts, not certified or live integrations.
 - [claude-skills/marketplace](https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/.claude-plugin/marketplace.json) — Product, marketing and operational skill collections.
 - [claude-skills/product-skills](https://github.com/alirezarezvani/claude-skills/blob/b0f2dfc1c27038155a910f7bc045d68b6e583a93/product-team/.claude-plugin/plugin.json) — Plan product discovery, research, experiments and roadmaps.
 - [claus/setup](https://github.com/clrgit/claude-claus/blob/8c5f6218c95f01ead9f658358859734e1d99a8f7/README.md) — Likely match for Claus. Use the publisher setup for the standalone Claude Code session dashboard.
+- [cline/project](https://github.com/cline/cline/blob/fa6a3452b84b64cf6b04c59aebdb42f1386c540a/README.md) — Coding assistant pictured as an OmniRoute client.
+- [codex/project](https://github.com/openai/codex/blob/396cf6b0d1c84b426aa6c7b5771d4e111393d12d/README.md) — Terminal coding assistant pictured as an OmniRoute client.
 - [compound-engineering/compound-engineering](https://github.com/EveryInc/compound-engineering-plugin/blob/2346bcd68bb2958fc6404e894ecf1f98ceb44e45/.claude-plugin/plugin.json) — Plan, review and capture reusable engineering decisions.
+- [crewai/project](https://github.com/crewAIInc/crewAI/blob/4a8b2e56c9d81348f1cfc2eea899eb3e6c079946/README.md) — Multi-agent orchestration framework.
+- [deepseek-v3/project](https://github.com/deepseek-ai/DeepSeek-V3/blob/9b4e9788e4a3a731f7567338ed15d3ec549ce03b/README.md) — Model reference code and documentation.
 - [design-extract/designlang](https://github.com/Manavarya09/design-extract/blob/19a8b53c09c2e9dbc1f69c488b6bb14db4797a23/.claude-plugin/plugin.json) — Extract design tokens and audit accessibility on sites you are authorized to analyze.
 - [diagram-design/diagram-design](https://github.com/cathrynlavery/diagram-design/blob/528743494ac53dcbeef847597145b7d604601efb/skills/diagram-design/SKILL.md) — Create a branded diagram or redraw a supplied diagram as standalone HTML with SVG.
+- [dify/project](https://github.com/langgenius/dify/blob/409314a4a15236276b18f6aa7ed895695569f5d0/README.md) — AI application and workflow platform.
 - [elephant-goldfish-model/egm](https://github.com/google/elephant-goldfish-model/blob/41e31c5b748f8cfabd3a4c8030c2a5c6b8dbffaf/.claude-plugin/plugin.json) — Draft and independently review software specifications.
 - [fast-jev-compaction/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction/blob/e3f262a7f4d42bd8dd32ced30d26176f7cb545b0/.claude-plugin/plugin.json) — Use TypeSafe Jev to compact Claude Code session context.
+- [fibo-2-edit/project](https://github.com/Bria-AI/FIBO/blob/70e8fb299d7cb320e1770fccc1ec7b30c0608f1a/README.md) — Prompt-based image editing and inpainting.
 - [floorplan/floorplan](https://github.com/haydenschmitty/floorplan/blob/94f81b463b7617e06d873ac71323ce71644c8399/.claude-plugin/plugin.json) — Create an interactive architecture map for a codebase.
+- [flux-kontext/project](https://github.com/black-forest-labs/flux/blob/802fb4713906133fcbd0d8dc5351620ca4773036/README.md) — Instruction-based image editing.
+- [gemini-cli/antigravity-support](https://github.com/google-gemini/gemini-cli/blob/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/skills/builtin/antigravity-support/SKILL.md) — Gemini CLI skill for antigravity support.
+- [gemini-cli/project](https://github.com/google-gemini/gemini-cli/blob/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/README.md) — Terminal coding assistant.
+- [gemini-cli/skill-creator](https://github.com/google-gemini/gemini-cli/blob/8ba1fdb293b6647f5f66a0a2fe91cb590d16b6f6/packages/core/src/skills/builtin/skill-creator/SKILL.md) — Gemini CLI skill for skill creator.
 - [harness/harness](https://github.com/revfactory/harness/blob/92d9f1b29e7af81acebf51a9fcd1832e739a1414/.claude-plugin/plugin.json) — Design specialized agent teams and their skills.
 - [hyperframes/figma](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/figma/SKILL.md) — Turn Figma designs into motion-ready HyperFrames compositions.
 - [hyperframes/hyperframes](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/hyperframes/SKILL.md) — Author HTML video compositions with captions, voiceovers and animation.
@@ -734,6 +754,15 @@ Instruction drafts, not certified or live integrations.
 - [hyperframes/slideshow](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/slideshow/SKILL.md) — Build HTML slide decks with presenter mode.
 - [hyperframes/style-sampling](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/style-sampling/SKILL.md) — Explore distinct visual directions for a video series.
 - [i-have-adhd/i-have-adhd](https://github.com/ayghri/i-have-adhd/blob/08ef2113990e2578f5f3097763211f0d53dc0f87/.claude-plugin/plugin.json) — Make coding-assistant responses easier to scan and act on.
+- [ic-light/project](https://github.com/lllyasviel/IC-Light/blob/bcf3f29ca85be8a4686215f477b546f5030be8b7/README.md) — Image relighting using text or a background reference.
+- [inworld-voice-isolator/integrate](https://github.com/inworld-ai/voice-isolator/blob/c73b3fab81a870410cbac50d2f05f25edc4d10aa/.agents/skills/integrate/SKILL.md) — Integrate Inworld speech isolation in Python or call its CLI with the appropriate model and audio format.
+- [inworld-voice-isolator/project](https://github.com/inworld-ai/voice-isolator/blob/c73b3fab81a870410cbac50d2f05f25edc4d10aa/README.md) — Speech isolation for recorded and live audio.
+- [inworld-voice-isolator/run-demo](https://github.com/inworld-ai/voice-isolator/blob/c73b3fab81a870410cbac50d2f05f25edc4d10aa/.agents/skills/run-demo/SKILL.md) — Run and evaluate Inworld Voice Isolator using local files or a microphone.
+- [langchain/project](https://github.com/langchain-ai/langchain/blob/92755211c7b991226b0ff42dfdfffce1b5c7968f/README.md) — Agent and LLM application framework.
+- [langflow/project](https://github.com/langflow-ai/langflow/blob/66d04042248d9474cc406de67680b163d302d2c5/README.md) — Visual AI workflow builder.
+- [liveportrait/project](https://github.com/KlingAIResearch/LivePortrait/blob/9b294b3d0536135442ea73cb01e6cb3ca7029dd3/readme.md) — Portrait animation driven by a reference video or motion template.
+- [longcat-avatar/project](https://github.com/meituan-longcat/LongCat-Video/blob/58eb336edc5c8c63389838727e40b8c18434e54e/README.md) — Audio-driven single- and multi-character video animation.
+- [mailflare/project](https://github.com/hieunc229/mailflare/blob/df2bcf41da3d68a82d5bb1e431b029a2e5cc5759/README.md) — Self-hosted email, calendar, files and scheduling.
 - [marketingskills/marketing-skills](https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/.claude-plugin/plugin.json) — Apply marketing workflows for copy, SEO, analytics and conversion.
 - [matt-pocock-skills/ask-matt](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/ask-matt/SKILL.md) — Apply engineering guidance to a concrete development decision.
 - [matt-pocock-skills/code-review](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/code-review/SKILL.md) — Review changes for defects, regressions and test gaps.
@@ -764,6 +793,138 @@ Instruction drafts, not certified or live integrations.
 - [matt-pocock-skills/writing-for-agents](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/writing-for-agents/SKILL.md) — Write project documentation an agent can navigate and use.
 - [memsearch/memsearch](https://github.com/zilliztech/memsearch/blob/b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf/plugins/claude-code/.claude-plugin/plugin.json) — Store and retrieve session context using Markdown and a vector-backed memory index.
 - [moli-os/installer-moli](https://github.com/rudy-io/moli-os/blob/01f4345e91eb0e82c93b6453519b924c435ebd90/.claude/skills/installer-moli/SKILL.md) — Install Moli OS, add smart-home devices, migrate from Home Assistant or troubleshoot an installation.
+- [n8n/project](https://github.com/n8n-io/n8n/blob/e0b4b5ed95e6211c51189cb15cb92b7e5e04764d/README.md) — Workflow automation platform.
+- [ollama/project](https://github.com/ollama/ollama/blob/34806436b3d9a7fc0772526eef073535a299bc2e/README.md) — Local model runtime.
+- [omniroute/cli-a2a](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-a2a/SKILL.md) — OmniRoute skill for cli a2a.
+- [omniroute/cli-backup-sync](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-backup-sync/SKILL.md) — OmniRoute skill for cli backup sync.
+- [omniroute/cli-batches](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-batches/SKILL.md) — OmniRoute skill for cli batches.
+- [omniroute/cli-chat](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-chat/SKILL.md) — OmniRoute skill for cli chat.
+- [omniroute/cli-compression](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-compression/SKILL.md) — OmniRoute skill for cli compression.
+- [omniroute/cli-contexts](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-contexts/SKILL.md) — OmniRoute skill for cli contexts.
+- [omniroute/cli-cost-usage](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-cost-usage/SKILL.md) — OmniRoute skill for cli cost usage.
+- [omniroute/cli-eval](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-eval/SKILL.md) — OmniRoute skill for cli eval.
+- [omniroute/cli-health](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-health/SKILL.md) — OmniRoute skill for cli health.
+- [omniroute/cli-keys](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-keys/SKILL.md) — OmniRoute skill for cli keys.
+- [omniroute/cli-mcp](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-mcp/SKILL.md) — OmniRoute skill for cli mcp.
+- [omniroute/cli-models](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-models/SKILL.md) — OmniRoute skill for cli models.
+- [omniroute/cli-plugins-skills](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-plugins-skills/SKILL.md) — OmniRoute skill for cli plugins skills.
+- [omniroute/cli-policy-audit](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-policy-audit/SKILL.md) — OmniRoute skill for cli policy audit.
+- [omniroute/cli-providers](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-providers/SKILL.md) — OmniRoute skill for cli providers.
+- [omniroute/cli-resilience](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-resilience/SKILL.md) — OmniRoute skill for cli resilience.
+- [omniroute/cli-routing](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-routing/SKILL.md) — OmniRoute skill for cli routing.
+- [omniroute/cli-serve](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-serve/SKILL.md) — OmniRoute skill for cli serve.
+- [omniroute/cli-setup](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-setup/SKILL.md) — OmniRoute skill for cli setup.
+- [omniroute/cli-skill-collector](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-skill-collector/SKILL.md) — OmniRoute skill for cli skill collector.
+- [omniroute/cli-tunnel](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/cli-tunnel/SKILL.md) — OmniRoute skill for cli tunnel.
+- [omniroute/config-codex-cli](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/config-codex-cli/SKILL.md) — OmniRoute skill for config codex cli.
+- [omniroute/omni-agents-a2a](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-agents-a2a/SKILL.md) — OmniRoute skill for omni agents a2a.
+- [omniroute/omni-api-keys](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-api-keys/SKILL.md) — OmniRoute skill for omni api keys.
+- [omniroute/omni-auth](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-auth/SKILL.md) — OmniRoute skill for omni auth.
+- [omniroute/omni-budget](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-budget/SKILL.md) — OmniRoute skill for omni budget.
+- [omniroute/omni-cache](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-cache/SKILL.md) — OmniRoute skill for omni cache.
+- [omniroute/omni-cli-tools](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-cli-tools/SKILL.md) — OmniRoute skill for omni cli tools.
+- [omniroute/omni-combos-routing](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-combos-routing/SKILL.md) — OmniRoute skill for omni combos routing.
+- [omniroute/omni-compression](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-compression/SKILL.md) — OmniRoute skill for omni compression.
+- [omniroute/omni-context-rtk](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-context-rtk/SKILL.md) — OmniRoute skill for omni context rtk.
+- [omniroute/omni-db-backups](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-db-backups/SKILL.md) — OmniRoute skill for omni db backups.
+- [omniroute/omni-github-skills](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-github-skills/SKILL.md) — OmniRoute skill for omni github skills.
+- [omniroute/omni-inference](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-inference/SKILL.md) — OmniRoute skill for omni inference.
+- [omniroute/omni-mcp](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-mcp/SKILL.md) — OmniRoute skill for omni mcp.
+- [omniroute/omni-models](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-models/SKILL.md) — OmniRoute skill for omni models.
+- [omniroute/omni-providers](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-providers/SKILL.md) — OmniRoute skill for omni providers.
+- [omniroute/omni-proxies](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-proxies/SKILL.md) — OmniRoute skill for omni proxies.
+- [omniroute/omni-resilience](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-resilience/SKILL.md) — OmniRoute skill for omni resilience.
+- [omniroute/omni-settings](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-settings/SKILL.md) — OmniRoute skill for omni settings.
+- [omniroute/omni-sync-cloud](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-sync-cloud/SKILL.md) — OmniRoute skill for omni sync cloud.
+- [omniroute/omni-tunnels](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-tunnels/SKILL.md) — OmniRoute skill for omni tunnels.
+- [omniroute/omni-usage-logs](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-usage-logs/SKILL.md) — OmniRoute skill for omni usage logs.
+- [omniroute/omni-version-manager](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-version-manager/SKILL.md) — OmniRoute skill for omni version manager.
+- [omniroute/omni-webhooks](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/omni-webhooks/SKILL.md) — OmniRoute skill for omni webhooks.
+- [omniroute/ponytail](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/skills/ponytail/SKILL.md) — OmniRoute skill for ponytail.
+- [omniroute/project](https://github.com/cheaper-inference/OmniRoute/blob/e5853e435d2c3f613ef20f7d983e14bf0c318ac8/README.md) — Multi-provider AI gateway.
+- [open-generative-ai/project](https://github.com/Anil-matcha/Open-Generative-AI/blob/ecb9c7373371b4165acebdc213a010c8e4a300a4/README.md) — Image, video, audio, lip-sync and creative workflow studio.
+- [open-webui/project](https://github.com/open-webui/open-webui/blob/926f826eaef6179c092a936eede6c7363e425975/README.md) — Self-hosted model interface.
+- [openclaw/1password](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/1password/SKILL.md) — OpenClaw skill for 1password.
+- [openclaw/acp-router](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/acpx/skills/acp-router/SKILL.md) — OpenClaw skill for acp router.
+- [openclaw/apple-notes](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/apple-notes/SKILL.md) — OpenClaw skill for apple notes.
+- [openclaw/apple-reminders](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/apple-reminders/SKILL.md) — OpenClaw skill for apple reminders.
+- [openclaw/bear-notes](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/bear-notes/SKILL.md) — OpenClaw skill for bear notes.
+- [openclaw/block-kit](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/slack/skills/block-kit/SKILL.md) — OpenClaw skill for block kit.
+- [openclaw/blogwatcher](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/blogwatcher/SKILL.md) — OpenClaw skill for blogwatcher.
+- [openclaw/blucli](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/blucli/SKILL.md) — OpenClaw skill for blucli.
+- [openclaw/browser-automation](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/browser/skills/browser-automation/SKILL.md) — OpenClaw skill for browser automation.
+- [openclaw/camsnap](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/camsnap/SKILL.md) — OpenClaw skill for camsnap.
+- [openclaw/canvas](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/canvas/skills/canvas/SKILL.md) — OpenClaw skill for canvas.
+- [openclaw/clawhub](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/clawhub/SKILL.md) — OpenClaw skill for clawhub.
+- [openclaw/coding-agent](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/coding-agent/SKILL.md) — OpenClaw skill for coding agent.
+- [openclaw/control-ui](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/control-ui/SKILL.md) — OpenClaw skill for control ui.
+- [openclaw/crabbox-apps](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/crabbox/skills/crabbox-apps/SKILL.md) — OpenClaw skill for crabbox apps.
+- [openclaw/create-blobster](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/create-blobster/SKILL.md) — OpenClaw skill for create blobster.
+- [openclaw/create-template](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/create-template/SKILL.md) — OpenClaw skill for create template.
+- [openclaw/creative-project](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/creative-project/SKILL.md) — OpenClaw skill for creative project.
+- [openclaw/diagram-maker](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/diagram-maker/SKILL.md) — OpenClaw skill for diagram maker.
+- [openclaw/diffs](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/diffs/skills/diffs/SKILL.md) — OpenClaw skill for diffs.
+- [openclaw/discord](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/discord/skills/discord/SKILL.md) — OpenClaw skill for discord.
+- [openclaw/eightctl](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/eightctl/SKILL.md) — OpenClaw skill for eightctl.
+- [openclaw/facetime](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/facetime/skills/facetime/SKILL.md) — OpenClaw skill for facetime.
+- [openclaw/feishu-doc](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/feishu/skills/feishu-doc/SKILL.md) — OpenClaw skill for feishu doc.
+- [openclaw/feishu-drive](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/feishu/skills/feishu-drive/SKILL.md) — OpenClaw skill for feishu drive.
+- [openclaw/feishu-perm](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/feishu/skills/feishu-perm/SKILL.md) — OpenClaw skill for feishu perm.
+- [openclaw/feishu-wiki](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/feishu/skills/feishu-wiki/SKILL.md) — OpenClaw skill for feishu wiki.
+- [openclaw/gemini](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/gemini/SKILL.md) — OpenClaw skill for gemini.
+- [openclaw/gh-issues](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/gh-issues/SKILL.md) — OpenClaw skill for gh issues.
+- [openclaw/gifgrep](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/gifgrep/SKILL.md) — OpenClaw skill for gifgrep.
+- [openclaw/github](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/github/SKILL.md) — OpenClaw skill for github.
+- [openclaw/gog](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/gog/SKILL.md) — OpenClaw skill for gog.
+- [openclaw/goplaces](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/goplaces/SKILL.md) — OpenClaw skill for goplaces.
+- [openclaw/healthcheck](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/healthcheck/SKILL.md) — OpenClaw skill for healthcheck.
+- [openclaw/himalaya](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/himalaya/SKILL.md) — OpenClaw skill for himalaya.
+- [openclaw/imsg](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/imessage/skills/imsg/SKILL.md) — OpenClaw skill for imsg.
+- [openclaw/knowledge-automation](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/knowledge/skills/knowledge-automation/SKILL.md) — OpenClaw skill for knowledge automation.
+- [openclaw/knowledge-capture](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/knowledge/skills/knowledge-capture/SKILL.md) — OpenClaw skill for knowledge capture.
+- [openclaw/knowledge-claim-consolidation](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/knowledge/skills/knowledge-claim-consolidation/SKILL.md) — OpenClaw skill for knowledge claim consolidation.
+- [openclaw/knowledge-correct](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/knowledge/skills/knowledge-correct/SKILL.md) — OpenClaw skill for knowledge correct.
+- [openclaw/knowledge-entities](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/knowledge/skills/knowledge-entities/SKILL.md) — OpenClaw skill for knowledge entities.
+- [openclaw/knowledge-ingest](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/knowledge/skills/knowledge-ingest/SKILL.md) — OpenClaw skill for knowledge ingest.
+- [openclaw/knowledge-meeting-ingest](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/knowledge/skills/knowledge-meeting-ingest/SKILL.md) — OpenClaw skill for knowledge meeting ingest.
+- [openclaw/knowledge-recall](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/knowledge/skills/knowledge-recall/SKILL.md) — OpenClaw skill for knowledge recall.
+- [openclaw/knowledge-source-ingest](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/knowledge/skills/knowledge-source-ingest/SKILL.md) — OpenClaw skill for knowledge source ingest.
+- [openclaw/mcporter](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/mcporter/SKILL.md) — OpenClaw skill for mcporter.
+- [openclaw/meme-maker](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/meme-maker/SKILL.md) — OpenClaw skill for meme maker.
+- [openclaw/model-usage](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/model-usage/SKILL.md) — OpenClaw skill for model usage.
+- [openclaw/nano-pdf](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/nano-pdf/SKILL.md) — OpenClaw skill for nano pdf.
+- [openclaw/node-connect](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/node-connect/SKILL.md) — OpenClaw skill for node connect.
+- [openclaw/node-inspect-debugger](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/node-inspect-debugger/SKILL.md) — OpenClaw skill for node inspect debugger.
+- [openclaw/notion](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/notion/SKILL.md) — OpenClaw skill for notion.
+- [openclaw/obsidian](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/obsidian/SKILL.md) — OpenClaw skill for obsidian.
+- [openclaw/obsidian-vault-maintainer](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/memory-wiki/skills/obsidian-vault-maintainer/SKILL.md) — OpenClaw skill for obsidian vault maintainer.
+- [openclaw/openai-whisper](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/openai-whisper/SKILL.md) — OpenClaw skill for openai whisper.
+- [openclaw/openai-whisper-api](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/openai-whisper-api/SKILL.md) — OpenClaw skill for openai whisper api.
+- [openclaw/openhue](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/openhue/SKILL.md) — OpenClaw skill for openhue.
+- [openclaw/oracle](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/oracle/SKILL.md) — OpenClaw skill for oracle.
+- [openclaw/ordercli](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/ordercli/SKILL.md) — OpenClaw skill for ordercli.
+- [openclaw/peekaboo](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/peekaboo/SKILL.md) — OpenClaw skill for peekaboo.
+- [openclaw/project](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/README.md) — Personal AI assistant and bundled skills.
+- [openclaw/python-debugpy](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/python-debugpy/SKILL.md) — OpenClaw skill for python debugpy.
+- [openclaw/sag](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/sag/SKILL.md) — OpenClaw skill for sag.
+- [openclaw/sherpa-onnx-tts](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/sherpa-onnx-tts/SKILL.md) — OpenClaw skill for sherpa onnx tts.
+- [openclaw/skill-creator](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/skill-creator/SKILL.md) — OpenClaw skill for skill creator.
+- [openclaw/slack](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/slack/skills/slack/SKILL.md) — OpenClaw skill for slack.
+- [openclaw/songsee](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/songsee/SKILL.md) — OpenClaw skill for songsee.
+- [openclaw/sonoscli](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/sonoscli/SKILL.md) — OpenClaw skill for sonoscli.
+- [openclaw/spike](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/spike/SKILL.md) — OpenClaw skill for spike.
+- [openclaw/spotify-player](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/spotify-player/SKILL.md) — OpenClaw skill for spotify player.
+- [openclaw/summarize](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/summarize/SKILL.md) — OpenClaw skill for summarize.
+- [openclaw/tavily](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/tavily/skills/tavily/SKILL.md) — OpenClaw skill for tavily.
+- [openclaw/things-mac](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/things-mac/SKILL.md) — OpenClaw skill for things mac.
+- [openclaw/tmux](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/tmux/SKILL.md) — OpenClaw skill for tmux.
+- [openclaw/trello](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/trello/SKILL.md) — OpenClaw skill for trello.
+- [openclaw/visualize](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/visualize/SKILL.md) — OpenClaw skill for visualize.
+- [openclaw/voice-call](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/voice-call/skills/voice-call/SKILL.md) — OpenClaw skill for voice call.
+- [openclaw/wacli](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/whatsapp/skills/wacli/SKILL.md) — OpenClaw skill for wacli.
+- [openclaw/weather](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/weather/SKILL.md) — OpenClaw skill for weather.
+- [openclaw/wiki-maintainer](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/extensions/memory-wiki/skills/wiki-maintainer/SKILL.md) — OpenClaw skill for wiki maintainer.
+- [openclaw/xurl](https://github.com/openclaw/openclaw/blob/c53f4feca1864a7f8f270b8dbd6b992c8da78419/skills/xurl/SKILL.md) — OpenClaw skill for xurl.
 - [openfilm/canvas](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/canvas/skills/canvas/SKILL.md) — Plan shots, storyboards and character references on the Studio canvas.
 - [openfilm/film](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/film/skills/film/SKILL.md) — Author film.html timelines and browser scenes, inspect playback and render the film.
 - [openfilm/media](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/media/skills/media/SKILL.md) — Work with footage, images, voices, music, sound effects and transcripts.
@@ -805,6 +966,20 @@ Instruction drafts, not certified or live integrations.
 - [pixelfx/pixelfx](https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/.claude-plugin/plugin.json) — Create and adapt pixel-art effects for games and web projects.
 - [planning-with-files/planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/fcd8e8c6657043b540e92665af2dff56237aa221/.claude-plugin/plugin.json) — Keep plans, findings and progress in project files across sessions.
 - [ponytail/ponytail](https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.claude-plugin/plugin.json) — Guide coding agents toward simpler implementations and less unnecessary code.
+- [qwen3-tts/project](https://github.com/QwenLM/Qwen3-TTS/blob/022e286b98fbec7e1e916cb940cdf532cd9f488e/README.md) — Text-to-speech, voice design, and reference-voice synthesis.
+- [ragflow/project](https://github.com/infiniflow/ragflow/blob/89a42372675afd022de94a415e941e7bbe1200f2/README.md) — Retrieval-augmented generation platform.
+- [ragflow/ragflow-deploy](https://github.com/infiniflow/ragflow/blob/89a42372675afd022de94a415e941e7bbe1200f2/plugins/ragflow/skills/ragflow-deploy/SKILL.md) — RAGFlow skill for ragflow deploy.
+- [ragflow/ragflow-mcp](https://github.com/infiniflow/ragflow/blob/89a42372675afd022de94a415e941e7bbe1200f2/plugins/ragflow/skills/ragflow-mcp/SKILL.md) — RAGFlow skill for ragflow mcp.
+- [ragflow/ragflow-python-sdk](https://github.com/infiniflow/ragflow/blob/89a42372675afd022de94a415e941e7bbe1200f2/plugins/ragflow/skills/ragflow-python-sdk/SKILL.md) — RAGFlow skill for ragflow python sdk.
+- [trellis-2/project](https://github.com/microsoft/TRELLIS.2/blob/75fbf0183001ed9876c8dbb35de6b68552ee08bd/README.md) — Image-to-3D reconstruction with textured mesh export.
+- [ui-ux-pro-max/banner-design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6bebbb93e759b849b259e86804f1b281aacd3ddc/.claude/skills/banner-design/SKILL.md) — UI UX Pro Max skill for banner design.
+- [ui-ux-pro-max/brand](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6bebbb93e759b849b259e86804f1b281aacd3ddc/.claude/skills/brand/SKILL.md) — UI UX Pro Max skill for brand.
+- [ui-ux-pro-max/design](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6bebbb93e759b849b259e86804f1b281aacd3ddc/.claude/skills/design/SKILL.md) — UI UX Pro Max skill for design.
+- [ui-ux-pro-max/design-system](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6bebbb93e759b849b259e86804f1b281aacd3ddc/.claude/skills/design-system/SKILL.md) — UI UX Pro Max skill for design system.
+- [ui-ux-pro-max/project](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6bebbb93e759b849b259e86804f1b281aacd3ddc/README.md) — Agent skill and design-system toolkit.
+- [ui-ux-pro-max/slides](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6bebbb93e759b849b259e86804f1b281aacd3ddc/.claude/skills/slides/SKILL.md) — UI UX Pro Max skill for slides.
+- [ui-ux-pro-max/ui-styling](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6bebbb93e759b849b259e86804f1b281aacd3ddc/.claude/skills/ui-styling/SKILL.md) — UI UX Pro Max skill for ui styling.
+- [ui-ux-pro-max/ui-ux-pro-max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/6bebbb93e759b849b259e86804f1b281aacd3ddc/.claude/skills/ui-ux-pro-max/SKILL.md) — UI UX Pro Max skill for ui ux pro max.
 - [universal-modder/universal-modder](https://github.com/rehan-remade/universal-modder/blob/a34eae75732d7fd5e7810abde188063e72829525/.claude-plugin/plugin.json) — Build assets, mods and showcases for owned games in supported modding environments.
 - [unslop/unslop](https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/.claude-plugin/plugin.json) — Review and refine web interface design.
 - [vibe-trading/adr-hshare](https://github.com/HKUDS/Vibe-Trading/blob/7ee39fc034287a390dc6e5da4b6095f779660f2b/agent/src/skills/adr-hshare/SKILL.md) — Market research and historical simulation workflow references. Reference for adr hshare.
@@ -900,8 +1075,11 @@ Instruction drafts, not certified or live integrations.
 - [vibe-trading/web-reader](https://github.com/HKUDS/Vibe-Trading/blob/7ee39fc034287a390dc6e5da4b6095f779660f2b/agent/src/skills/web-reader/SKILL.md) — Market research and historical simulation workflow references. Reference for web reader.
 - [vibe-trading/yfinance](https://github.com/HKUDS/Vibe-Trading/blob/7ee39fc034287a390dc6e5da4b6095f779660f2b/agent/src/skills/yfinance/SKILL.md) — Market research and historical simulation workflow references. Reference for yfinance.
 - [vibe-wise/vibe-wise](https://github.com/nykooi1/vibe-wise/blob/eefb53df406ab89e31444684ff32c1df205221f8/.claude-plugin/plugin.json) — Learn how a codebase works while the agent makes changes.
+- [vitest/project](https://github.com/vitest-dev/vitest/blob/fa8530230d0b7845c71b148954c171e1fd03cc85/README.md) — Vite-native JavaScript and TypeScript testing.
 - [voicestudio/voicestudio](https://github.com/debpalash/VoiceStudio/blob/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d/skills/voicestudio/SKILL.md) — Generate, dub and transcribe audio using a local VoiceStudio installation.
 - [voicestudio/voicestudio-maintainer](https://github.com/debpalash/VoiceStudio/blob/a28e421ab3374bb4bc6a0fcbebfcd132f8652d7d/skills/voicestudio-maintainer/SKILL.md) — Maintain and release the VoiceStudio desktop application and backend.
+- [wan-22-lightning/project](https://github.com/ModelTC/LightX2V-Wan2.2-Lightning/blob/4c6086dc3f4cd038af4ef93f98e8c4dae82ec2fc/README.md) — Accelerated four-step Wan 2.2 variants from LightX2V.
+- [wan-22/project](https://github.com/Wan-Video/Wan2.2/blob/1ea34ff48f87168174e12956e200b1d908b1c5ff/README.md) — Text-, image-, and audio-driven video generation.
 
 
 ## SaaS builders and development engines

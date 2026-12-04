@@ -211,6 +211,25 @@
       "description": "Plan product discovery, research, experiments and roadmaps."
     },
     {
+      "name": "ragflow",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/infiniflow/ragflow.git",
+        "sha": "89a42372675afd022de94a415e941e7bbe1200f2",
+        "path": "plugins/ragflow"
+      },
+      "description": "Use RAGFlow deployment, SDK and MCP skills."
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill.git",
+        "sha": "6bebbb93e759b849b259e86804f1b281aacd3ddc"
+      },
+      "description": "Design interfaces and design systems with the publisher’s design skills."
+    },
+    {
       "name": "unit-testing",
       "source": {
         "source": "git-subdir",
