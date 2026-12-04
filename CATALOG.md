@@ -26,6 +26,7 @@ Instruction drafts, not certified or live integrations.
 - [customer-support-triage](skills/ai-agents/customer-support-triage/SKILL.md) — Classify issues by urgency and route to authorized support channels.
 - [delivery-scheduling-agent](skills/ai-agents/delivery-scheduling-agent/SKILL.md) — Check authorized delivery availability before confirmation
 - [elevenlabs-agent-plan](skills/ai-agents/elevenlabs-agent-plan/SKILL.md) — Design voice agent behavior, tools and evaluation cases
+- [era-customer-operations](skills/ai-agents/era-customer-operations/SKILL.md) — Use for receptionist, voice, WhatsApp, CRM, bookings, catalog lookups, quotes, handoffs, and customer follow-ups.
 - [inbound-call-routing](skills/ai-agents/inbound-call-routing/SKILL.md) — Map caller intents to approved queues and escalation paths
 - [knowledge-base-builder](skills/ai-agents/knowledge-base-builder/SKILL.md) — Organize approved sources, freshness and retrieval tests.
 - [lead-qualification](skills/ai-agents/lead-qualification/SKILL.md) — Collect approved qualification fields and uncertainty indicators
@@ -54,6 +55,7 @@ Instruction drafts, not certified or live integrations.
 - [document-generation](skills/automation/document-generation/SKILL.md) — Map approved structured inputs to templates and review
 - [document-processing](skills/automation/document-processing/SKILL.md) — Extract structured fields with provenance and human review for uncertain values.
 - [email-workflow-design](skills/automation/email-workflow-design/SKILL.md) — Plan consent, draft review and delivery error handling
+- [era-automation-operations](skills/automation/era-automation-operations/SKILL.md) — Use for n8n, scheduled automations, webhooks, credentials, retries, alerting, handoffs, and import verification.
 - [etl-reconciliation](skills/automation/etl-reconciliation/SKILL.md) — Compare source and target counts and control totals
 - [event-driven-workflow](skills/automation/event-driven-workflow/SKILL.md) — Define event schema, delivery guarantees and replay behavior
 - [file-ingestion-pipeline](skills/automation/file-ingestion-pipeline/SKILL.md) — Check file metadata, deduplication and integrity
@@ -133,6 +135,7 @@ Instruction drafts, not certified or live integrations.
 - [cross-border-fee-review](skills/banking-finance/cross-border-fee-review/SKILL.md) — Compare disclosed transfer fees and FX spreads
 - [debt-collection-workflow](skills/banking-finance/debt-collection-workflow/SKILL.md) — Design lawful notices, dispute handling and authorized escalation
 - [ebics-integration](skills/banking-finance/ebics-integration/SKILL.md) — Plan authorized EBICS client onboarding, certificate exchange and test order types.
+- [era-finance-diligence](skills/banking-finance/era-finance-diligence/SKILL.md) — Use for investment scenarios, acquisitions, licensing research, financing comparisons, and transaction diligence documentation.
 - [escrow-account-review](skills/banking-finance/escrow-account-review/SKILL.md) — Map contractual release conditions and independent approvals
 - [fedwire-review](skills/banking-finance/fedwire-review/SKILL.md) — Review authorized wire data against current operator guidance
 - [iban-checker](skills/banking-finance/iban-checker/SKILL.md) — Validate IBAN checksum and country length without inferring ownership
@@ -281,6 +284,8 @@ Instruction drafts, not certified or live integrations.
 - [dialogue-polish](skills/cinema-production/dialogue-polish/SKILL.md) — Improve voice, subtext and pacing while preserving plot intent
 - [editorial-continuity](skills/cinema-production/editorial-continuity/SKILL.md) — Check screen direction, eyelines and time continuity
 - [elevenlabs-voice-artist](skills/cinema-production/elevenlabs-voice-artist/SKILL.md) — Generate and quality-check a voiceover with ElevenLabs.
+- [era-media-production](skills/cinema-production/era-media-production/SKILL.md) — Use for film sequences, music videos, storyboards, album art, visual continuity, voice, lip sync, or rendered campaign media.
+- [era-writers-room](skills/cinema-production/era-writers-room/SKILL.md) — Use for episode reviews, season arcs, film outlines, writers’ notes, screenplay revisions, and continuity decisions.
 - [feature-film-outline](skills/cinema-production/feature-film-outline/SKILL.md) — Develop act structure and turning points for a feature screenplay
 - [festival-submission](skills/cinema-production/festival-submission/SKILL.md) — Track verified eligibility, deadlines and submission materials
 - [ffmpeg-video-editor](skills/cinema-production/ffmpeg-video-editor/SKILL.md) — Trim, join and transcode media with FFmpeg and verify the exported streams.
@@ -394,6 +399,7 @@ Instruction drafts, not certified or live integrations.
 - [donation-reconciliation](skills/humanitarian/donation-reconciliation/SKILL.md) — Reconcile authorized donor records and project allocations
 - [donor-communication](skills/humanitarian/donor-communication/SKILL.md) — Draft accurate updates without invented testimonials
 - [donor-reporting](skills/humanitarian/donor-reporting/SKILL.md) — Reconcile verified donations and expenditures and protect beneficiary privacy.
+- [era-foundation-programs](skills/humanitarian/era-foundation-programs/SKILL.md) — Use for foundation country pages, humanitarian programs, donor updates, translations, impact reports, and publication review.
 - [foundation-annual-report](skills/humanitarian/foundation-annual-report/SKILL.md) — Compile verified activities, finances and governance records
 - [foundation-country-page](skills/humanitarian/foundation-country-page/SKILL.md) — Draft country profiles using verified program information
 - [foundation-transparency](skills/humanitarian/foundation-transparency/SKILL.md) — Track verified project evidence, funding and publication approvals; never fabricate beneficiary testimonials.
@@ -427,6 +433,7 @@ Instruction drafts, not certified or live integrations.
 - [ecommerce-seo](skills/marketing-seo/ecommerce-seo/SKILL.md) — Review catalog indexability, product markup and duplicate pages
 - [editorial-calendar](skills/marketing-seo/editorial-calendar/SKILL.md) — Schedule approved content with owners and review dates
 - [email-campaign-plan](skills/marketing-seo/email-campaign-plan/SKILL.md) — Design consent-aware email sequences and measurement
+- [era-content-distribution](skills/marketing-seo/era-content-distribution/SKILL.md) — Use for YouTube campaigns, Shorts, cross-channel repurposing, on-brand posts, publishing calendars, and performance reviews.
 - [firecrawl-site-reader](skills/marketing-seo/firecrawl-site-reader/SKILL.md) — Extract structured page content using Firecrawl from public or authorized websites.
 - [geo-content-review](skills/marketing-seo/geo-content-review/SKILL.md) — Improve clear entity descriptions and verifiable evidence
 - [gpt-image-maker](skills/marketing-seo/gpt-image-maker/SKILL.md) — Create production images and coherent variants with GPT Image.
@@ -469,6 +476,8 @@ Instruction drafts, not certified or live integrations.
 - [dj-set-planner](skills/music-production/dj-set-planner/SKILL.md) — Build a set sequence from verified tempo and harmonic metadata
 - [dj-technical-rider](skills/music-production/dj-technical-rider/SKILL.md) — Specify sound system, booth, inputs and monitoring requirements
 - [ep-release-plan](skills/music-production/ep-release-plan/SKILL.md) — Build release timeline and asset checklist for an EP
+- [era-artist-outreach](skills/music-production/era-artist-outreach/SKILL.md) — Use for artist bookings, radio or playlist submissions, label pitches, promoter outreach, and reply tracking.
+- [era-music-release](skills/music-production/era-music-release/SKILL.md) — Use for artist releases, album or single updates, track credits, streaming metadata, artwork, and coordinated artist site changes.
 - [isrc-recordkeeping](skills/music-production/isrc-recordkeeping/SKILL.md) — Track assigned recording identifiers without fabricating codes
 - [label-outreach](skills/music-production/label-outreach/SKILL.md) — Draft tailored pitches to verified label contacts
 - [lyric-video-plan](skills/music-production/lyric-video-plan/SKILL.md) — Map authorized lyric text to timed visual elements
@@ -549,6 +558,7 @@ Instruction drafts, not certified or live integrations.
 - [email-deliverability](skills/software-development/email-deliverability/SKILL.md) — Review SPF, DKIM, DMARC and authorized sending practices
 - [emil-design-eng-details](skills/software-development/emil-design-eng-details/SKILL.md) — Refine interface motion, feedback and small interaction details with Emil Kowalski's design guidance.
 - [era-screenshot-toolkit](skills/software-development/era-screenshot-toolkit/SKILL.md) — Use the ERA AI Skills screenshot collection for game development, HTML video, local AI, automation, advertising audits, market research, and Git. Covers OpenGame, Claude Code Game Studios, Craft Anything, Scrapling, Zed, Agent Desktop, HyperFrames, Camofox Browser, LibreChat, Fincept Terminal, Vibe Trading, AutoHedge, Open Generative AI, Claude Ads, Agentic Inbox, Godot, Unity, Unreal Engine, and Git LFS.
+- [era-web-release](skills/software-development/era-web-release/SKILL.md) — Use for site updates involving media, translations, metadata, accessibility, navigation, previews, deployment, and release verification.
 - [fastapi-service-design](skills/software-development/fastapi-service-design/SKILL.md) — Define typed endpoints, validation and test requirements
 - [feature-flag-plan](skills/software-development/feature-flag-plan/SKILL.md) — Define rollout rules, fallback and cleanup
 - [figma-design-partner](skills/software-development/figma-design-partner/SKILL.md) — Inspect or edit a Figma file using a connected Figma integration.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA Writers’ Room"
+  short_description: "Review drafts and track story continuity"
+  default_prompt: "Use $era-writers-room for my current project and report what was verified."

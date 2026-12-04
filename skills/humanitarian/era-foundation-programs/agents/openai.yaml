@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA Foundation Programs"
+  short_description: "Prepare evidence-backed program updates"
+  default_prompt: "Use $era-foundation-programs for my current project and report what was verified."

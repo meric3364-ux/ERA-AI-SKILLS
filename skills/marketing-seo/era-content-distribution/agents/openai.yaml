@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA Content Distribution"
+  short_description: "Adapt campaigns across publishing channels"
+  default_prompt: "Use $era-content-distribution for my current project and report what was verified."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA Web Release"
+  short_description: "Update sites and verify releases"
+  default_prompt: "Use $era-web-release for my current project and report what was verified."

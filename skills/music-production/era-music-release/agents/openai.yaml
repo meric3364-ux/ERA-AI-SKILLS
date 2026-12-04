@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA Music Release"
+  short_description: "Prepare artist releases and metadata"
+  default_prompt: "Use $era-music-release for my current project and report what was verified."

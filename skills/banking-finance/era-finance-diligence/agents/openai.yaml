@@ -1,0 +1,4 @@
+interface:
+  display_name: "ERA Finance Diligence"
+  short_description: "Assemble financial decision and evidence files"
+  default_prompt: "Use $era-finance-diligence for my current project and report what was verified."
