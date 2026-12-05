@@ -1733,5 +1733,225 @@
         "description": "Market research and historical simulation workflow references. Reference for yfinance."
       }
     ]
+  },
+  {
+    "slug": "harness2",
+    "repository": "google-research/harness2",
+    "revision": "6868817518876de8fd170c6a8354daca273b6191",
+    "description": "Google Research framework for evaluating and improving agent harness configuration.",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Google Research framework for evaluating and improving agent harness configuration."
+      }
+    ]
+  },
+  {
+    "slug": "harness2-cli",
+    "repository": "3ae3ae/harness2-cli",
+    "revision": "a9255e719943c258ea53d072dff04b724265b834",
+    "description": "Independent CLI fork for tuning an agent on your own tasks.",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Independent CLI fork for tuning an agent on your own tasks."
+      }
+    ]
+  },
+  {
+    "slug": "opencode",
+    "repository": "anomalyco/opencode",
+    "revision": "3809c867fe88a22d8589b3d2a755f7f470db6f64",
+    "description": "Terminal coding agent with multiple model providers.",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Terminal coding agent with multiple model providers."
+      }
+    ]
+  },
+  {
+    "slug": "pi",
+    "repository": "earendil-works/pi",
+    "revision": "800bd82733d8ef7bbface0d9dc687b9bb857af19",
+    "description": "Minimal coding harness with extensions, skills and prompt templates.",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Minimal coding harness with extensions, skills and prompt templates."
+      }
+    ]
+  },
+  {
+    "slug": "goose",
+    "repository": "aaif-goose/goose",
+    "revision": "fa09753f35bfbfc42686c79b2f7e59268ceb9e56",
+    "description": "Extensible local coding agent built on Open Intelligence Kit.",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Extensible local coding agent built on Open Intelligence Kit."
+      }
+    ]
+  },
+  {
+    "slug": "pydantic-ai",
+    "repository": "pydantic/pydantic-ai",
+    "revision": "5741db0c41dc711ed4fbb0f45042ba0cc3e933b9",
+    "description": "Python framework for building configurable agent runtimes and evaluating their behavior.",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Python framework for building configurable agent runtimes and evaluating their behavior."
+      }
+    ]
+  },
+  {
+    "slug": "astryx",
+    "repository": "meta/astryx",
+    "revision": "b1905c146273f2e70c3368f1bb88d36b3a9ecfc5",
+    "description": "Customizable component library and design system for building interfaces.",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Customizable component library and design system for building interfaces."
+      }
+    ]
+  },
+  {
+    "slug": "t3code",
+    "repository": "pingdotgg/t3code",
+    "revision": "ab3a6219e5b49c46eeff06150c2193f593f559a9",
+    "description": "Desktop, web and mobile interface for controlling supported coding-agent sessions.",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Desktop, web and mobile interface for controlling supported coding-agent sessions."
+      }
+    ]
+  },
+  {
+    "slug": "agent-desktop",
+    "repository": "vercel-labs/agent-desktop",
+    "revision": "ad94639aca14f56b36f1c13504354463aa9387c8",
+    "description": "Accessibility-based desktop interaction for authorized application workflows.",
+    "skills": [
+      {
+        "name": "project",
+        "path": "README.md",
+        "description": "Accessibility-based desktop interaction for authorized application workflows."
+      }
+    ]
+  },
+  {
+    "slug": "anthropic-skills",
+    "repository": "anthropics/skills",
+    "revision": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "description": "Anthropic's public skill examples and document skills.",
+    "skills": [
+      {
+        "name": "algorithmic-art",
+        "description": "Create original generative art with p5.js.",
+        "path": "skills/algorithmic-art/SKILL.md"
+      },
+      {
+        "name": "brand-guidelines",
+        "description": "Apply Anthropic's brand styling when requested.",
+        "path": "skills/brand-guidelines/SKILL.md"
+      },
+      {
+        "name": "canvas-design",
+        "description": "Design original static visuals.",
+        "path": "skills/canvas-design/SKILL.md"
+      },
+      {
+        "name": "doc-coauthoring",
+        "description": "Draft and review documents with collaborators.",
+        "path": "skills/doc-coauthoring/SKILL.md"
+      },
+      {
+        "name": "frontend-design",
+        "description": "Design frontend interfaces.",
+        "path": "skills/frontend-design/SKILL.md"
+      },
+      {
+        "name": "internal-comms",
+        "description": "Draft organizational updates and communications.",
+        "path": "skills/internal-comms/SKILL.md"
+      },
+      {
+        "name": "mcp-builder",
+        "description": "Design MCP servers and tool interfaces.",
+        "path": "skills/mcp-builder/SKILL.md"
+      },
+      {
+        "name": "skill-creator",
+        "description": "Create and evaluate agent skills.",
+        "path": "skills/skill-creator/SKILL.md"
+      },
+      {
+        "name": "slack-gif-creator",
+        "description": "Create animated GIFs for Slack.",
+        "path": "skills/slack-gif-creator/SKILL.md"
+      },
+      {
+        "name": "theme-factory",
+        "description": "Apply themes to documents and web artifacts.",
+        "path": "skills/theme-factory/SKILL.md"
+      },
+      {
+        "name": "web-artifacts-builder",
+        "description": "Build interactive web artifacts.",
+        "path": "skills/web-artifacts-builder/SKILL.md"
+      },
+      {
+        "name": "webapp-testing",
+        "description": "Check local web apps with Playwright.",
+        "path": "skills/webapp-testing/SKILL.md"
+      },
+      {
+        "name": "xlsx",
+        "description": "Create and edit spreadsheets.",
+        "path": "skills/xlsx/SKILL.md"
+      },
+      {
+        "name": "docx",
+        "description": "Create and edit Word documents.",
+        "path": "skills/docx/SKILL.md"
+      },
+      {
+        "name": "pptx",
+        "description": "Create and edit PowerPoint presentations.",
+        "path": "skills/pptx/SKILL.md"
+      },
+      {
+        "name": "pdf",
+        "description": "Read and produce PDF documents.",
+        "path": "skills/pdf/SKILL.md"
+      },
+      {
+        "name": "claude-api",
+        "description": "Reference for Claude API and SDK development.",
+        "path": "skills/claude-api/SKILL.md"
+      },
+      {
+        "name": "academy-guide",
+        "description": "Find Claude Academy learning resources.",
+        "path": "skills/academy-guide/SKILL.md"
+      },
+      {
+        "name": "discernment-nudge",
+        "description": "Suggest follow-up checks for actionable answers.",
+        "path": "skills/discernment-nudge/SKILL.md"
+      }
+    ]
   }
 ]

@@ -2,13 +2,15 @@
 
 <img src="assets/era-ai-skills-icon.svg" alt="ERA AI Skills logo" width="120" height="120">
 
-546 public instruction-based skills. See [catalog](CATALOG.md) and [registry](registry.json).
+548 public instruction-based skills. See [catalog](CATALOG.md) and [registry](registry.json).
 
 The [Promptifex workflow collection](PROMPTIFEX.md) covers 42 roles across Build, Design & Animate, Grow, Make and Run.
 
 The [ECC skill collection](catalog/ECC.md) adds 331 upstream references from Everything Claude Code.
 
 The [plugin and skill collection](catalog/UPSTREAM.md) covers OpenFilm, Blotato ContentSkills, VoiceStudio, HyperFrames, Matt Pocock Skills, Laya, Paper Shaders, Diagram Design and a defensive software analysis workflow.
+
+The [agent harness collection](catalog/AGENT-HARNESSES.md) covers Harness², coding agents and the developer tools from the screenshot set.
 
 Install selected Claude Code plugins through the [ERA Claude Code marketplace](catalog/UPSTREAM.md#claude-code-marketplace).
 
