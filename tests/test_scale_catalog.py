@@ -1,4 +1,5 @@
 import importlib.util,json,sqlite3,tempfile,unittest
+from contextlib import closing
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location("scale_catalog",ROOT/"tools/scale_catalog.py")
@@ -12,7 +13,7 @@ class CatalogTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             path=Path(tmp)/"catalog.db"
             module.build(4,path)
-            with sqlite3.connect(path) as db:
+            with closing(sqlite3.connect(path)) as db:
                 self.assertEqual(db.execute("select count(*) from skills").fetchone()[0],1000)
                 self.assertEqual(db.execute("select count(*) from skills where status='generated-candidate'").fetchone()[0],500)
             with self.assertRaises(FileExistsError): module.build(4,path)

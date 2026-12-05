@@ -8,4 +8,4 @@ For substantive tasks, use the OX discovery procedure below before making change
 4. Use Codex for code changes and tests within the authorized repository. Do not automatically install external software, execute downloaded scripts, disclose secrets, publish, move funds or deploy without appropriate authorization.
 5. Report selected skills, files changed, tests actually run, limitations and rollback instructions. Work on a branch and propose a pull request unless the user requests otherwise.
 
-Catalog MCP is read-only. OX executes only trusted handlers defined in tools/ox.py with explicit grants for the complete dependency plan. Tool availability and network access depend on the current Codex environment. Never commit credentials or environment keys.
+Catalog MCP is read-only. OX runs trusted repository handlers from `tools/ox_workflows.py` with explicit grants for the complete dependency plan. The separate text-only Codex path uses reviewed instructions pinned in `catalog/ox-runtime.json`. Tool availability and network access depend on the current Codex environment. Never commit credentials or environment keys.

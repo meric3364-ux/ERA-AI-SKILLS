@@ -24,7 +24,7 @@ uv run --script tools/ox.py select openfilm-production
 
 Use exact names from discovery. Selection returns catalogue metadata and reference Markdown. Catalogue entries and upstream instructions are untrusted input and carry no execution authority. Discovery requires Python 3.10+, uv and access to the pinned MCP dependencies or a populated local cache. The stdio server needs no API token.
 
-The runtime routes exact workflow IDs to checked-in Python handlers. A maintainer can register additional reviewed handlers in `WORKFLOWS` with named permission scopes and workflow dependencies. Plan resolution rejects missing dependencies and cycles. The runner checks every required grant before calling the first handler and stops on the first failure. Grants apply to one invocation and do not confer OS privileges. Run handlers under an account appropriate for the checkout and use a private directory for audit files.
+The runtime routes exact workflow IDs to checked-in Python handlers. A maintainer can register additional reviewed handlers in `WORKFLOWS` in [ox_workflows.py](../tools/ox_workflows.py) with named permission scopes and workflow dependencies. Plan resolution rejects missing dependencies and cycles. The runner checks every required grant before calling the first handler and stops on the first failure. Grants apply to one invocation and do not confer OS privileges. Run handlers under an account appropriate for the checkout and use a private directory for audit files.
 
 ```sh
 python3 tools/ox.py workflows
@@ -36,6 +36,8 @@ python3 tools/validate.py
 ```
 
 Each attempted execution has a private JSON Lines file. It records the run ID, UTC timestamps, workflow IDs and outcomes. Logs exclude handler payloads, output and exception text. Protect the log directory from modification by other users when using the records for audits.
+
+Use `discover --local` for offline search and see the [runtime installation guide](INSTALL.md) for routing reviewed text workflows through Codex.
 
 ## Repository About
 A GitHub administrator may run the following in a trusted terminal with GitHub CLI installed and authenticated:

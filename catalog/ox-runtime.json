@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "engine": "codex",
+  "routes": {
+    "frontend-test-plan": {
+      "aliases": [
+        "frontend test plan",
+        "component test plan",
+        "ui test plan"
+      ],
+      "sha256": "e5ffcffea77adacd72bc970c7955f9284dcda1ce5b7e3ae3e697bf5649fb610c"
+    },
+    "skill-license-review": {
+      "aliases": [
+        "skill license review",
+        "redistribution terms",
+        "review skill license"
+      ],
+      "sha256": "be342e1500c10dabb5fb9d8398198a4d7eddfbc5c5c35cc156335c2f2413db01"
+    },
+    "skill-documentation": {
+      "aliases": [
+        "skill documentation",
+        "write setup guide",
+        "skill setup guide"
+      ],
+      "sha256": "3607dffb20e7a73aed53d95f600f7673c27e3bb5bfbc3a95632fc3510083be62"
+    }
+  }
+}
