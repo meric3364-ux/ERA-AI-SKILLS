@@ -6,12 +6,15 @@ Instruction drafts, not certified or live integrations.
 
 [Browse the plugin and skill collection](catalog/UPSTREAM.md) for setup links and project details.
 
+[Browse the agent harness collection](catalog/AGENT-HARNESSES.md) for Harness², coding agents, desktop tools and defensive source review.
+
 ## ai-agents
 
 - [agent-cost-monitor](skills/ai-agents/agent-cost-monitor/SKILL.md) — Estimate and measure usage costs with dated rates
 - [agent-evaluation](skills/ai-agents/agent-evaluation/SKILL.md) — Create representative and adversarial test cases with observable pass criteria.
 - [agent-fallback-design](skills/ai-agents/agent-fallback-design/SKILL.md) — Define tool failure, ambiguity and human escalation paths
 - [agent-handoff-design](skills/ai-agents/agent-handoff-design/SKILL.md) — Preserve necessary context while minimizing personal data
+- [agent-harness-evaluation](skills/ai-agents/agent-harness-evaluation/SKILL.md) — Compare agent harnesses for routine coding, documentation and UI testing. Use for Harness2, Harness² CLI, OpenCode, Pi, goose, Pydantic AI Harness or a request to tune agent instructions, skills and tools.
 - [agent-knowledge-refresh](skills/ai-agents/agent-knowledge-refresh/SKILL.md) — Define source freshness and approval procedures
 - [agent-observability](skills/ai-agents/agent-observability/SKILL.md) — Define trace identifiers, error metrics and redacted logs
 - [agent-prompt-injection-review](skills/ai-agents/agent-prompt-injection-review/SKILL.md) — Test untrusted input handling and instruction boundaries
@@ -348,6 +351,7 @@ Instruction drafts, not certified or live integrations.
 - [data-classification](skills/cybersecurity/data-classification/SKILL.md) — Define sensitivity labels and handling rules
 - [data-retention-policy](skills/cybersecurity/data-retention-policy/SKILL.md) — Review purpose, retention and deletion requirements
 - [defensive-software-analysis](skills/cybersecurity/defensive-software-analysis/SKILL.md) — Document how software you maintain works using source, build metadata and existing tests.
+- [defensive-source-audit](skills/cybersecurity/defensive-source-audit/SKILL.md) — Review maintained source code for security defects, verify findings from code, and produce structured remediation records. Use for defensive source review or a request to adapt the Cloudflare security-audit workflow for code maintenance.
 - [dependency-audit](skills/cybersecurity/dependency-audit/SKILL.md) — Review lockfiles, advisories and upgrade impact.
 - [encryption-review](skills/cybersecurity/encryption-review/SKILL.md) — Assess standard cryptographic choices and key lifecycle without custom crypto.
 - [firewall-rule-review](skills/cybersecurity/firewall-rule-review/SKILL.md) — Review approved rules for excessive exposure and change control
@@ -611,11 +615,32 @@ Instruction drafts, not certified or live integrations.
 
 ## upstream
 
+- [agent-desktop/project](https://github.com/vercel-labs/agent-desktop/blob/ad94639aca14f56b36f1c13504354463aa9387c8/README.md) — Accessibility-based desktop interaction for authorized application workflows.
 - [agent-reach/setup](https://github.com/Panniantong/Agent-Reach/blob/8d9ecc1f5521fe7d223cde782aaa4005695e2671/docs/install.md) — Standalone tools for retrieving public web content through supported sources.
 - [agents/accessibility-compliance](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/accessibility-compliance/.claude-plugin/plugin.json) — Review and test accessibility.
 - [agents/documentation-standards](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/.claude-plugin/plugin.json) — Document internal systems and keep source provenance.
 - [agents/marketplace](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/.claude-plugin/marketplace.json) — Claude Code Workflows, a collection of engineering plugins and agents.
 - [agents/unit-testing](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/unit-testing/.claude-plugin/plugin.json) — Design and maintain unit tests.
+- [anthropic-skills/academy-guide](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/academy-guide/SKILL.md) — Find Claude Academy learning resources.
+- [anthropic-skills/algorithmic-art](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/algorithmic-art/SKILL.md) — Create original generative art with p5.js.
+- [anthropic-skills/brand-guidelines](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/brand-guidelines/SKILL.md) — Apply Anthropic's brand styling when requested.
+- [anthropic-skills/canvas-design](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/canvas-design/SKILL.md) — Design original static visuals.
+- [anthropic-skills/claude-api](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/claude-api/SKILL.md) — Reference for Claude API and SDK development.
+- [anthropic-skills/discernment-nudge](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/discernment-nudge/SKILL.md) — Suggest follow-up checks for actionable answers.
+- [anthropic-skills/doc-coauthoring](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/doc-coauthoring/SKILL.md) — Draft and review documents with collaborators.
+- [anthropic-skills/docx](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/docx/SKILL.md) — Create and edit Word documents.
+- [anthropic-skills/frontend-design](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design/SKILL.md) — Design frontend interfaces.
+- [anthropic-skills/internal-comms](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/internal-comms/SKILL.md) — Draft organizational updates and communications.
+- [anthropic-skills/mcp-builder](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/mcp-builder/SKILL.md) — Design MCP servers and tool interfaces.
+- [anthropic-skills/pdf](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pdf/SKILL.md) — Read and produce PDF documents.
+- [anthropic-skills/pptx](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/pptx/SKILL.md) — Create and edit PowerPoint presentations.
+- [anthropic-skills/skill-creator](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/SKILL.md) — Create and evaluate agent skills.
+- [anthropic-skills/slack-gif-creator](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/slack-gif-creator/SKILL.md) — Create animated GIFs for Slack.
+- [anthropic-skills/theme-factory](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/theme-factory/SKILL.md) — Apply themes to documents and web artifacts.
+- [anthropic-skills/web-artifacts-builder](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/web-artifacts-builder/SKILL.md) — Build interactive web artifacts.
+- [anthropic-skills/webapp-testing](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/webapp-testing/SKILL.md) — Check local web apps with Playwright.
+- [anthropic-skills/xlsx](https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/xlsx/SKILL.md) — Create and edit spreadsheets.
+- [astryx/project](https://github.com/meta/astryx/blob/b1905c146273f2e70c3368f1bb88d36b3a9ecfc5/README.md) — Customizable component library and design system for building interfaces.
 - [autoharness/autoharness](https://github.com/tigerless-labs/autoharness/blob/33eeb0bce0f5b5cf2958797edcc90024f5f285eb/.claude-plugin/plugin.json) — Extract reusable skills from agent work and feedback.
 - [blotato-contentskills/brand-brief](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/brand-brief/SKILL.md) — Define the audience, brand voice, content pillars, and messaging for a creator or brand.
 - [blotato-contentskills/content-coach](https://github.com/blotato/contentskills/blob/c18c3c87e04099c1cd79c064a06a561798456e1b/skills/content-coach/SKILL.md) — Select topics and formats and turn content goals into a practical plan.
@@ -723,7 +748,10 @@ Instruction drafts, not certified or live integrations.
 - [elephant-goldfish-model/egm](https://github.com/google/elephant-goldfish-model/blob/41e31c5b748f8cfabd3a4c8030c2a5c6b8dbffaf/.claude-plugin/plugin.json) — Draft and independently review software specifications.
 - [fast-jev-compaction/fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction/blob/e3f262a7f4d42bd8dd32ced30d26176f7cb545b0/.claude-plugin/plugin.json) — Use TypeSafe Jev to compact Claude Code session context.
 - [floorplan/floorplan](https://github.com/haydenschmitty/floorplan/blob/94f81b463b7617e06d873ac71323ce71644c8399/.claude-plugin/plugin.json) — Create an interactive architecture map for a codebase.
+- [goose/project](https://github.com/aaif-goose/goose/blob/fa09753f35bfbfc42686c79b2f7e59268ceb9e56/README.md) — Extensible local coding agent built on Open Intelligence Kit.
 - [harness/harness](https://github.com/revfactory/harness/blob/92d9f1b29e7af81acebf51a9fcd1832e739a1414/.claude-plugin/plugin.json) — Design specialized agent teams and their skills.
+- [harness2-cli/project](https://github.com/3ae3ae/harness2-cli/blob/a9255e719943c258ea53d072dff04b724265b834/README.md) — Independent CLI fork for tuning an agent on your own tasks.
+- [harness2/project](https://github.com/google-research/harness2/blob/6868817518876de8fd170c6a8354daca273b6191/README.md) — Google Research framework for evaluating and improving agent harness configuration.
 - [hyperframes/figma](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/figma/SKILL.md) — Turn Figma designs into motion-ready HyperFrames compositions.
 - [hyperframes/hyperframes](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/hyperframes/SKILL.md) — Author HTML video compositions with captions, voiceovers and animation.
 - [hyperframes/hyperframes-cli](https://github.com/heygen-com/hyperframes/blob/afdc85d3a71e3b830ed5c36e92a751ca7d552920/skills/hyperframes-cli/SKILL.md) — Manage HyperFrames projects with the rendering and validation CLI.
@@ -764,6 +792,7 @@ Instruction drafts, not certified or live integrations.
 - [matt-pocock-skills/writing-for-agents](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/writing-for-agents/SKILL.md) — Write project documentation an agent can navigate and use.
 - [memsearch/memsearch](https://github.com/zilliztech/memsearch/blob/b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf/plugins/claude-code/.claude-plugin/plugin.json) — Store and retrieve session context using Markdown and a vector-backed memory index.
 - [moli-os/installer-moli](https://github.com/rudy-io/moli-os/blob/01f4345e91eb0e82c93b6453519b924c435ebd90/.claude/skills/installer-moli/SKILL.md) — Install Moli OS, add smart-home devices, migrate from Home Assistant or troubleshoot an installation.
+- [opencode/project](https://github.com/anomalyco/opencode/blob/3809c867fe88a22d8589b3d2a755f7f470db6f64/README.md) — Terminal coding agent with multiple model providers.
 - [openfilm/canvas](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/canvas/skills/canvas/SKILL.md) — Plan shots, storyboards and character references on the Studio canvas.
 - [openfilm/film](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/film/skills/film/SKILL.md) — Author film.html timelines and browser scenes, inspect playback and render the film.
 - [openfilm/media](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/media/skills/media/SKILL.md) — Work with footage, images, voices, music, sound effects and transcripts.
@@ -802,9 +831,12 @@ Instruction drafts, not certified or live integrations.
 - [paid-ads/ads-validate](https://github.com/AgriciDaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/plugins/paid-ads/skills/ads-validate/SKILL.md) — Paid advertising reporting and audit workflows. Reference for ads validate.
 - [paid-ads/ads-x](https://github.com/AgriciDaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/plugins/paid-ads/skills/ads-x/SKILL.md) — Paid advertising reporting and audit workflows. Reference for ads x.
 - [paid-ads/ads-youtube](https://github.com/AgriciDaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/plugins/paid-ads/skills/ads-youtube/SKILL.md) — Paid advertising reporting and audit workflows. Reference for ads youtube.
+- [pi/project](https://github.com/earendil-works/pi/blob/800bd82733d8ef7bbface0d9dc687b9bb857af19/README.md) — Minimal coding harness with extensions, skills and prompt templates.
 - [pixelfx/pixelfx](https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/.claude-plugin/plugin.json) — Create and adapt pixel-art effects for games and web projects.
 - [planning-with-files/planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/fcd8e8c6657043b540e92665af2dff56237aa221/.claude-plugin/plugin.json) — Keep plans, findings and progress in project files across sessions.
 - [ponytail/ponytail](https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.claude-plugin/plugin.json) — Guide coding agents toward simpler implementations and less unnecessary code.
+- [pydantic-ai/project](https://github.com/pydantic/pydantic-ai/blob/5741db0c41dc711ed4fbb0f45042ba0cc3e933b9/README.md) — Python framework for building configurable agent runtimes and evaluating their behavior.
+- [t3code/project](https://github.com/pingdotgg/t3code/blob/ab3a6219e5b49c46eeff06150c2193f593f559a9/README.md) — Desktop, web and mobile interface for controlling supported coding-agent sessions.
 - [universal-modder/universal-modder](https://github.com/rehan-remade/universal-modder/blob/a34eae75732d7fd5e7810abde188063e72829525/.claude-plugin/plugin.json) — Build assets, mods and showcases for owned games in supported modding environments.
 - [unslop/unslop](https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/.claude-plugin/plugin.json) — Review and refine web interface design.
 - [vibe-trading/adr-hshare](https://github.com/HKUDS/Vibe-Trading/blob/7ee39fc034287a390dc6e5da4b6095f779660f2b/agent/src/skills/adr-hshare/SKILL.md) — Market research and historical simulation workflow references. Reference for adr hshare.

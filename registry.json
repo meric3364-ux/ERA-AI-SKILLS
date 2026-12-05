@@ -3866,5 +3866,21 @@
     "path": "skills/software-development/era-screenshot-toolkit/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
+  },
+  {
+    "name": "agent-harness-evaluation",
+    "category": "ai-agents",
+    "description": "Compare agent harnesses for routine coding, documentation and UI testing. Use for Harness2, Harness² CLI, OpenCode, Pi, goose, Pydantic AI Harness or a request to tune agent instructions, skills and tools.",
+    "path": "skills/ai-agents/agent-harness-evaluation/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "defensive-source-audit",
+    "category": "cybersecurity",
+    "description": "Review maintained source code for security defects, verify findings from code, and produce structured remediation records. Use for defensive source review or a request to adapt the Cloudflare security-audit workflow for code maintenance.",
+    "path": "skills/cybersecurity/defensive-source-audit/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
   }
 ]
