@@ -50,3 +50,24 @@ No API key belongs in this repository. The remote exec-server environment connec
 
 ## Rollback
 Close the pull request before merging or revert its merge commit. Remove a CLI registration with `codex mcp remove era-ai-skills` if it was added.
+
+### Era Cinema Factory render
+
+OX can send an API-format ComfyUI workflow to a configured worker and return the
+shot ID, prompt ID, and ComfyUI output references as JSON. Export the workflow
+in API format with the required nodes and models already present on the worker.
+Place referenced source media in the worker's input directory before submitting.
+Use a trusted endpoint, such as a loopback address forwarded over SSH.
+
+```sh
+mkdir -p .ox-logs
+python3 tools/ox.py plan cinema-factory-render
+python3 tools/ox.py run cinema-factory-render \
+  --grant workspace.read --grant cinema.render --log-dir .ox-logs \
+  --worker-url http://127.0.0.1:8188 --workflow shot-010.api.json --shot-id shot-010
+```
+
+Retrieve the returned output files from the worker, then import them into the
+Factory timeline and check identity, motion, lip sync, and audio timing. A
+timeout stops OX from waiting. It does not cancel the GPU job. Check the worker
+history before retrying a timed-out or disconnected submission.
