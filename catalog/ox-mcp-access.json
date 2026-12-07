@@ -1,0 +1,7 @@
+{
+  "era-ai-skills": {
+    "allow_changes": false,
+    "read": ["list_categories", "search_skills", "get_skill"],
+    "change": []
+  }
+}

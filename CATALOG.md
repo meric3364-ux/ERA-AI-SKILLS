@@ -6,6 +6,8 @@ Instruction drafts, not certified or live integrations.
 
 [Browse the plugin and skill collection](catalog/UPSTREAM.md) for setup links and project details.
 
+[OX integrations](catalog/OX-INTEGRATIONS.md) provides workflows and quick prompts for WhatsApp, MCP and market research.
+
 ## ai-agents
 
 - [agent-cost-monitor](skills/ai-agents/agent-cost-monitor/SKILL.md) — Estimate and measure usage costs with dated rates
@@ -43,7 +45,7 @@ Instruction drafts, not certified or live integrations.
 - [voice-agent-multilingual](skills/ai-agents/voice-agent-multilingual/SKILL.md) — Define language detection, switching and fallback behavior
 - [voice-agent-transcript-review](skills/ai-agents/voice-agent-transcript-review/SKILL.md) — Evaluate authorized transcripts against behavior criteria
 - [voice-prompt-review](skills/ai-agents/voice-prompt-review/SKILL.md) — Check agent prompts for clarity, grounding and safe fallbacks
-- [whatsapp-agent](skills/ai-agents/whatsapp-agent/SKILL.md) — Design consent-aware messaging, templates and handoff rules.
+- [whatsapp-agent](skills/ai-agents/whatsapp-agent/SKILL.md) — Build and test a WhatsApp Business Cloud and n8n assistant for FAQs, leads, appointments and support.
 
 ## automation
 
@@ -62,6 +64,7 @@ Instruction drafts, not certified or live integrations.
 - [github-ci-builder](skills/automation/github-ci-builder/SKILL.md) — Design least-privilege CI with pinned dependencies and test stages.
 - [github-release-workflow](skills/automation/github-release-workflow/SKILL.md) — Plan versioning, checksums and release artifacts
 - [google-drive-archivist](skills/automation/google-drive-archivist/SKILL.md) — Find, organize and update Google Drive files through a connected Drive integration.
+- [mcp-access-operations](skills/automation/mcp-access-operations/SKILL.md) — Inventory MCP servers and skills, define per-server access, and verify OX permission checks with a local doctor.
 - [mcp-authentication-review](skills/automation/mcp-authentication-review/SKILL.md) — Review supported authentication and scope handling
 - [mcp-prompt-design](skills/automation/mcp-prompt-design/SKILL.md) — Create reusable prompts with explicit input contracts
 - [mcp-resource-design](skills/automation/mcp-resource-design/SKILL.md) — Define read-only resource identifiers and access checks
@@ -142,6 +145,7 @@ Instruction drafts, not certified or live integrations.
 - [kyc-document-review](skills/banking-finance/kyc-document-review/SKILL.md) — Check completeness of authorized customer documents without deciding identity solely from AI
 - [liquidity-monitor](skills/banking-finance/liquidity-monitor/SKILL.md) — Summarize available balances by currency and forecast shortfalls from authorized records.
 - [loan-underwriting](skills/banking-finance/loan-underwriting/SKILL.md) — Document affordability, repayment assumptions and fair-lending review without automated final decisions.
+- [market-research-desk](skills/banking-finance/market-research-desk/SKILL.md) — Evaluate OpenBB, Textual, TimesFM, Kronos, charting libraries and independent research roles for market data and forecast validation.
 - [merchant-settlement](skills/banking-finance/merchant-settlement/SKILL.md) — Reconcile card settlement batches and processing fees
 - [nostro-reconciliation](skills/banking-finance/nostro-reconciliation/SKILL.md) — Reconcile correspondent balances and outstanding postings
 - [open-banking-planner](skills/banking-finance/open-banking-planner/SKILL.md) — Design consent-based account information integration
@@ -203,6 +207,7 @@ Instruction drafts, not certified or live integrations.
 - [kraken-api-planner](skills/blockchain-crypto/kraken-api-planner/SKILL.md) — Map official account and trading endpoints, scoped credentials and sandbox or mock tests.
 - [multisig-governance](skills/blockchain-crypto/multisig-governance/SKILL.md) — Design signer separation and documented approval policies
 - [onchain-proof-review](skills/blockchain-crypto/onchain-proof-review/SKILL.md) — Distinguish public transaction inclusion from legal ownership or settlement
+- [paper-market-replay](skills/blockchain-crypto/paper-market-replay/SKILL.md) — Evaluate closed-candle chart signals and Hummingbot-style market making with historical or paper trading.
 - [smart-contract-review](skills/blockchain-crypto/smart-contract-review/SKILL.md) — Review supplied contracts for access controls and testing gaps
 - [smart-contract-test-plan](skills/blockchain-crypto/smart-contract-test-plan/SKILL.md) — Specify local or testnet unit and invariant tests
 - [solana-address-check](skills/blockchain-crypto/solana-address-check/SKILL.md) — Check public key encoding and distinguish token accounts
