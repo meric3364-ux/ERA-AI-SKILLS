@@ -18,6 +18,7 @@ import sys
 from tempfile import NamedTemporaryFile
 from uuid import uuid4
 
+from cinema_factory import render_shot
 from search_skills import ROOT, load_records
 from validate import main as validate_registry
 
@@ -39,7 +40,19 @@ def check_registry():
         raise RuntimeError("Repository validation failed")
 
 
+CINEMA_ROUTE = "cinema-factory-render"
+
+
+def cinema_arguments_required():
+    raise RouteError("Cinema Factory rendering requires worker URL, workflow, and shot ID")
+
+
 WORKFLOWS = {
+    CINEMA_ROUTE: Workflow(
+        "Render a prepared Era Cinema Factory shot on ComfyUI.",
+        cinema_arguments_required,
+        frozenset({"workspace.read", "cinema.render"}),
+    ),
     "registry-summary": Workflow(
         "Count searchable catalog entries.", registry_summary, frozenset({"catalog.read"})
     ),
@@ -167,6 +180,11 @@ def main():
     execute.add_argument("--grant", action="append", choices=permissions, default=[])
     execute.add_argument("--log-dir", type=Path, required=True)
 
+    execute.add_argument("--worker-url", help="ComfyUI HTTP(S) endpoint")
+    execute.add_argument("--workflow", type=Path, help="ComfyUI API-format workflow JSON")
+    execute.add_argument("--shot-id", help="Era Cinema Factory shot identifier")
+    execute.add_argument("--timeout", type=int, help="Worker deadline in seconds (default: 600)")
+
     args = parser.parse_args()
     try:
         if args.command == "discover":
@@ -186,7 +204,29 @@ def main():
                 for name in plan(args.target, WORKFLOWS)
             ]
         else:
-            run(args.target, set(args.grant), args.log_dir)
+            workflows = WORKFLOWS
+            if args.target == CINEMA_ROUTE:
+                if not (args.worker_url and args.workflow and args.shot_id):
+                    raise RouteError("Provide --worker-url, --workflow, and --shot-id")
+                if args.timeout is not None and args.timeout <= 0:
+                    raise RouteError("--timeout must be positive")
+
+                def render():
+                    result = render_shot(
+                        args.worker_url, args.workflow, args.shot_id, args.timeout or 600
+                    )
+                    print(json.dumps(result, indent=2, ensure_ascii=False))
+
+                route = workflows[CINEMA_ROUTE]
+                workflows = {
+                    **workflows,
+                    CINEMA_ROUTE: Workflow(route.description, render, route.permissions),
+                }
+            elif any(value is not None for value in (
+                args.worker_url, args.workflow, args.shot_id, args.timeout
+            )):
+                raise RouteError("Cinema options require the cinema-factory-render workflow")
+            run(args.target, set(args.grant), args.log_dir, workflows)
             return 0
     except (RouteError, OSError, RuntimeError, ImportError) as exc:
         print(f"OX: {exc}", file=sys.stderr)
