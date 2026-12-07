@@ -1,0 +1,8 @@
+{
+  "name": "era-ox",
+  "private": true,
+  "scripts": {
+    "boot": "uv run --script tools/serve_mcp.py",
+    "doctor": "python3 tools/ox.py doctor"
+  }
+}

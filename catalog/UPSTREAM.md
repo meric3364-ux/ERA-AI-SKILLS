@@ -1,5 +1,7 @@
 # Plugins and upstream skills
 
+[OX integrations](OX-INTEGRATIONS.md) indexes WhatsApp, MCP access and market research dependencies.
+
 The links below point to the publishers’ setup instructions. In the [catalog](../CATALOG.md#upstream), each external skill points to a specific upstream commit. Catalog entries provide discovery, while installation happens in the relevant app or agent.
 
 | Project | What ERA registers | Publisher setup |

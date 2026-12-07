@@ -478,7 +478,7 @@
   {
     "name": "whatsapp-agent",
     "category": "ai-agents",
-    "description": "Design consent-aware messaging, templates and handoff rules.",
+    "description": "Build and test a WhatsApp Business Cloud and n8n assistant for FAQs, leads, appointments and support.",
     "path": "skills/ai-agents/whatsapp-agent/SKILL.md",
     "status": "instruction-draft"
   },
@@ -3864,6 +3864,30 @@
     "category": "software-development",
     "description": "Use the ERA AI Skills screenshot collection for game development, HTML video, local AI, automation, advertising audits, market research, and Git. Covers OpenGame, Claude Code Game Studios, Craft Anything, Scrapling, Zed, Agent Desktop, HyperFrames, Camofox Browser, LibreChat, Fincept Terminal, Vibe Trading, AutoHedge, Open Generative AI, Claude Ads, Agentic Inbox, Godot, Unity, Unreal Engine, and Git LFS.",
     "path": "skills/software-development/era-screenshot-toolkit/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "mcp-access-operations",
+    "category": "automation",
+    "description": "Inventory MCP servers and skills, define per-server access, and verify OX permission checks with a local doctor.",
+    "path": "skills/automation/mcp-access-operations/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "market-research-desk",
+    "category": "banking-finance",
+    "description": "Evaluate OpenBB, Textual, TimesFM, Kronos, charting libraries and independent research roles for market data and forecast validation.",
+    "path": "skills/banking-finance/market-research-desk/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "paper-market-replay",
+    "category": "blockchain-crypto",
+    "description": "Evaluate closed-candle chart signals and Hummingbot-style market making with historical or paper trading.",
+    "path": "skills/blockchain-crypto/paper-market-replay/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
   }

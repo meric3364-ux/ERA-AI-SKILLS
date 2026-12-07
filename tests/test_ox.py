@@ -70,3 +70,21 @@ class RoutingTests(unittest.TestCase):
         with self.assertRaises(FileNotFoundError):
             run("target", {"workspace.read"}, self.logs / "absent", self.workflows)
         self.assertEqual(self.calls, [])
+
+
+class MCPAccessTests(unittest.TestCase):
+    def test_unknown_servers_and_tools_are_denied(self):
+        from ox_access import load_access, permitted
+        policy = load_access()
+        self.assertTrue(permitted(policy, "era-ai-skills", "get_skill"))
+        self.assertFalse(permitted(policy, "unregistered", "get_skill"))
+        self.assertFalse(permitted(policy, "era-ai-skills", "delete_skill", change_authorized=True))
+
+    def test_change_requires_both_server_and_action_authorization(self):
+        from ox_access import permitted
+        rules = {"read": [], "change": ["create"], "allow_changes": False}
+        policy = {"service": rules}
+        self.assertFalse(permitted(policy, "service", "create", change_authorized=True))
+        rules["allow_changes"] = True
+        self.assertFalse(permitted(policy, "service", "create"))
+        self.assertTrue(permitted(policy, "service", "create", change_authorized=True))

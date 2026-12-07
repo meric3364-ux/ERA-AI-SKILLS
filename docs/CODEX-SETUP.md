@@ -50,3 +50,7 @@ No API key belongs in this repository. The remote exec-server environment connec
 
 ## Rollback
 Close the pull request before merging or revert its merge commit. Remove a CLI registration with `codex mcp remove era-ai-skills` if it was added.
+
+## WhatsApp, MCP and market workflows
+
+See [OX integrations](../catalog/OX-INTEGRATIONS.md) for the four shortcuts and upstream references. Run `npm run doctor` for local checks. `npm run boot` starts the existing stdio catalog process in the foreground for an MCP client. Closing the client connection stops that process. `catalog/ox-mcp-access.json` governs OX's catalog dispatch. It lists verified read tools and grants no change operations. External MCP clients enforce their own tool permissions.

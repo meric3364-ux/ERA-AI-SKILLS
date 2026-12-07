@@ -18,6 +18,7 @@ import sys
 from tempfile import NamedTemporaryFile
 from uuid import uuid4
 
+from ox_access import load_access, permitted
 from search_skills import ROOT, load_records
 from validate import main as validate_registry
 
@@ -122,8 +123,31 @@ def run(target, grants, log_dir, workflows=WORKFLOWS):
         record("run_succeeded")
 
 
+def doctor():
+    check_registry()
+    access = load_access()
+    rules = access["era-ai-skills"]
+    expected = {"list_categories", "search_skills", "get_skill"}
+    if set(rules["read"]) != expected or rules["change"] or rules["allow_changes"] is not False:
+        raise RouteError("FAIL: catalog access must be restricted to its three read tools")
+    if permitted(access, "unregistered", "get_skill"):
+        raise RouteError("FAIL: unknown servers must be denied")
+    print("PASS: catalog access policy")
+    workflow = ROOT / "workflows/n8n/whatsapp-assistant-dry-run.json"
+    blueprint = json.loads(workflow.read_text(encoding="utf-8"))
+    if blueprint.get("active") is not False:
+        raise RouteError("FAIL: WhatsApp rehearsal must be inactive")
+    if {node["type"] for node in blueprint["nodes"]} != {
+        "n8n-nodes-base.manualTrigger", "n8n-nodes-base.code"
+    }:
+        raise RouteError("FAIL: WhatsApp rehearsal nodes must run locally")
+    print("PASS: WhatsApp rehearsal structure")
+
+
 async def read_catalog(tool, arguments):
     """Call the repository's existing MCP server over local stdio."""
+    if not permitted(load_access(), "era-ai-skills", tool):
+        raise RouteError(f"Catalog tool not permitted: {tool}")
     from anyio import fail_after
     from mcp import ClientSession, StdioServerParameters
     from mcp.client.stdio import stdio_client
@@ -158,6 +182,7 @@ def main():
     select = commands.add_parser("select", help="Retrieve a skill by its exact catalogue name")
     select.add_argument("name")
 
+    commands.add_parser("doctor", help="Check local catalog, access policy and workflow assets")
     commands.add_parser("workflows", help="List executable workflows")
     planning = commands.add_parser("plan", help="Resolve a workflow and its dependencies")
     planning.add_argument("target", choices=WORKFLOWS)
@@ -178,6 +203,9 @@ def main():
             }))
         elif args.command == "select":
             result = asyncio.run(read_catalog("get_skill", {"name": args.name}))
+        elif args.command == "doctor":
+            doctor()
+            return 0
         elif args.command == "workflows":
             result = {name: workflow.description for name, workflow in WORKFLOWS.items()}
         elif args.command == "plan":
