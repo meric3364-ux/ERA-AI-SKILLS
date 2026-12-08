@@ -24,3 +24,6 @@ Return requirements, selected skill references, stack decision, changed files, t
 
 ## Runtime boundaries
 No automatic third-party installation, unreviewed hooks, production payments or credential exposure. Use isolated workspaces. External APIs and hosting may incur charges. Generated code requires review.
+
+## First-party runtime discovery
+Read catalog/OX-SAAS-RUNTIME.json for exact engine identifiers and source blobs. Use tools/ox_saas_gateway.py for local previews and operator-approved scaffolding. The local stdio MCP server tools/ox_saas_mcp.py exposes discovery and preview only. Never assume a hosted MCP catalog is synchronized, or that an engine is production-ready. Keep job approval local; do not expose execution as an MCP tool.
