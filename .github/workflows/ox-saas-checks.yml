@@ -22,6 +22,8 @@ on:
       - 'catalog/SAAS-BUILDERS.json'
       - 'catalog/OX-SAAS-RUNTIME.json'
       - 'tools/ox_saas_backup.py'
+      - 'tools/ox_saas_operations.py'
+      - 'tests/test_ox_saas_operations.py'
       - 'tests/test_ox_saas_backup.py'
       - 'tools/ox_saas_lock_attach.py'
       - 'tests/test_ox_saas_lock_attach.py'
