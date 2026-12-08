@@ -1,0 +1,60 @@
+name: OX .NET scaffold checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/ox_saas_dotnet.py'
+      - 'tools/ox_saas_adapter.py'
+      - 'tests/test_ox_saas_dotnet.py'
+      - 'catalog/SAAS-BUILDERS.json'
+      - '.github/workflows/ox-dotnet.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - run: |
+          python -m unittest discover -s tests -p test_ox_saas_dotnet.py -v
+          python tools/ox_saas_adapter.py --kind enterprise --stack dotnet > "$RUNNER_TEMP/ox-dotnet-plan.json"
+          python tools/ox_saas_dotnet.py --name ox-dotnet --plan "$RUNNER_TEMP/ox-dotnet-plan.json" --parent "$RUNNER_TEMP"
+      - name: Build and smoke test
+        working-directory: ${{ runner.temp }}/ox-dotnet
+        run: |
+          dotnet build
+          dotnet run --no-build > "$RUNNER_TEMP/ox-dotnet.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:5080/health > /dev/null; then break; fi
+            sleep 1
+          done
+          python - <<'PY'
+          import json, urllib.request, urllib.error
+          base = "http://127.0.0.1:5080"
+          def call(path, payload=None):
+              req = urllib.request.Request(base+path, data=None if payload is None else json.dumps(payload).encode(), headers={"Content-Type":"application/json"})
+              with urllib.request.urlopen(req, timeout=5) as r:
+                  return r.status, json.load(r)
+          assert call("/health")[1]["status"] == "ok"
+          status, record = call("/api/records", {"name":"Synthetic"})
+          assert status == 201
+          assert call("/api/records/"+str(record["id"]))[1]["name"] == "Synthetic"
+          assert len(call("/api/records")[1]) == 1
+          try:
+              call("/api/records", {"name":""})
+          except urllib.error.HTTPError as e:
+              assert e.code == 400
+          else:
+              raise AssertionError("Invalid input accepted")
+          PY
