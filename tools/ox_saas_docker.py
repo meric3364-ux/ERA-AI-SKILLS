@@ -9,12 +9,10 @@ WORKDIR /build
 COPY frontend/package.json frontend/tsconfig.json frontend/vite.config.ts frontend/index.html ./
 COPY frontend/src ./src
 RUN npm install --ignore-scripts --no-audit --no-fund && npm run build
-FROM python:3.12-slim-trixie
-# Refresh installed packages from the official Debian repositories at build time.
-RUN apt-get update && apt-get install -y --no-install-recommends --only-upgrade libssl3t64 openssl openssl-provider-legacy libzstd1 && dpkg --compare-versions "$(dpkg-query -W -f='${Version}' libssl3t64)" ge '3.5.10-1~deb13u1' && dpkg --compare-versions "$(dpkg-query -W -f='${Version}' libzstd1)" ge '1.5.7+dfsg-1+deb13u1' && rm -rf /var/lib/apt/lists/*
+FROM python:3.12-alpine
 WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
-RUN groupadd -g 10001 ox && useradd -u 10001 -g ox -M -s /usr/sbin/nologin ox && mkdir /data && chown ox:ox /data
+RUN addgroup -g 10001 ox && adduser -D -H -u 10001 -G ox -s /sbin/nologin ox && mkdir /data && chown ox:ox /data
 COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 COPY app.py container_entry.py ./
@@ -63,7 +61,7 @@ volumes:
 !frontend/src/**
 """,
 "DOCKER.md": """# OX local container demo
-Requires Docker Engine and Compose v2. Review dependencies and image versions before building. Run docker compose up --build and open http://127.0.0.1:8000. Stop with docker compose down. The named volume preserves synthetic demo records. Do not expose this demo publicly: it has no authentication or tenant isolation. The Flask development server is for local testing only. Images and package versions are not digest/lockfile pinned. Debian OpenSSL and Zstandard upgrades enforce minimum scanner-reported fixed versions; other vulnerabilities may remain. Do not treat a successful build as security clearance. No external services are provisioned by this generator.
+Requires Docker Engine and Compose v2. Review dependencies and image versions before building. Run docker compose up --build and open http://127.0.0.1:8000. Stop with docker compose down. The named volume preserves synthetic demo records. Do not expose this demo publicly: it has no authentication or tenant isolation. The Flask development server is for local testing only. Images and package versions are not digest/lockfile pinned. The Alpine runtime candidate passed its high/critical scan on 2026-12-08; rescan every build. Do not treat a successful build as security clearance. No external services are provisioned by this generator.
 """
 }
 def generate(project):
