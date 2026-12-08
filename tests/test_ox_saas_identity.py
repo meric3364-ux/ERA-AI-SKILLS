@@ -72,5 +72,23 @@ class IdentityTests(unittest.TestCase):
             key="peer:"+hashlib.sha256(b"127.0.0.1").hexdigest()
             db.execute("INSERT INTO login_limits VALUES (?,30,unixepoch()+900)",(key,))
         self.assertEqual(c.post("/login",json={"email":"b@example.test","password":self.password},headers={"X-Forwarded-For":"192.0.2.1"}).status_code,429)
+    def test_operator_recovery_revokes_sessions(self):
+        a,ha=self.login("a@example.test")
+        other,headers=self.login("a@example.test")
+        b,hb=self.login("b@example.test")
+        result=mod.reset_password_local(self.db,"a@example.test","new-synthetic-password")
+        self.assertTrue(result["sessions_revoked"])
+        self.assertEqual(a.get("/api/records").status_code,401)
+        self.assertEqual(other.get("/api/records").status_code,401)
+        self.assertEqual(b.get("/api/records").status_code,200)
+        c=self.app.test_client()
+        self.assertEqual(c.post("/login",json={"email":"a@example.test","password":self.password}).status_code,401)
+        self.assertEqual(c.post("/login",json={"email":"a@example.test","password":"new-synthetic-password"}).status_code,200)
+    def test_invalid_recovery(self):
+        with self.assertRaises(ValueError):
+            mod.reset_password_local(self.db,"a@example.test","short")
+        with self.assertRaises(ValueError):
+            mod.reset_password_local(self.db,"missing@example.test","new-synthetic-password")
+        self.login("a@example.test")
 if __name__=="__main__":
     unittest.main()
