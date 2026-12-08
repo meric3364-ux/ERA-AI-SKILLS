@@ -55,5 +55,22 @@ class IdentityTests(unittest.TestCase):
         with sqlite3.connect(self.db) as db:
             db.execute("UPDATE sessions SET expires=0")
         self.assertEqual(a.get("/api/records").status_code,401)
+    def test_account_login_throttle(self):
+        client=self.app.test_client()
+        for _ in range(5):
+            self.assertEqual(client.post("/login",json={"email":"a@example.test","password":"wrong"}).status_code,401)
+        result=client.post("/login",json={"email":"a@example.test","password":self.password})
+        self.assertEqual(result.status_code,429)
+        self.assertEqual(result.headers["Retry-After"],"900")
+        with sqlite3.connect(self.db) as db:
+            db.execute("UPDATE login_limits SET expires=0")
+        self.assertEqual(client.post("/login",json={"email":"a@example.test","password":self.password}).status_code,200)
+    def test_peer_throttle_and_forwarded_header(self):
+        c=self.app.test_client()
+        with sqlite3.connect(self.db) as db:
+            import hashlib
+            key="peer:"+hashlib.sha256(b"127.0.0.1").hexdigest()
+            db.execute("INSERT INTO login_limits VALUES (?,30,unixepoch()+900)",(key,))
+        self.assertEqual(c.post("/login",json={"email":"b@example.test","password":self.password},headers={"X-Forwarded-For":"192.0.2.1"}).status_code,429)
 if __name__=="__main__":
     unittest.main()
