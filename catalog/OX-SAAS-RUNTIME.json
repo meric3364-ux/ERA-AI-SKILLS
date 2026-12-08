@@ -129,6 +129,14 @@
       "mode": "reviewed-dependency-attachment",
       "status": "source-verified",
       "production_ready": false
+    },
+    {
+      "id": "ox-saas-backup",
+      "path": "tools/ox_saas_backup.py",
+      "blob_sha": "ad96b2cb579f1343acbe9944d95c7610983ad597",
+      "mode": "local-encrypted-backup-prototype",
+      "status": "source-verified",
+      "production_ready": false
     }
   ]
 }
