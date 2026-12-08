@@ -121,6 +121,14 @@
       "mode": "trusted-identity-adapter-prototype",
       "status": "source-verified",
       "production_ready": false
+    },
+    {
+      "id": "ox-saas-lock-attach",
+      "path": "tools/ox_saas_lock_attach.py",
+      "blob_sha": "a77675770041a2ac43dbfb2435afe251d6359aef",
+      "mode": "reviewed-dependency-attachment",
+      "status": "source-verified",
+      "production_ready": false
     }
   ]
 }
