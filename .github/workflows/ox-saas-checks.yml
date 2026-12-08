@@ -23,6 +23,8 @@ on:
       - 'catalog/OX-SAAS-RUNTIME.json'
       - 'tools/ox_saas_backup.py'
       - 'tools/ox_saas_operations.py'
+      - 'tools/ox_saas_admin.py'
+      - 'tests/test_ox_saas_admin.py'
       - 'tests/test_ox_saas_operations.py'
       - 'tests/test_ox_saas_backup.py'
       - 'tools/ox_saas_lock_attach.py'
