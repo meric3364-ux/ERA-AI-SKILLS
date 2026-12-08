@@ -37,6 +37,27 @@ jobs:
           severity: HIGH,CRITICAL
           ignore-unfixed: false
           exit-code: '1'
+      - name: Summarize findings for review
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])/"container-audit"
+          source=root/"trivy.json"
+          if not source.is_file():
+              raise SystemExit("Missing scan report")
+          data=json.loads(source.read_text())
+          if not isinstance(data.get("Results"),list):
+              raise SystemExit("Invalid scan report")
+          findings=[]
+          for result in data["Results"]:
+              for v in result.get("Vulnerabilities") or []:
+                  findings.append({k:v.get(k) for k in ("VulnerabilityID","PkgName","InstalledVersion","FixedVersion","Severity","Status")} | {"target":result.get("Target")})
+          summary={"findings":findings,"count":len(findings),"review_required":True,"automatic_remediation":False}
+          (root/"remediation-review.json").write_text(json.dumps(summary,indent=2))
+          print(json.dumps(summary,indent=2))
+          PY
       - name: Preserve scan evidence
         if: always()
         uses: actions/upload-artifact@v4
