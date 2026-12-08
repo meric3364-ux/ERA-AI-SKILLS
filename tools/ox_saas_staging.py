@@ -1,5 +1,6 @@
 """Loopback-only TLS staging fixture. Not a public production server."""
 import argparse
+import json
 import os
 import ssl
 from pathlib import Path
@@ -13,7 +14,7 @@ def serve(database,catalog,certificate,private_key,port):
     context=ssl.SSLContext(ssl.PROTOCOL_TLS_SERVER)
     context.minimum_version=ssl.TLSVersion.TLSv1_2
     context.load_cert_chain(certificate,private_key)
-    app=create_app(database,catalog,token)
+    app=create_app(database,json.loads(Path(catalog).read_text()),token)
     server=make_server("127.0.0.1",port,app,ssl_context=context)
     server.serve_forever()
 
