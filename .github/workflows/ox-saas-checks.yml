@@ -10,6 +10,8 @@ on:
       - 'tools/ox_saas_react.py'
       - 'tools/ox_saas_identity.py'
       - 'tools/ox_saas_gateway.py'
+      - 'tools/ox_saas_jobs.py'
+      - 'tests/test_ox_saas_jobs.py'
       - 'tests/test_ox_saas_gateway.py'
       - 'tools/ox_saas_dotnet.py'
       - 'tools/ox_saas_docker.py'
