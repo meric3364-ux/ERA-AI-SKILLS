@@ -17,7 +17,7 @@ def build(source,destination,version):
     source=Path(source).resolve(strict=True)
     destination=Path(destination).resolve(strict=True)
     files=installer.collect(source)
-    for name in ("tools/ox_saas_install.py","tools/ox_saas_release.py","docs/OX-SAAS-SECURITY.md","docs/OX-SAAS-V2-INTEGRATION.md"):
+    for name in ("tools/ox_saas_install.py","tools/ox_saas_release.py","docs/OX-SAAS-SECURITY.md","docs/OX-SAAS-V2-INTEGRATION.md","docs/OX-SAAS-V2-ACCEPTANCE.md","docs/OX-SAAS-COMPLETION.md"):
         p=source/name
         if p.is_symlink() or not p.is_file() or not p.resolve().is_relative_to(source):
             raise ValueError("Unsafe release input")
