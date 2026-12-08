@@ -1,0 +1,28 @@
+name: OX installer checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/ox_saas_*.py'
+      - 'catalog/OX-SAAS-RUNTIME.json'
+      - 'catalog/SAAS-BUILDERS.json'
+      - 'tests/test_ox_saas_install.py'
+      - '.github/workflows/ox-install.yml'
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_ox_saas_install.py -v
+      - run: |
+          python tools/ox_saas_install.py install --destination "$RUNNER_TEMP" --version 1.0.0
+          python tools/ox_saas_install.py verify --directory "$RUNNER_TEMP/ox-saas-1.0.0"
+          python "$RUNNER_TEMP/ox-saas-1.0.0/tools/ox_saas_adapter.py" --kind crm --stack python
