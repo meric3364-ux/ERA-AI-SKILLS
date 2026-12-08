@@ -29,7 +29,7 @@
     {
       "id": "ox-saas-identity",
       "path": "tools/ox_saas_identity.py",
-      "blob_sha": "3a4c7ca3352398342623639d55b8fb13889e06e7",
+      "blob_sha": "3061fc6cc190591a7a90d71b007f0cbfb7b7f7b6",
       "mode": "prototype",
       "status": "source-verified",
       "production_ready": false
