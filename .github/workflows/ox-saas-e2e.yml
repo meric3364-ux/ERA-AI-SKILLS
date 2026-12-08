@@ -1,0 +1,49 @@
+name: OX SaaS end-to-end
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/ox_saas_*.py'
+      - 'catalog/SAAS-BUILDERS.json'
+      - 'catalog/OX-SAAS-RUNTIME.json'
+      - 'tests/integration/ox_saas_e2e.py'
+      - '.github/workflows/ox-saas-e2e.yml'
+permissions:
+  contents: read
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'Flask>=3.1,<4' 'mcp>=1.12,<2'
+      - run: python tests/integration/ox_saas_e2e.py "$RUNNER_TEMP"
+      - name: Generated backend tests
+        working-directory: ${{ runner.temp }}/ox-e2e
+        run: python -m unittest -v
+      - name: Build and verify generated container
+        working-directory: ${{ runner.temp }}/ox-e2e
+        run: |
+          docker compose config --quiet
+          trap 'docker compose down -v' EXIT
+          docker compose up --build -d
+          for i in $(seq 1 40); do
+            if curl -fsS http://127.0.0.1:8000/health >/dev/null; then break; fi
+            sleep 1
+          done
+          python - <<'PY'
+          import json,urllib.request
+          base="http://127.0.0.1:8000"
+          with urllib.request.urlopen(base+"/",timeout=5) as r:
+              assert '<div id="root">' in r.read().decode()
+          req=urllib.request.Request(base+"/api/items",data=b'{"name":"E2E synthetic"}',headers={"Content-Type":"application/json"})
+          with urllib.request.urlopen(req,timeout=5) as r:
+              assert r.status==201
+          with urllib.request.urlopen(base+"/api/items",timeout=5) as r:
+              assert json.load(r)[0]["name"]=="E2E synthetic"
+          PY
