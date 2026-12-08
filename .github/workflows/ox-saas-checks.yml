@@ -24,6 +24,8 @@ on:
       - 'tools/ox_saas_backup.py'
       - 'tools/ox_saas_operations.py'
       - 'tools/ox_saas_admin.py'
+      - 'tools/ox_saas_admin_http.py'
+      - 'tests/test_ox_saas_admin_http.py'
       - 'tests/test_ox_saas_admin.py'
       - 'tests/test_ox_saas_operations.py'
       - 'tests/test_ox_saas_backup.py'
