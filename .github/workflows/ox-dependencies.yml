@@ -65,6 +65,38 @@ jobs:
           npm run build
           cmp package-lock.json "$RUNNER_TEMP/reports/npm-package-lock.json"
           echo "Exact snapshot replay passed"
+      - name: Build hash-locked Python wheel snapshot
+        if: success()
+        run: |
+          set -eu
+          mkdir "$RUNNER_TEMP/reports/wheels"
+          python -m pip download --only-binary=:all: --no-deps -r "$RUNNER_TEMP/reports/python-resolved.txt" -d "$RUNNER_TEMP/reports/wheels"
+          python - <<'PY'
+          import hashlib, os, re
+          from pathlib import Path
+          from packaging.utils import canonicalize_name, parse_wheel_filename
+          root=Path(os.environ["RUNNER_TEMP"])/"reports"
+          expected={}
+          for line in (root/"python-resolved.txt").read_text().splitlines():
+              match=re.fullmatch(r"([A-Za-z0-9_.-]+)==([^\s]+)",line)
+              if not match: raise SystemExit("Unpinned dependency")
+              name,version=match.groups()
+              expected[canonicalize_name(name)]=version
+          found={}
+          for wheel in sorted((root/"wheels").glob("*.whl")):
+              name,version,_,_=parse_wheel_filename(wheel.name)
+              if name not in expected or str(version)!=expected[name] or name in found:
+                  raise SystemExit("Unexpected wheel")
+              found[name]=hashlib.sha256(wheel.read_bytes()).hexdigest()
+          if set(found)!=set(expected): raise SystemExit("Missing wheels")
+          (root/"requirements.lock").write_text("".join(f"{name}=={expected[name]} --hash=sha256:{found[name]}\n" for name in sorted(found)))
+          PY
+          python -m venv "$RUNNER_TEMP/hash-replay"
+          "$RUNNER_TEMP/hash-replay/bin/python" -m pip install --no-index --find-links "$RUNNER_TEMP/reports/wheels" --require-hashes --no-deps -r "$RUNNER_TEMP/reports/requirements.lock"
+          "$RUNNER_TEMP/hash-replay/bin/python" -m pip check
+          cd "$RUNNER_TEMP/ox-audit"
+          "$RUNNER_TEMP/hash-replay/bin/python" -m unittest -v
+          echo "Hash-locked wheel replay passed for the CI platform"
       - name: Inventory declared dependency licenses
         if: always()
         run: |
