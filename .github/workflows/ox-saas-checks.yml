@@ -21,6 +21,10 @@ on:
       - 'tests/test_ox_saas_react.py'
       - 'catalog/SAAS-BUILDERS.json'
       - 'catalog/OX-SAAS-RUNTIME.json'
+      - 'tools/ox_saas_backup.py'
+      - 'tests/test_ox_saas_backup.py'
+      - 'tools/ox_saas_lock_attach.py'
+      - 'tests/test_ox_saas_lock_attach.py'
       - 'tools/ox_saas_install.py'
       - 'tools/ox_saas_release.py'
       - 'tests/test_ox_saas_install.py'
@@ -40,7 +44,7 @@ jobs:
         with:
           python-version: '3.12'
       - name: Install Flask for identity tests
-        run: python -m pip install 'Flask>=3.1,<4'
+        run: python -m pip install 'Flask>=3.1,<4' 'cryptography>=44'
       - name: Validate planner and scaffolder
         run: |
           python -m unittest discover -s tests -p 'test_ox_saas_*.py' -v
