@@ -4,7 +4,7 @@ import unittest
 import sys
 from pathlib import Path
 import psycopg
-ROOT=Path(__file__).resolve().parents[1]
+ROOT=Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/"tools"))
 from ox_saas_postgres import add_record,list_records,tenant_transaction
 
