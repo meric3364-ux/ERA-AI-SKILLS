@@ -5,7 +5,7 @@ from functools import wraps
 from flask import Flask, g, jsonify, request, session
 from werkzeug.security import generate_password_hash, check_password_hash
 
-def create_app(db_path, secret_key, secure_cookie=True):
+def create_app(db_path, secret_key, secure_cookie=True, connection_factory=None, tenant_mapping=None):
     if not isinstance(secret_key,str) or len(secret_key)<32:
         raise ValueError("Secret key must contain at least 32 characters")
     app=Flask(__name__)
@@ -79,9 +79,20 @@ def create_app(db_path, secret_key, secure_cookie=True):
         db().commit()
         session.clear()
         return jsonify(status="logged out")
+    if connection_factory is not None and not callable(tenant_mapping):
+        raise ValueError("Explicit trusted tenant mapping required")
+    def pg_tenant(user):
+        tid=tenant_mapping(user["tenant_id"])
+        if type(tid) is not int or tid<=0:
+            raise ValueError("Invalid trusted tenant mapping")
+        return tid
     @app.get("/api/records")
     @protected()
     def records(user):
+        if connection_factory is not None:
+            import ox_saas_postgres as pg
+            with connection_factory() as conn:
+                return jsonify([{"id":r[0],"name":r[1]} for r in pg.list_records(conn,pg_tenant(user))])
         rows=db().execute("SELECT id,name FROM records WHERE tenant_id=? ORDER BY id",(user["tenant_id"],))
         return jsonify([dict(r) for r in rows])
     @app.post("/api/records")
@@ -90,12 +101,22 @@ def create_app(db_path, secret_key, secure_cookie=True):
         data=request.get_json(silent=True)
         if not isinstance(data,dict) or set(data)!={"name"} or not isinstance(data["name"],str) or not 1<=len(data["name"].strip())<=120:
             return jsonify(error="invalid record"),400
+        if connection_factory is not None:
+            import ox_saas_postgres as pg
+            with connection_factory() as conn:
+                return jsonify(id=pg.add_record(conn,pg_tenant(user),data["name"])),201
         cur=db().execute("INSERT INTO records(tenant_id,name) VALUES (?,?)",(user["tenant_id"],data["name"].strip()))
         db().commit()
         return jsonify(id=cur.lastrowid),201
     @app.get("/api/records/<int:record_id>")
     @protected()
     def get(user,record_id):
+        if connection_factory is not None:
+            import ox_saas_postgres as pg
+            with connection_factory() as conn, pg.tenant_transaction(conn,pg_tenant(user)) as cur:
+                cur.execute("SELECT id,name FROM ox_saas.records WHERE id=%s",(record_id,))
+                row=cur.fetchone()
+                return (jsonify(id=row[0],name=row[1]),200) if row else (jsonify(error="not found"),404)
         row=db().execute("SELECT id,name FROM records WHERE id=? AND tenant_id=?",(record_id,user["tenant_id"])).fetchone()
         return (jsonify(dict(row)),200) if row else (jsonify(error="not found"),404)
     return app
