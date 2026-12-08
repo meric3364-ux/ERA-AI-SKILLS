@@ -1,0 +1,97 @@
+name: OX minimal image candidate
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ox-minimal-candidate.yml'
+permissions:
+  contents: read
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate isolated Alpine candidate
+        run: |
+          mkdir "$RUNNER_TEMP/minimal-audit"
+          python tools/ox_saas_adapter.py --kind crm --stack python > "$RUNNER_TEMP/minimal-plan.json"
+          python tools/ox_saas_scaffold.py --name ox-minimal --plan "$RUNNER_TEMP/minimal-plan.json" --parent "$RUNNER_TEMP"
+          python tools/ox_saas_react.py --project "$RUNNER_TEMP/ox-minimal"
+          python tools/ox_saas_docker.py --project "$RUNNER_TEMP/ox-minimal"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          p=Path(os.environ["RUNNER_TEMP"])/"ox-minimal/Dockerfile"
+          lines=p.read_text().splitlines()
+          output=[]
+          for line in lines:
+              if line.startswith("FROM python:"):
+                  output.append("FROM python:3.12-alpine")
+              elif line.startswith("RUN apt-get ") or line.startswith("# Refresh installed packages"):
+                  continue
+              elif line.startswith("RUN groupadd"):
+                  output.append("RUN addgroup -g 10001 ox && adduser -D -H -u 10001 -G ox -s /sbin/nologin ox && mkdir /data && chown ox:ox /data")
+              else:
+                  output.append(line)
+          p.write_text("\n".join(output)+"\n")
+          PY
+          docker build --pull -t ox-saas-minimal:local "$RUNNER_TEMP/ox-minimal"
+      - name: Test candidate application
+        working-directory: ${{ runner.temp }}/ox-minimal
+        run: |
+          trap 'docker compose down -v' EXIT
+          docker compose up -d
+          for i in $(seq 1 40); do
+            if curl -fsS http://127.0.0.1:8000/health >/dev/null; then break; fi
+            sleep 1
+          done
+          python - <<'PY'
+          import json,urllib.request
+          base="http://127.0.0.1:8000"
+          with urllib.request.urlopen(base+"/",timeout=5) as r:
+              assert '<div id="root">' in r.read().decode()
+          req=urllib.request.Request(base+"/api/items",data=b'{"name":"Minimal synthetic"}',headers={"Content-Type":"application/json"})
+          with urllib.request.urlopen(req,timeout=5) as r:
+              assert r.status==201
+          with urllib.request.urlopen(base+"/api/items",timeout=5) as r:
+              assert json.load(r)[0]["name"]=="Minimal synthetic"
+          PY
+          docker compose restart
+          for i in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/health >/dev/null; then break; fi
+            sleep 1
+          done
+          curl -fsS http://127.0.0.1:8000/api/items | grep -F 'Minimal synthetic'
+      - name: Scan minimal candidate
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          image-ref: ox-saas-minimal:local
+          format: json
+          output: ${{ runner.temp }}/minimal-audit/trivy.json
+          severity: HIGH,CRITICAL
+          ignore-unfixed: false
+          exit-code: '1'
+      - name: Preserve candidate report
+        if: always()
+        run: |
+          python - <<'PY'
+          import json,os
+          from pathlib import Path
+          p=Path(os.environ["RUNNER_TEMP"])/"minimal-audit/trivy.json"
+          if not p.is_file(): raise SystemExit("Missing candidate scan")
+          data=json.loads(p.read_text())
+          findings=[{k:v.get(k) for k in ("VulnerabilityID","PkgName","InstalledVersion","FixedVersion","Severity")} for r in data["Results"] for v in r.get("Vulnerabilities") or []]
+          print(json.dumps({"count":len(findings),"findings":findings,"candidate_only":True},indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ox-minimal-candidate-audit
+          path: ${{ runner.temp }}/minimal-audit/
+          retention-days: 14
