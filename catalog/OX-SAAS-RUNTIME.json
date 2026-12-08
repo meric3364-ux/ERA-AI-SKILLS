@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "description": "First-party SaaS prototype engine source registry. No installation or production authorization implied.",
+  "entries": [
+    {
+      "id": "ox-saas-planner",
+      "path": "tools/ox_saas_adapter.py",
+      "blob_sha": "e06f1a54ca14a4dceafab8398397cacf5d9bb6ed",
+      "mode": "plan",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-flask",
+      "path": "tools/ox_saas_scaffold.py",
+      "blob_sha": "2cb374e6f70cb992c83c395db089e41a31bffff4",
+      "mode": "generate",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-react",
+      "path": "tools/ox_saas_react.py",
+      "blob_sha": "382a06061ab887e5be0d9375c75ffa862f719d56",
+      "mode": "generate",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-identity",
+      "path": "tools/ox_saas_identity.py",
+      "blob_sha": "3a4c7ca3352398342623639d55b8fb13889e06e7",
+      "mode": "prototype",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-postgres",
+      "path": "tools/ox_saas_postgres.py",
+      "blob_sha": "494a842db6308384e35b9ba07d1870b97651d6c5",
+      "mode": "prototype",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-billing",
+      "path": "tools/ox_saas_billing.py",
+      "blob_sha": "76de594e8152fdae114bfee3b0d08cbb4fe32186",
+      "mode": "synthetic",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-dotnet",
+      "path": "tools/ox_saas_dotnet.py",
+      "blob_sha": "04836fff96803999c7b9916cc3bfd89e07bbcebe",
+      "mode": "generate",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-docker",
+      "path": "tools/ox_saas_docker.py",
+      "blob_sha": "bc6b37bf4b38f00b34c06ea7b49c99fbe40309d2",
+      "mode": "package",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-gateway",
+      "path": "tools/ox_saas_gateway.py",
+      "blob_sha": "c185b6134c79c8c8e13847b1d582a8a128ff2cbe",
+      "mode": "local-approved-generation",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-jobs",
+      "path": "tools/ox_saas_jobs.py",
+      "blob_sha": "9aae62769c32a1696304652c118e7a4c284fff11",
+      "mode": "submission-only",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-n8n",
+      "path": "engines/ox-saas/n8n/master-orchestrator.ts",
+      "blob_sha": "5950b3d4fce6a8fea38e27bb669d499db4ef616b",
+      "mode": "manual-planning",
+      "status": "source-verified",
+      "production_ready": false
+    }
+  ]
+}
