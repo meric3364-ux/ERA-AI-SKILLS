@@ -1733,5 +1733,123 @@
         "description": "Market research and historical simulation workflow references. Reference for yfinance."
       }
     ]
+  },
+  {
+    "slug": "martin-saas-builder",
+    "repository": "MartinOlivero/saas-builder",
+    "revision": "a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349",
+    "description": "SaaS lifecycle agent skills",
+    "skills": [
+      {
+        "name": "saas-router",
+        "description": "Upstream SaaS lifecycle skill: saas router",
+        "path": "skills/saas-router/SKILL.md"
+      },
+      {
+        "name": "product-discovery",
+        "description": "Upstream SaaS lifecycle skill: product discovery",
+        "path": "skills/product-discovery/SKILL.md"
+      },
+      {
+        "name": "architecture-primer",
+        "description": "Upstream SaaS lifecycle skill: architecture primer",
+        "path": "skills/architecture-primer/SKILL.md"
+      },
+      {
+        "name": "ui-design",
+        "description": "Upstream SaaS lifecycle skill: ui design",
+        "path": "skills/ui-design/SKILL.md"
+      },
+      {
+        "name": "landing-page",
+        "description": "Upstream SaaS lifecycle skill: landing page",
+        "path": "skills/landing-page/SKILL.md"
+      },
+      {
+        "name": "design-taste-frontend",
+        "description": "Upstream SaaS lifecycle skill: design taste frontend",
+        "path": "skills/design-taste-frontend/SKILL.md"
+      },
+      {
+        "name": "image-to-code",
+        "description": "Upstream SaaS lifecycle skill: image to code",
+        "path": "skills/image-to-code/SKILL.md"
+      },
+      {
+        "name": "api-design",
+        "description": "Upstream SaaS lifecycle skill: api design",
+        "path": "skills/api-design/SKILL.md"
+      },
+      {
+        "name": "data-modeling",
+        "description": "Upstream SaaS lifecycle skill: data modeling",
+        "path": "skills/data-modeling/SKILL.md"
+      },
+      {
+        "name": "auth",
+        "description": "Upstream SaaS lifecycle skill: auth",
+        "path": "skills/auth/SKILL.md"
+      },
+      {
+        "name": "multi-tenancy",
+        "description": "Upstream SaaS lifecycle skill: multi tenancy",
+        "path": "skills/multi-tenancy/SKILL.md"
+      },
+      {
+        "name": "integrations",
+        "description": "Upstream SaaS lifecycle skill: integrations",
+        "path": "skills/integrations/SKILL.md"
+      },
+      {
+        "name": "ai-features",
+        "description": "Upstream SaaS lifecycle skill: ai features",
+        "path": "skills/ai-features/SKILL.md"
+      },
+      {
+        "name": "secure-coding",
+        "description": "Upstream SaaS lifecycle skill: secure coding",
+        "path": "skills/secure-coding/SKILL.md"
+      },
+      {
+        "name": "payments",
+        "description": "Upstream SaaS lifecycle skill: payments",
+        "path": "skills/payments/SKILL.md"
+      },
+      {
+        "name": "rls-audit",
+        "description": "Upstream SaaS lifecycle skill: rls audit",
+        "path": "skills/rls-audit/SKILL.md"
+      },
+      {
+        "name": "frontend-performance",
+        "description": "Upstream SaaS lifecycle skill: frontend performance",
+        "path": "skills/frontend-performance/SKILL.md"
+      },
+      {
+        "name": "accessibility",
+        "description": "Upstream SaaS lifecycle skill: accessibility",
+        "path": "skills/accessibility/SKILL.md"
+      },
+      {
+        "name": "technical-seo",
+        "description": "Upstream SaaS lifecycle skill: technical seo",
+        "path": "skills/technical-seo/SKILL.md"
+      },
+      {
+        "name": "pwa",
+        "description": "Upstream SaaS lifecycle skill: pwa",
+        "path": "skills/pwa/SKILL.md"
+      },
+      {
+        "name": "pre-ship-security",
+        "description": "Upstream SaaS lifecycle skill: pre ship security",
+        "path": "skills/pre-ship-security/SKILL.md"
+      },
+      {
+        "name": "deployment",
+        "description": "Upstream SaaS lifecycle skill: deployment",
+        "path": "skills/deployment/SKILL.md"
+      }
+    ]
   }
 ]
