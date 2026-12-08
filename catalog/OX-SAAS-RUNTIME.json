@@ -145,6 +145,14 @@
       "mode": "local-monitoring-and-operator-recovery",
       "status": "source-verified",
       "production_ready": false
+    },
+    {
+      "id": "ox-saas-staging",
+      "path": "tools/ox_saas_staging.py",
+      "blob_sha": "005668969be7c9fb08d0c5febd57acab04b4594b",
+      "mode": "loopback-tls-staging-fixture",
+      "status": "source-verified",
+      "production_ready": false
     }
   ]
 }
