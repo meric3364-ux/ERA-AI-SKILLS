@@ -89,6 +89,30 @@
       "mode": "manual-planning",
       "status": "source-verified",
       "production_ready": false
+    },
+    {
+      "id": "ox-saas-mcp",
+      "path": "tools/ox_saas_mcp.py",
+      "blob_sha": "142e2aa0386668ccdd26324da682334c27232d07",
+      "mode": "local-discovery",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-installer",
+      "path": "tools/ox_saas_install.py",
+      "blob_sha": "bab3e485592284720e8f309b7d97be4afe780272",
+      "mode": "source-install",
+      "status": "source-verified",
+      "production_ready": false
+    },
+    {
+      "id": "ox-saas-release",
+      "path": "tools/ox_saas_release.py",
+      "blob_sha": "c43c25341a5860551d694296408cc8c939687d88",
+      "mode": "source-package",
+      "status": "source-verified",
+      "production_ready": false
     }
   ]
 }
