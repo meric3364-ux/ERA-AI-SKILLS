@@ -1,6 +1,6 @@
 # SaaS Builders — ERA integration catalog
 
-Source-pinned references, not installed or tested integrations. Review upstream licenses, costs and dependencies before executing code.
+All 22 upstream skill files were individually retrieved at their pinned revision; source hashes are recorded in the JSON registry. These are references, not installed or behavior-tested integrations. Review upstream licenses, costs and dependencies before executing code.
 
 ## Sources
 
@@ -12,28 +12,28 @@ Source-pinned references, not installed or tested integrations. Review upstream 
 
 ## Skill routing
 
-- [martin-saas-builder/saas-router](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: saas router
-- [martin-saas-builder/product-discovery](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: product discovery
-- [martin-saas-builder/architecture-primer](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: architecture primer
-- [martin-saas-builder/ui-design](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: ui design
-- [martin-saas-builder/landing-page](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: landing page
-- [martin-saas-builder/design-taste-frontend](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: design taste frontend
-- [martin-saas-builder/image-to-code](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: image to code
-- [martin-saas-builder/api-design](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: api design
-- [martin-saas-builder/data-modeling](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: data modeling
-- [martin-saas-builder/auth](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: auth
-- [martin-saas-builder/multi-tenancy](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: multi tenancy
-- [martin-saas-builder/integrations](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: integrations
-- [martin-saas-builder/ai-features](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: ai features
-- [martin-saas-builder/secure-coding](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: secure coding
-- [martin-saas-builder/payments](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: payments
-- [martin-saas-builder/rls-audit](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: rls audit
-- [martin-saas-builder/frontend-performance](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: frontend performance
-- [martin-saas-builder/accessibility](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: accessibility
-- [martin-saas-builder/technical-seo](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: technical seo
-- [martin-saas-builder/pwa](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: pwa
-- [martin-saas-builder/pre-ship-security](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: pre ship security
-- [martin-saas-builder/deployment](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md) — Upstream SaaS lifecycle skill: deployment
+- [martin-saas-builder/saas-router](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/saas-router/SKILL.md) — Upstream SaaS lifecycle skill: saas router
+- [martin-saas-builder/product-discovery](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/product-discovery/SKILL.md) — Upstream SaaS lifecycle skill: product discovery
+- [martin-saas-builder/architecture-primer](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/architecture-primer/SKILL.md) — Upstream SaaS lifecycle skill: architecture primer
+- [martin-saas-builder/ui-design](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/ui-design/SKILL.md) — Upstream SaaS lifecycle skill: ui design
+- [martin-saas-builder/landing-page](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/landing-page/SKILL.md) — Upstream SaaS lifecycle skill: landing page
+- [martin-saas-builder/design-taste-frontend](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/design-taste-frontend/SKILL.md) — Upstream SaaS lifecycle skill: design taste frontend
+- [martin-saas-builder/image-to-code](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/image-to-code/SKILL.md) — Upstream SaaS lifecycle skill: image to code
+- [martin-saas-builder/api-design](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/api-design/SKILL.md) — Upstream SaaS lifecycle skill: api design
+- [martin-saas-builder/data-modeling](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/data-modeling/SKILL.md) — Upstream SaaS lifecycle skill: data modeling
+- [martin-saas-builder/auth](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/auth/SKILL.md) — Upstream SaaS lifecycle skill: auth
+- [martin-saas-builder/multi-tenancy](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/multi-tenancy/SKILL.md) — Upstream SaaS lifecycle skill: multi tenancy
+- [martin-saas-builder/integrations](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/integrations/SKILL.md) — Upstream SaaS lifecycle skill: integrations
+- [martin-saas-builder/ai-features](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/ai-features/SKILL.md) — Upstream SaaS lifecycle skill: ai features
+- [martin-saas-builder/secure-coding](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/secure-coding/SKILL.md) — Upstream SaaS lifecycle skill: secure coding
+- [martin-saas-builder/payments](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/payments/SKILL.md) — Upstream SaaS lifecycle skill: payments
+- [martin-saas-builder/rls-audit](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/rls-audit/SKILL.md) — Upstream SaaS lifecycle skill: rls audit
+- [martin-saas-builder/frontend-performance](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/frontend-performance/SKILL.md) — Upstream SaaS lifecycle skill: frontend performance
+- [martin-saas-builder/accessibility](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/accessibility/SKILL.md) — Upstream SaaS lifecycle skill: accessibility
+- [martin-saas-builder/technical-seo](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/technical-seo/SKILL.md) — Upstream SaaS lifecycle skill: technical seo
+- [martin-saas-builder/pwa](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/pwa/SKILL.md) — Upstream SaaS lifecycle skill: pwa
+- [martin-saas-builder/pre-ship-security](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/pre-ship-security/SKILL.md) — Upstream SaaS lifecycle skill: pre ship security
+- [martin-saas-builder/deployment](https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/deployment/SKILL.md) — Upstream SaaS lifecycle skill: deployment
 
 ## Engine selection
 
