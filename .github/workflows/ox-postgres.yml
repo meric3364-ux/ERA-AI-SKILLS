@@ -5,6 +5,7 @@ on:
     paths:
       - 'engines/ox-saas/postgres/**'
       - 'tools/ox_saas_postgres.py'
+      - 'tools/ox_saas_identity.py'
       - 'tests/integration/test_ox_postgres.py'
       - '.github/workflows/ox-postgres.yml'
 permissions:
@@ -34,7 +35,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install 'psycopg[binary]>=3.2,<4'
+      - run: python -m pip install 'psycopg[binary]>=3.2,<4' 'Flask>=3.1,<4'
       - run: python tests/integration/test_ox_postgres.py -v
         env:
           OX_TEST_POSTGRES_DSN: postgresql://ox_test:disposable_test_only@127.0.0.1:5432/ox_test
