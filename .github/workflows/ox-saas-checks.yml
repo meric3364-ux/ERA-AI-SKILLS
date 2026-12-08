@@ -7,6 +7,8 @@ on:
       - 'tools/ox_saas_adapter.py'
       - 'tests/test_ox_saas_scaffold.py'
       - 'tests/test_ox_saas_adapter.py'
+      - 'tools/ox_saas_react.py'
+      - 'tests/test_ox_saas_react.py'
       - 'catalog/SAAS-BUILDERS.json'
       - '.github/workflows/ox-saas-checks.yml'
 permissions:
@@ -34,3 +36,13 @@ jobs:
         run: |
           python -m pip install -r requirements.txt
           python -m unittest -v
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate React frontend
+        run: python tools/ox_saas_react.py --project "$RUNNER_TEMP/ox-demo"
+      - name: Compile generated React frontend
+        working-directory: ${{ runner.temp }}/ox-demo/frontend
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund
+          npm run build
