@@ -1,0 +1,46 @@
+name: OX container security
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/ox_saas_docker.py'
+      - 'tools/ox_saas_scaffold.py'
+      - 'tools/ox_saas_react.py'
+      - 'tools/ox_saas_adapter.py'
+      - '.github/workflows/ox-container-security.yml'
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          mkdir "$RUNNER_TEMP/container-audit"
+          python tools/ox_saas_adapter.py --kind crm --stack python > "$RUNNER_TEMP/container-plan.json"
+          python tools/ox_saas_scaffold.py --name ox-image-audit --plan "$RUNNER_TEMP/container-plan.json" --parent "$RUNNER_TEMP"
+          python tools/ox_saas_react.py --project "$RUNNER_TEMP/ox-image-audit"
+          python tools/ox_saas_docker.py --project "$RUNNER_TEMP/ox-image-audit"
+          docker build -t ox-saas-audit:local "$RUNNER_TEMP/ox-image-audit"
+      - name: Scan final image
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          image-ref: ox-saas-audit:local
+          format: json
+          output: ${{ runner.temp }}/container-audit/trivy.json
+          severity: HIGH,CRITICAL
+          ignore-unfixed: false
+          exit-code: '1'
+      - name: Preserve scan evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ox-container-audit
+          path: ${{ runner.temp }}/container-audit/
+          retention-days: 14
