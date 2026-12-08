@@ -137,6 +137,14 @@
       "mode": "local-encrypted-backup-prototype",
       "status": "source-verified",
       "production_ready": false
+    },
+    {
+      "id": "ox-saas-operations",
+      "path": "tools/ox_saas_operations.py",
+      "blob_sha": "9c59540cc28d50dd9c1e58349042a8778f947da7",
+      "mode": "local-monitoring-and-operator-recovery",
+      "status": "source-verified",
+      "production_ready": false
     }
   ]
 }
