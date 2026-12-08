@@ -20,6 +20,11 @@ on:
       - 'tests/test_ox_saas_identity.py'
       - 'tests/test_ox_saas_react.py'
       - 'catalog/SAAS-BUILDERS.json'
+      - 'catalog/OX-SAAS-RUNTIME.json'
+      - 'tools/ox_saas_install.py'
+      - 'tools/ox_saas_release.py'
+      - 'tests/test_ox_saas_install.py'
+      - 'tests/test_ox_saas_release.py'
       - '.github/workflows/ox-saas-checks.yml'
 permissions:
   contents: read
