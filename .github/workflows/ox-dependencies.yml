@@ -52,6 +52,19 @@ jobs:
           status=$?
           echo "$status" > "$RUNNER_TEMP/reports/npm-audit-exit.txt"
           exit "$status"
+      - name: Replay exact dependency snapshot
+        if: success()
+        run: |
+          python -m venv "$RUNNER_TEMP/replay-venv"
+          "$RUNNER_TEMP/replay-venv/bin/python" -m pip install --no-deps -r "$RUNNER_TEMP/reports/python-resolved.txt"
+          "$RUNNER_TEMP/replay-venv/bin/python" -m pip check
+          "$RUNNER_TEMP/replay-venv/bin/python" -m pip freeze > "$RUNNER_TEMP/reports/python-replayed.txt"
+          diff -u "$RUNNER_TEMP/reports/python-resolved.txt" "$RUNNER_TEMP/reports/python-replayed.txt"
+          cd "$RUNNER_TEMP/ox-audit/frontend"
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run build
+          cmp package-lock.json "$RUNNER_TEMP/reports/npm-package-lock.json"
+          echo "Exact snapshot replay passed"
       - name: Inventory declared dependency licenses
         if: always()
         run: |
