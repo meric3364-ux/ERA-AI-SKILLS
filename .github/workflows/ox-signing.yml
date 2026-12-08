@@ -1,0 +1,40 @@
+name: OX release signing validation
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/ox-signing.yml'
+      - 'tools/ox_saas_release.py'
+      - 'catalog/OX-SAAS-RUNTIME.json'
+permissions:
+  contents: read
+jobs:
+  signature-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate detached signing with disposable key
+        run: |
+          set -eu
+          umask 077
+          dir=$(mktemp -d)
+          trap 'rm -rf "$dir"' EXIT
+          python tools/ox_saas_release.py build --destination "$dir" --version 2.0.0
+          archive="$dir/ox-saas-source-2.0.0.zip"
+          openssl genpkey -algorithm ED25519 -out "$dir/test-private.pem"
+          openssl pkey -in "$dir/test-private.pem" -pubout -out "$dir/test-public.pem"
+          openssl pkeyutl -sign -rawin -inkey "$dir/test-private.pem" -in "$archive" -out "$dir/signature"
+          openssl pkeyutl -verify -rawin -pubin -inkey "$dir/test-public.pem" -in "$archive" -sigfile "$dir/signature"
+          cp "$archive" "$dir/tampered.zip"
+          printf tampered >> "$dir/tampered.zip"
+          if openssl pkeyutl -verify -rawin -pubin -inkey "$dir/test-public.pem" -in "$dir/tampered.zip" -sigfile "$dir/signature"; then
+            echo "Tampered artifact accepted"
+            exit 1
+          fi
+          echo "Disposable signing test passed; no trusted publisher signature issued."
