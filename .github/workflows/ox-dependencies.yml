@@ -52,6 +52,27 @@ jobs:
           status=$?
           echo "$status" > "$RUNNER_TEMP/reports/npm-audit-exit.txt"
           exit "$status"
+      - name: Inventory declared dependency licenses
+        if: always()
+        run: |
+          "$RUNNER_TEMP/audit-venv/bin/python" - <<'PY'
+          import importlib.metadata as md, json, os
+          from pathlib import Path
+          reports=Path(os.environ["RUNNER_TEMP"])/"reports"
+          python=[]
+          for d in md.distributions():
+              m=d.metadata
+              python.append({"name":m.get("Name"),"version":d.version,"license_expression":m.get("License-Expression"),"declared_license":m.get("License"),"classifiers":[x for x in m.get_all("Classifier",[]) if x.startswith("License ::")]})
+          npm=[]
+          lock=reports/"npm-package-lock.json"
+          if not lock.is_file(): raise SystemExit("npm lockfile unavailable")
+          for path,record in json.loads(lock.read_text()).get("packages",{}).items():
+              if path:
+                  npm.append({"path":path,"version":record.get("version"),"declared_license":record.get("license")})
+          result={"python":python,"npm":npm,"legal_review_required":True,"unknown_license_is_not_approval":True}
+          (reports/"license-inventory.json").write_text(json.dumps(result,indent=2))
+          print("Inventoried",len(python),"Python and",len(npm),"npm package records")
+          PY
       - name: Preserve evidence even on scan failure
         if: always()
         uses: actions/upload-artifact@v4
