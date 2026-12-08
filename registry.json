@@ -3874,5 +3874,13 @@
     "path": "skills/software-development/ox-saas-builder-360/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
+  },
+  {
+    "name": "ox-era-agent-factory",
+    "category": "agent-factory",
+    "description": "Create and audit draft AI agents with controlled orchestration and approval.",
+    "path": "skills/agent-factory/ox-era-agent-factory/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
   }
 ]
