@@ -1,0 +1,34 @@
+name: OX source release checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/ox_saas_*.py'
+      - 'catalog/OX-SAAS-RUNTIME.json'
+      - 'catalog/SAAS-BUILDERS.json'
+      - 'docs/OX-SAAS-SECURITY.md'
+      - 'tests/test_ox_saas_release.py'
+      - '.github/workflows/ox-release.yml'
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_ox_saas_release.py -v
+      - run: |
+          python tools/ox_saas_release.py build --destination "$RUNNER_TEMP" --version 1.0.0
+          sha=$(sha256sum "$RUNNER_TEMP/ox-saas-source-1.0.0.zip" | cut -d ' ' -f 1)
+          python tools/ox_saas_release.py verify --archive "$RUNNER_TEMP/ox-saas-source-1.0.0.zip" --sha256 "$sha"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ox-saas-source-1.0.0
+          path: ${{ runner.temp }}/ox-saas-source-1.0.0.zip
+          retention-days: 14
