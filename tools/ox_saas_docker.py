@@ -4,12 +4,12 @@ import json
 from pathlib import Path
 
 FILES = {
-"Dockerfile": """FROM node:22-bookworm-slim AS frontend
+"Dockerfile": """FROM node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb AS frontend
 WORKDIR /build
 COPY frontend/package.json frontend/tsconfig.json frontend/vite.config.ts frontend/index.html ./
 COPY frontend/src ./src
 RUN npm install --ignore-scripts --no-audit --no-fund && npm run build
-FROM python:3.12-alpine
+FROM python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612
 WORKDIR /app
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 RUN addgroup -g 10001 ox && adduser -D -H -u 10001 -G ox -s /sbin/nologin ox && mkdir /data && chown ox:ox /data
@@ -61,7 +61,7 @@ volumes:
 !frontend/src/**
 """,
 "DOCKER.md": """# OX local container demo
-Requires Docker Engine and Compose v2. Review dependencies and image versions before building. Run docker compose up --build and open http://127.0.0.1:8000. Stop with docker compose down. The named volume preserves synthetic demo records. Do not expose this demo publicly: it has no authentication or tenant isolation. The Flask development server is for local testing only. Images and package versions are not digest/lockfile pinned. The Alpine runtime candidate passed its high/critical scan on 2026-12-08; rescan every build. Do not treat a successful build as security clearance. No external services are provisioned by this generator.
+Requires Docker Engine and Compose v2. Review dependencies and image versions before building. Run docker compose up --build and open http://127.0.0.1:8000. Stop with docker compose down. The named volume preserves synthetic demo records. Do not expose this demo publicly: it has no authentication or tenant isolation. The Flask development server is for local testing only. Base images are pinned to previously scanned digests; npm and Python dependencies still require lockfiles. The Alpine runtime candidate passed its high/critical scan on 2026-12-08; rescan every build. Do not treat a successful build as security clearance. No external services are provisioned by this generator.
 """
 }
 def generate(project):
