@@ -113,6 +113,14 @@
       "mode": "source-package",
       "status": "source-verified",
       "production_ready": false
+    },
+    {
+      "id": "ox-saas-tenant-api",
+      "path": "tools/ox_saas_tenant_api.py",
+      "blob_sha": "6ddbb851976326ecf7244d8375bdc971621fee73",
+      "mode": "trusted-identity-adapter-prototype",
+      "status": "source-verified",
+      "production_ready": false
     }
   ]
 }
