@@ -148,3 +148,22 @@ def provision_user(db_path,email,password,tenant,role):
         tid=db.execute("SELECT id FROM tenants WHERE name=?",(tenant,)).fetchone()[0]
         db.execute("INSERT INTO users(email,password_hash,tenant_id,role) VALUES (?,?,?,?)",
                    (email.strip().lower(),generate_password_hash(password),tid,role))
+
+def reset_password_local(db_path,email,new_password):
+    """Local operator recovery after independent identity verification.
+    No HTTP route, email delivery or self-service recovery.
+    """
+    if not isinstance(email,str) or not email.strip() or len(email)>254:
+        raise ValueError("Invalid account")
+    if not isinstance(new_password,str) or not 12<=len(new_password)<=256:
+        raise ValueError("Invalid password length")
+    hashed=generate_password_hash(new_password)
+    from contextlib import closing
+    with closing(sqlite3.connect(db_path)) as conn, conn:
+        conn.execute("BEGIN IMMEDIATE")
+        row=conn.execute("SELECT id FROM users WHERE email=?",(email.strip().lower(),)).fetchone()
+        if row is None:
+            raise ValueError("Unknown account")
+        conn.execute("UPDATE users SET password_hash=? WHERE id=?",(hashed,row[0]))
+        conn.execute("DELETE FROM sessions WHERE user_id=?",(row[0],))
+    return {"status":"password-reset","sessions_revoked":True}
