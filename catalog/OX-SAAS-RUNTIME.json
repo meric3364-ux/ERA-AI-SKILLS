@@ -153,6 +153,14 @@
       "mode": "loopback-tls-staging-fixture",
       "status": "source-verified",
       "production_ready": false
+    },
+    {
+      "id": "ox-saas-admin",
+      "path": "tools/ox_saas_admin.py",
+      "blob_sha": "8b9c824aad711e0b85a22ea4d29ed0ce00a90382",
+      "mode": "local-read-only-administration",
+      "status": "source-verified",
+      "production_ready": false
     }
   ]
 }
