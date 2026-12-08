@@ -9,6 +9,8 @@ on:
       - 'tests/test_ox_saas_adapter.py'
       - 'tools/ox_saas_react.py'
       - 'tools/ox_saas_identity.py'
+      - 'tools/ox_saas_billing.py'
+      - 'tests/test_ox_saas_billing.py'
       - 'tests/test_ox_saas_identity.py'
       - 'tests/test_ox_saas_react.py'
       - 'catalog/SAAS-BUILDERS.json'
