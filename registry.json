@@ -3866,5 +3866,13 @@
     "path": "skills/software-development/era-screenshot-toolkit/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
+  },
+  {
+    "name": "ox-saas-builder-360",
+    "category": "software-development",
+    "description": "Coordinate SaaS product discovery, architecture, UI, APIs, authentication, tenant isolation, billing, testing and approved deployment using verified ERA SaaS references.",
+    "path": "skills/software-development/ox-saas-builder-360/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
   }
 ]
