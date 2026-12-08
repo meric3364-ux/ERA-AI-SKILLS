@@ -161,6 +161,14 @@
       "mode": "local-read-only-administration",
       "status": "source-verified",
       "production_ready": false
+    },
+    {
+      "id": "ox-saas-admin-http",
+      "path": "tools/ox_saas_admin_http.py",
+      "blob_sha": "0ec1bc041fe141a9fc0e3a00104b3532cde483c1",
+      "mode": "authenticated-read-only-http-prototype",
+      "status": "source-verified",
+      "production_ready": false
     }
   ]
 }
