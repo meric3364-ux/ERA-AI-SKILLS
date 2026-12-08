@@ -1,5 +1,6 @@
 """Local Flask identity and tenant-isolation prototype; not production-ready."""
 import secrets
+import hashlib
 import sqlite3
 from functools import wraps
 from flask import Flask, g, jsonify, request, session
@@ -12,6 +13,7 @@ def create_app(db_path, secret_key, secure_cookie=True, connection_factory=None,
     app.config.update(SECRET_KEY=secret_key,SESSION_COOKIE_HTTPONLY=True,
                       SESSION_COOKIE_SECURE=secure_cookie,SESSION_COOKIE_SAMESITE="Strict",
                       MAX_CONTENT_LENGTH=16384)
+    dummy_hash=generate_password_hash(secrets.token_urlsafe(32))
     def db():
         if "db" not in g:
             g.db=sqlite3.connect(db_path)
@@ -31,6 +33,7 @@ def create_app(db_path, secret_key, secure_cookie=True, connection_factory=None,
           role TEXT NOT NULL CHECK(role IN ('admin','viewer')));
         CREATE TABLE IF NOT EXISTS records(id INTEGER PRIMARY KEY,tenant_id INTEGER NOT NULL REFERENCES tenants(id),name TEXT NOT NULL);
         CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY,user_id INTEGER NOT NULL REFERENCES users(id),csrf TEXT NOT NULL,expires INTEGER NOT NULL);
+        CREATE TABLE IF NOT EXISTS login_limits(key TEXT PRIMARY KEY, attempts INTEGER NOT NULL, expires INTEGER NOT NULL);
         """)
         db().commit()
     def current():
@@ -62,8 +65,22 @@ def create_app(db_path, secret_key, secure_cookie=True, connection_factory=None,
         email,password=data.get("email"),data.get("password")
         if not isinstance(email,str) or not isinstance(password,str) or len(email)>254 or len(password)>256:
             return jsonify(error="invalid credentials"),401
-        row=db().execute("SELECT id,password_hash FROM users WHERE email=?",(email.strip().lower(),)).fetchone()
-        if not row or not check_password_hash(row["password_hash"],password):
+        # Fixed-window limits per direct peer and account; no trust in forwarded headers.
+        keys=["peer:"+hashlib.sha256((request.remote_addr or "unknown").encode()).hexdigest(), "account:"+hashlib.sha256(email.strip().lower().encode()).hexdigest()]
+        conn=db()
+        conn.execute("BEGIN IMMEDIATE")
+        conn.execute("DELETE FROM login_limits WHERE expires<=unixepoch()")
+        for key,limit in zip(keys,(30,5)):
+            prior=conn.execute("SELECT attempts FROM login_limits WHERE key=?",(key,)).fetchone()
+            if prior and prior[0]>=limit:
+                conn.commit()
+                return jsonify(error="too many attempts"),429,{"Retry-After":"900"}
+        for key in keys:
+            conn.execute("INSERT INTO login_limits VALUES (?,1,unixepoch()+900) ON CONFLICT(key) DO UPDATE SET attempts=attempts+1",(key,))
+        conn.commit()
+        row=conn.execute("SELECT id,password_hash FROM users WHERE email=?",(email.strip().lower(),)).fetchone()
+        valid=check_password_hash(row["password_hash"] if row else dummy_hash,password)
+        if not row or not valid:
             return jsonify(error="invalid credentials"),401
         token,csrf=secrets.token_urlsafe(32),secrets.token_urlsafe(32)
         db().execute("DELETE FROM sessions WHERE token=? OR expires<=unixepoch()",(session.get("token",""),))
