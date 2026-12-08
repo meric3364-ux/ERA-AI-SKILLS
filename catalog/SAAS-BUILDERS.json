@@ -172,86 +172,98 @@
     {
       "name": "martin-saas-builder/multi-tenancy",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: multi tenancy"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/multi-tenancy/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: multi tenancy",
+      "blob_sha": "ccbe9fc34088fb7e845c7d29babfcb5d9748eb37"
     },
     {
       "name": "martin-saas-builder/integrations",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: integrations"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/integrations/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: integrations",
+      "blob_sha": "8604b9b40ce7d044d588fdc43de7c41e1c58900a"
     },
     {
       "name": "martin-saas-builder/ai-features",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: ai features"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/ai-features/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: ai features",
+      "blob_sha": "c82e8c4e3ddb680278e092022b31767d86751bcd"
     },
     {
       "name": "martin-saas-builder/secure-coding",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: secure coding"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/secure-coding/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: secure coding",
+      "blob_sha": "a01a6f58a8400cf5f3afc5cc6d69952ce4e89dbf"
     },
     {
       "name": "martin-saas-builder/payments",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: payments"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/payments/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: payments",
+      "blob_sha": "4e84da3f21500a8deec191cf6b32f4bd12c59928"
     },
     {
       "name": "martin-saas-builder/rls-audit",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: rls audit"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/rls-audit/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: rls audit",
+      "blob_sha": "ac8a6b22e51f6a5d5309ee7ce448296d01f61507"
     },
     {
       "name": "martin-saas-builder/frontend-performance",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: frontend performance"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/frontend-performance/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: frontend performance",
+      "blob_sha": "a08aea86d090d568996dbdd8dcc409d8b90ef799"
     },
     {
       "name": "martin-saas-builder/accessibility",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: accessibility"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/accessibility/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: accessibility",
+      "blob_sha": "e011415ca029b9abe7d36ca39941e18d3ff84a44"
     },
     {
       "name": "martin-saas-builder/technical-seo",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: technical seo"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/technical-seo/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: technical seo",
+      "blob_sha": "def46054a4226d95e57ef7af47923b9a8dabd76b"
     },
     {
       "name": "martin-saas-builder/pwa",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: pwa"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/pwa/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: pwa",
+      "blob_sha": "9379547233ef700f75d94f1258671a56519fdec6"
     },
     {
       "name": "martin-saas-builder/pre-ship-security",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: pre ship security"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/pre-ship-security/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: pre ship security",
+      "blob_sha": "d590644b59c46ce62b220274da64ef2b1f86cd35"
     },
     {
       "name": "martin-saas-builder/deployment",
       "category": "saas-builder",
-      "status": "documented-reference",
-      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/README.md",
-      "description": "Upstream SaaS lifecycle skill: deployment"
+      "status": "external-reference",
+      "url": "https://github.com/MartinOlivero/saas-builder/blob/a9dbf4b44b24a39eb5a3cf79511cc8316b5c1349/skills/deployment/SKILL.md",
+      "description": "Upstream SaaS lifecycle skill: deployment",
+      "blob_sha": "7e7a743ec45869d1fad43e378dec7b800254c7c1"
     }
   ],
   "services": [
