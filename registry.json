@@ -3860,6 +3860,30 @@
     "catalog_seed": false
   },
   {
+    "name": "era-cinema-vfx-shot",
+    "category": "cinema-production",
+    "description": "Stage a Natron compositing shot and benchmark candidate motion graphics or OpenFX tools without changing production.",
+    "path": "skills/cinema-production/era-cinema-vfx-shot/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "era-cinema-interchange",
+    "category": "cinema-production",
+    "description": "Define and test OpenEXR, OpenColorIO, OpenVDB and OpenTimelineIO interchange for an ERA Cinema shot and editorial handoff.",
+    "path": "skills/cinema-production/era-cinema-interchange/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "era-cinema-audio-finish",
+    "category": "cinema-production",
+    "description": "Prepare dialogue, cleared effects and delivery QC using OpenDubStage and a reproducible sound cue inventory.",
+    "path": "skills/cinema-production/era-cinema-audio-finish/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
     "name": "era-screenshot-toolkit",
     "category": "software-development",
     "description": "Use the ERA AI Skills screenshot collection for game development, HTML video, local AI, automation, advertising audits, market research, and Git. Covers OpenGame, Claude Code Game Studios, Craft Anything, Scrapling, Zed, Agent Desktop, HyperFrames, Camofox Browser, LibreChat, Fincept Terminal, Vibe Trading, AutoHedge, Open Generative AI, Claude Ads, Agentic Inbox, Godot, Unity, Unreal Engine, and Git LFS.",

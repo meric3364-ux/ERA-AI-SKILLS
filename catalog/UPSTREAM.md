@@ -4,6 +4,7 @@ The links below point to the publishers’ setup instructions. In the [catalog](
 
 | Project | What ERA registers | Publisher setup |
 | --- | --- | --- |
+| ERA Cinema VFX and audio | Pinned tools, standards, plugins and agent skills; discovery and rights holds are separate. | [Production inventory and first test](CINEMA-VFX-AUDIO.md) |
 | Blotato ContentSkills | All 12 published skills for video production, brand planning, social writing, repurposing and scheduling. | [Source and plugin setup](https://github.com/blotato/contentskills#install) · [Blotato integrations](#blotato-integrations-and-resources) |
 | VoiceStudio | Two published agent skills for voice production and repository maintenance. VoiceStudio also provides a local MCP integration. | [Agent setup](https://github.com/debpalash/VoiceStudio/blob/main/docs/install/agent.md) · [MCP](https://github.com/debpalash/VoiceStudio/blob/main/docs/mcp.md) |
 | HyperFrames | Nine published skills for HTML video, media, templates, design and migration. ERA also has a [motion-building workflow](../skills/cinema-production/hyperframes-motion-builder/SKILL.md). | [Agent plugins](https://github.com/heygen-com/hyperframes/blob/main/docs/guides/plugins.mdx) · [ChatGPT plugin](https://openai.com/business/plugins/hyperframes-by-heygen/) |
