@@ -71,3 +71,7 @@ Anthropic, Agents and Claude Skills maintain larger marketplaces. ERA provides t
 | Blotato REST API | Publisher documentation for API access, including media uploads and posts. | [API guide](https://help.blotato.com/api/start) |
 
 The [original Blotato skills marketplace](https://github.com/Blotato-Inc/blotato-skills) points to ContentSkills. All nine legacy skill names appear in the current collection.
+
+## ERA Cinema writing and directing
+
+See [ERA Cinema writing and directing](CINEMA-DIRECTING-WRITING.md) for pinned skill, plugin, application and model documentation, plus operating and license gates.

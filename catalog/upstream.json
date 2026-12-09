@@ -1851,5 +1851,515 @@
         "path": "skills/deployment/SKILL.md"
       }
     ]
+  },
+  {
+    "slug": "vimax",
+    "repository": "HKUDS/ViMax",
+    "revision": "6427c3b916fb27acdf923e65199b40914853bc15",
+    "description": "Agentic script-to-video pipeline; local workspace does not imply local inference. Provider integrations and MCP stay off.",
+    "skills": [
+      {
+        "name": "marketplace",
+        "path": ".agents/plugins/marketplace.json",
+        "description": "vimax upstream reference: .agents/plugins/marketplace.json. Agentic script-to-video pipeline; local workspace does not imply local inference. Provider integrations and MCP stay off."
+      },
+      {
+        "name": "models",
+        "path": "docs/models.md",
+        "description": "vimax upstream reference: docs/models.md. Agentic script-to-video pipeline; local workspace does not imply local inference. Provider integrations and MCP stay off."
+      },
+      {
+        "name": "plugin",
+        "path": "integrations/vimax/.claude-plugin/plugin.json",
+        "description": "vimax upstream reference: integrations/vimax/.claude-plugin/plugin.json. Agentic script-to-video pipeline; local workspace does not imply local inference. Provider integrations and MCP stay off."
+      },
+      {
+        "name": "mcp-config",
+        "path": "integrations/vimax/mcp.json",
+        "description": "vimax upstream reference: integrations/vimax/mcp.json. Agentic script-to-video pipeline; local workspace does not imply local inference. Provider integrations and MCP stay off."
+      },
+      {
+        "name": "create-video",
+        "path": "integrations/vimax/skills/create-video/SKILL.md",
+        "description": "vimax upstream reference: integrations/vimax/skills/create-video/SKILL.md. Agentic script-to-video pipeline; local workspace does not imply local inference. Provider integrations and MCP stay off."
+      },
+      {
+        "name": "readme",
+        "path": "readme.md",
+        "description": "Agentic script-to-video pipeline; local workspace does not imply local inference. Provider integrations and MCP stay off."
+      }
+    ]
+  },
+  {
+    "slug": "visual-skills",
+    "repository": "smixs/visual-skills",
+    "revision": "1ec71a06ad3c650c70a65f7054b0ff4b59c760e3",
+    "description": "Image and video direction guidance; model endpoints and features require separate verification.",
+    "skills": [
+      {
+        "name": "marketplace",
+        "path": ".claude-plugin/marketplace.json",
+        "description": "visual-skills upstream reference: .claude-plugin/marketplace.json. Image and video direction guidance; model endpoints and features require separate verification."
+      },
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Image and video direction guidance; model endpoints and features require separate verification."
+      },
+      {
+        "name": "image",
+        "path": "image/SKILL.md",
+        "description": "visual-skills upstream reference: image/SKILL.md. Image and video direction guidance; model endpoints and features require separate verification."
+      },
+      {
+        "name": "video",
+        "path": "video/SKILL.md",
+        "description": "visual-skills upstream reference: video/SKILL.md. Image and video direction guidance; model endpoints and features require separate verification."
+      }
+    ]
+  },
+  {
+    "slug": "ai-visual-director",
+    "repository": "jijiutong/ai-visual-director",
+    "revision": "b47f664ca00c50539c5365109e9360f82170972d",
+    "description": "Casting and reference sheets, scene anchors, shot planning and provider prompt handoff.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Casting and reference sheets, scene anchors, shot planning and provider prompt handoff."
+      },
+      {
+        "name": "skill",
+        "path": "SKILL.md",
+        "description": "ai-visual-director upstream reference: SKILL.md. Casting and reference sheets, scene anchors, shot planning and provider prompt handoff."
+      },
+      {
+        "name": "character",
+        "path": "sub-skills/character/SKILL.md",
+        "description": "ai-visual-director upstream reference: sub-skills/character/SKILL.md. Casting and reference sheets, scene anchors, shot planning and provider prompt handoff."
+      },
+      {
+        "name": "create",
+        "path": "sub-skills/create/SKILL.md",
+        "description": "ai-visual-director upstream reference: sub-skills/create/SKILL.md. Casting and reference sheets, scene anchors, shot planning and provider prompt handoff."
+      },
+      {
+        "name": "poster",
+        "path": "sub-skills/poster/SKILL.md",
+        "description": "ai-visual-director upstream reference: sub-skills/poster/SKILL.md. Casting and reference sheets, scene anchors, shot planning and provider prompt handoff."
+      },
+      {
+        "name": "scene",
+        "path": "sub-skills/scene/SKILL.md",
+        "description": "ai-visual-director upstream reference: sub-skills/scene/SKILL.md. Casting and reference sheets, scene anchors, shot planning and provider prompt handoff."
+      },
+      {
+        "name": "source",
+        "path": "sub-skills/source/SKILL.md",
+        "description": "ai-visual-director upstream reference: sub-skills/source/SKILL.md. Casting and reference sheets, scene anchors, shot planning and provider prompt handoff."
+      },
+      {
+        "name": "storyboard",
+        "path": "sub-skills/storyboard/SKILL.md",
+        "description": "ai-visual-director upstream reference: sub-skills/storyboard/SKILL.md. Casting and reference sheets, scene anchors, shot planning and provider prompt handoff."
+      },
+      {
+        "name": "style",
+        "path": "sub-skills/style/SKILL.md",
+        "description": "ai-visual-director upstream reference: sub-skills/style/SKILL.md. Casting and reference sheets, scene anchors, shot planning and provider prompt handoff."
+      },
+      {
+        "name": "video",
+        "path": "sub-skills/video/SKILL.md",
+        "description": "ai-visual-director upstream reference: sub-skills/video/SKILL.md. Casting and reference sheets, scene anchors, shot planning and provider prompt handoff."
+      }
+    ]
+  },
+  {
+    "slug": "auteur-camera",
+    "repository": "mbkizil/Generate-Camera-Trajectory",
+    "revision": "8cf162e34fb6e85c295bcbe0bfa7b5b2b8f8b465",
+    "description": "Code link from the Auteur research page. Review algorithm concepts only; do not integrate code or film-derived datasets without rights clearance.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Code link from the Auteur research page. Review algorithm concepts only; do not integrate code or film-derived datasets without rights clearance."
+      }
+    ]
+  },
+  {
+    "slug": "ai-video-production-editor",
+    "repository": "LudwigKienle/ai-video-production-editor",
+    "revision": "d18345d947e6bdc3f82b08827e1062b9476a6a4e",
+    "description": "Electron/React workstation with previs and optional local or external provider routes.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Electron/React workstation with previs and optional local or external provider routes."
+      },
+      {
+        "name": "local-ai",
+        "path": "docs/local-ai.md",
+        "description": "ai-video-production-editor upstream reference: docs/local-ai.md. Electron/React workstation with previs and optional local or external provider routes."
+      },
+      {
+        "name": "package",
+        "path": "package.json",
+        "description": "ai-video-production-editor upstream reference: package.json. Electron/React workstation with previs and optional local or external provider routes."
+      }
+    ]
+  },
+  {
+    "slug": "open-generative-ai",
+    "repository": "anil-matcha/Open-Generative-AI",
+    "revision": "3fc48e22b0021a6529387bb0427fddfffe269480",
+    "description": "Self-hosted interface, provider routing and desktop local-model options. No automatic credential or provider activation; don't rely on advertised model counts.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Self-hosted interface, provider routing and desktop local-model options. No automatic credential or provider activation; don't rely on advertised model counts."
+      },
+      {
+        "name": "package",
+        "path": "package.json",
+        "description": "open-generative-ai upstream reference: package.json. Self-hosted interface, provider routing and desktop local-model options. No automatic credential or provider activation; don't rely on advertised model counts."
+      }
+    ]
+  },
+  {
+    "slug": "wan21",
+    "repository": "Wan-Video/Wan2.1",
+    "revision": "9737cba9c1c3c4d04b33fcad41c111989865d315",
+    "description": "Local inference candidate with checkpoint/license/hardware gates; no GPU test run.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Local inference candidate with checkpoint/license/hardware gates; no GPU test run."
+      },
+      {
+        "name": "generate",
+        "path": "generate.py",
+        "description": "wan21 upstream reference: generate.py. Local inference candidate with checkpoint/license/hardware gates; no GPU test run."
+      }
+    ]
+  },
+  {
+    "slug": "wan22",
+    "repository": "Wan-Video/Wan2.2",
+    "revision": "1ea34ff48f87168174e12956e200b1d908b1c5ff",
+    "description": "Later local-inference candidate; verify exact checkpoint and fit independently of Wan2.1.",
+    "skills": [
+      {
+        "name": "install",
+        "path": "INSTALL.md",
+        "description": "wan22 upstream reference: INSTALL.md. Later local-inference candidate; verify exact checkpoint and fit independently of Wan2.1."
+      },
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Later local-inference candidate; verify exact checkpoint and fit independently of Wan2.1."
+      },
+      {
+        "name": "generate",
+        "path": "generate.py",
+        "description": "wan22 upstream reference: generate.py. Later local-inference candidate; verify exact checkpoint and fit independently of Wan2.1."
+      }
+    ]
+  },
+  {
+    "slug": "duix-avatar",
+    "repository": "duixcom/Duix-Avatar",
+    "revision": "1328feb5871448c8fa3d0e45b3bbc87e7c1d458a",
+    "description": "Separate model agreement includes a commercial permissions process. No real-person face or voice ingest without specific rights and consent.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Separate model agreement includes a commercial permissions process. No real-person face or voice ingest without specific rights and consent."
+      }
+    ]
+  },
+  {
+    "slug": "vivijure-wan-train",
+    "repository": "skyphusion-labs/vivijure-wan-train",
+    "revision": "cfd1cbf5c94e121fd87e3b9dc6062079742b3457",
+    "description": "RunPod serverless training for Wan2.2 A14B, not evidence of local-only or Wan2.5 training. Review costs, storage, dataset permissions and weight terms before use.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "RunPod serverless training for Wan2.2 A14B, not evidence of local-only or Wan2.5 training. Review costs, storage, dataset permissions and weight terms before use."
+      },
+      {
+        "name": "third-party-models",
+        "path": "THIRD_PARTY_MODELS.md",
+        "description": "vivijure-wan-train upstream reference: THIRD_PARTY_MODELS.md. RunPod serverless training for Wan2.2 A14B, not evidence of local-only or Wan2.5 training. Review costs, storage, dataset permissions and weight terms before use."
+      }
+    ]
+  },
+  {
+    "slug": "openwrite",
+    "repository": "ilrein/openwrite",
+    "revision": "b029dcf996b21750fac033b9267e610abca24694",
+    "description": "Long-form writing and lore workspace, BYOK or Ollama per upstream; evaluate isolated local dev, not a Cloudflare change.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Long-form writing and lore workspace, BYOK or Ollama per upstream; evaluate isolated local dev, not a Cloudflare change."
+      },
+      {
+        "name": "package",
+        "path": "package.json",
+        "description": "openwrite upstream reference: package.json. Long-form writing and lore workspace, BYOK or Ollama per upstream; evaluate isolated local dev, not a Cloudflare change."
+      }
+    ]
+  },
+  {
+    "slug": "author",
+    "repository": "YuanShiJiLoong/author",
+    "revision": "ab243d81cd6e636dab94330295c3ae2085a2d13c",
+    "description": "Local-first creative writing and worldbuilding; sync, retrieval or inference can have separate data paths.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Local-first creative writing and worldbuilding; sync, retrieval or inference can have separate data paths."
+      },
+      {
+        "name": "package",
+        "path": "package.json",
+        "description": "author upstream reference: package.json. Local-first creative writing and worldbuilding; sync, retrieval or inference can have separate data paths."
+      }
+    ]
+  },
+  {
+    "slug": "inkos",
+    "repository": "Narcooo/inkos",
+    "revision": "21bc2d2a9cde9cdbb31a40b970cd96229d35cf71",
+    "description": "Long-form drafts, screenwriting, story review and storyboard guidance. Use only authorized source text.",
+    "skills": [
+      {
+        "name": "readme.en",
+        "path": "README.en.md",
+        "description": "Long-form drafts, screenwriting, story review and storyboard guidance. Use only authorized source text."
+      },
+      {
+        "name": "inkos-interactive-film",
+        "path": "packages/core/skills/inkos-interactive-film/SKILL.md",
+        "description": "inkos upstream reference: packages/core/skills/inkos-interactive-film/SKILL.md. Long-form drafts, screenwriting, story review and storyboard guidance. Use only authorized source text."
+      },
+      {
+        "name": "inkos-long-writing",
+        "path": "packages/core/skills/inkos-long-writing/SKILL.md",
+        "description": "inkos upstream reference: packages/core/skills/inkos-long-writing/SKILL.md. Long-form drafts, screenwriting, story review and storyboard guidance. Use only authorized source text."
+      },
+      {
+        "name": "inkos-script-writing",
+        "path": "packages/core/skills/inkos-script-writing/SKILL.md",
+        "description": "inkos upstream reference: packages/core/skills/inkos-script-writing/SKILL.md. Long-form drafts, screenwriting, story review and storyboard guidance. Use only authorized source text."
+      },
+      {
+        "name": "inkos-story-review",
+        "path": "packages/core/skills/inkos-story-review/SKILL.md",
+        "description": "inkos upstream reference: packages/core/skills/inkos-story-review/SKILL.md. Long-form drafts, screenwriting, story review and storyboard guidance. Use only authorized source text."
+      },
+      {
+        "name": "inkos-storyboard",
+        "path": "packages/core/skills/inkos-storyboard/SKILL.md",
+        "description": "inkos upstream reference: packages/core/skills/inkos-storyboard/SKILL.md. Long-form drafts, screenwriting, story review and storyboard guidance. Use only authorized source text."
+      },
+      {
+        "name": "skills",
+        "path": "skills/SKILL.md",
+        "description": "inkos upstream reference: skills/SKILL.md. Long-form drafts, screenwriting, story review and storyboard guidance. Use only authorized source text."
+      }
+    ]
+  },
+  {
+    "slug": "fount",
+    "repository": "nshkrdotcom/fount",
+    "revision": "86ea3dee28b10e1dab366ebaa8f5672a6c68b675",
+    "description": "Fountain, FDX and JSON interchange and stable scene identities; verify untouched round-trip and versioned review.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Fountain, FDX and JSON interchange and stable scene identities; verify untouched round-trip and versioned review."
+      },
+      {
+        "name": "interchange",
+        "path": "packages/fount/README.md",
+        "description": "Fountain, FDX and JSON interchange and stable scene identities; verify untouched round-trip and versioned review."
+      }
+    ]
+  },
+  {
+    "slug": "puter-script-studio",
+    "repository": "Puter-Apps/ai-script-writer",
+    "revision": "7046fc182009be8ed0b42c30fe23103a3e41b008",
+    "description": "Browser script writer; check Puter remote inference and data handling before any manuscript upload.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Browser script writer; check Puter remote inference and data handling before any manuscript upload."
+      }
+    ]
+  },
+  {
+    "slug": "scripthis",
+    "repository": "abengkris/scripthis",
+    "revision": "21e5135648f33d7bfde4be489de246a19f859476",
+    "description": "Gemini CLI extension for Fountain syntax, structure and dialogue diagnostics; local CLI does not imply local inference.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Gemini CLI extension for Fountain syntax, structure and dialogue diagnostics; local CLI does not imply local inference."
+      },
+      {
+        "name": "dialogue-doctor",
+        "path": "skills/dialogue-doctor/SKILL.md",
+        "description": "scripthis upstream reference: skills/dialogue-doctor/SKILL.md. Gemini CLI extension for Fountain syntax, structure and dialogue diagnostics; local CLI does not imply local inference."
+      },
+      {
+        "name": "enneagram",
+        "path": "skills/enneagram/SKILL.md",
+        "description": "scripthis upstream reference: skills/enneagram/SKILL.md. Gemini CLI extension for Fountain syntax, structure and dialogue diagnostics; local CLI does not imply local inference."
+      },
+      {
+        "name": "fountain-syntax",
+        "path": "skills/fountain-syntax/SKILL.md",
+        "description": "scripthis upstream reference: skills/fountain-syntax/SKILL.md. Gemini CLI extension for Fountain syntax, structure and dialogue diagnostics; local CLI does not imply local inference."
+      },
+      {
+        "name": "heros-journey",
+        "path": "skills/heros-journey/SKILL.md",
+        "description": "scripthis upstream reference: skills/heros-journey/SKILL.md. Gemini CLI extension for Fountain syntax, structure and dialogue diagnostics; local CLI does not imply local inference."
+      },
+      {
+        "name": "pixar-rules",
+        "path": "skills/pixar-rules/SKILL.md",
+        "description": "scripthis upstream reference: skills/pixar-rules/SKILL.md. Gemini CLI extension for Fountain syntax, structure and dialogue diagnostics; local CLI does not imply local inference."
+      },
+      {
+        "name": "save-the-cat",
+        "path": "skills/save-the-cat/SKILL.md",
+        "description": "scripthis upstream reference: skills/save-the-cat/SKILL.md. Gemini CLI extension for Fountain syntax, structure and dialogue diagnostics; local CLI does not imply local inference."
+      },
+      {
+        "name": "sequence-approach",
+        "path": "skills/sequence-approach/SKILL.md",
+        "description": "scripthis upstream reference: skills/sequence-approach/SKILL.md. Gemini CLI extension for Fountain syntax, structure and dialogue diagnostics; local CLI does not imply local inference."
+      },
+      {
+        "name": "story-circle",
+        "path": "skills/story-circle/SKILL.md",
+        "description": "scripthis upstream reference: skills/story-circle/SKILL.md. Gemini CLI extension for Fountain syntax, structure and dialogue diagnostics; local CLI does not imply local inference."
+      },
+      {
+        "name": "three-act-structure",
+        "path": "skills/three-act-structure/SKILL.md",
+        "description": "scripthis upstream reference: skills/three-act-structure/SKILL.md. Gemini CLI extension for Fountain syntax, structure and dialogue diagnostics; local CLI does not imply local inference."
+      }
+    ]
+  },
+  {
+    "slug": "actionow",
+    "repository": "actionow-ai/actionow",
+    "revision": "de68c9c231b2241d3121b46814173b4b700d6a02",
+    "description": "Script-to-storyboard studio; custom multi-tenant service and branding conditions, pending use-case review.",
+    "skills": [
+      {
+        "name": "readme-en",
+        "path": "README_EN.md",
+        "description": "Script-to-storyboard studio; custom multi-tenant service and branding conditions, pending use-case review."
+      }
+    ]
+  },
+  {
+    "slug": "wind-comic",
+    "repository": "ChrisChen667788/wind-comic",
+    "revision": "f83b62abfe9ef08bd5eefb9dc9c1221ecb84afb7",
+    "description": "Short-form script/boards workflow; media generation uses external providers unless a separate local route is verified.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Short-form script/boards workflow; media generation uses external providers unless a separate local route is verified."
+      },
+      {
+        "name": "chase-action",
+        "path": "skills/chase-action/SKILL.md",
+        "description": "wind-comic upstream reference: skills/chase-action/SKILL.md. Short-form script/boards workflow; media generation uses external providers unless a separate local route is verified."
+      },
+      {
+        "name": "costume",
+        "path": "skills/costume/SKILL.md",
+        "description": "wind-comic upstream reference: skills/costume/SKILL.md. Short-form script/boards workflow; media generation uses external providers unless a separate local route is verified."
+      },
+      {
+        "name": "dialogue-coverage",
+        "path": "skills/dialogue-coverage/SKILL.md",
+        "description": "wind-comic upstream reference: skills/dialogue-coverage/SKILL.md. Short-form script/boards workflow; media generation uses external providers unless a separate local route is verified."
+      },
+      {
+        "name": "inner-monologue",
+        "path": "skills/inner-monologue/SKILL.md",
+        "description": "wind-comic upstream reference: skills/inner-monologue/SKILL.md. Short-form script/boards workflow; media generation uses external providers unless a separate local route is verified."
+      },
+      {
+        "name": "screenwriter",
+        "path": "skills/screenwriter/SKILL.md",
+        "description": "wind-comic upstream reference: skills/screenwriter/SKILL.md. Short-form script/boards workflow; media generation uses external providers unless a separate local route is verified."
+      },
+      {
+        "name": "suspense",
+        "path": "skills/suspense/SKILL.md",
+        "description": "wind-comic upstream reference: skills/suspense/SKILL.md. Short-form script/boards workflow; media generation uses external providers unless a separate local route is verified."
+      },
+      {
+        "name": "sweet",
+        "path": "skills/sweet/SKILL.md",
+        "description": "wind-comic upstream reference: skills/sweet/SKILL.md. Short-form script/boards workflow; media generation uses external providers unless a separate local route is verified."
+      }
+    ]
+  },
+  {
+    "slug": "screenplay-review-panel",
+    "repository": "zahedsaifi94/screenplay-review-panel",
+    "revision": "7aa7b38322e13a2c55ea1fb5b0d647afbb95b394",
+    "description": "Screenplay review instruction draft reference; require human approval before replacing scenes.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Screenplay review instruction draft reference; require human approval before replacing scenes."
+      },
+      {
+        "name": "skill",
+        "path": "SKILL.md",
+        "description": "screenplay-review-panel upstream reference: SKILL.md. Screenplay review instruction draft reference; require human approval before replacing scenes."
+      }
+    ]
+  },
+  {
+    "slug": "awesome-novel-writing",
+    "repository": "ZanePoe/awesome_novel_writing",
+    "revision": "8276a7038a351dae84b9731a31e68aa09755e024",
+    "description": "Curated discovery list, not an engine, plugin or license grant for listed projects.",
+    "skills": [
+      {
+        "name": "readme",
+        "path": "README.md",
+        "description": "Curated discovery list, not an engine, plugin or license grant for listed projects."
+      }
+    ]
   }
 ]

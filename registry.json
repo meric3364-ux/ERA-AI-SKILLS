@@ -3882,5 +3882,37 @@
     "path": "skills/agent-factory/ox-era-agent-factory/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
+  },
+  {
+    "name": "era-cinema-screenplay-revision",
+    "category": "cinema-production",
+    "description": "Develop and review a Fountain screenplay revision with stable scene identities and a human-approved diff.",
+    "path": "skills/cinema-production/era-cinema-screenplay-revision/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "era-cinema-cinematography-previz",
+    "category": "cinema-production",
+    "description": "Plan actor-relative camera framing, blocking and visual continuity from an approved screenplay; prepare storyboard and shot manifests.",
+    "path": "skills/cinema-production/era-cinema-cinematography-previz/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "era-cinema-local-actor-test",
+    "category": "cinema-production",
+    "description": "Plan a consent-aware fictional actor continuity and lip sync test with local Wan candidates and bounded GPU use.",
+    "path": "skills/cinema-production/era-cinema-local-actor-test/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "era-cinema-script-to-animatic",
+    "category": "cinema-production",
+    "description": "Coordinate a script-to-animatic handoff across writing, character boards, optional video orchestration and editorial alignment.",
+    "path": "skills/cinema-production/era-cinema-script-to-animatic/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
   }
 ]
