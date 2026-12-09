@@ -18,6 +18,23 @@ The links below point to the publishers’ setup instructions. In the [catalog](
 
 Search with `python3 tools/search_skills.py --category upstream` or use the same category in the ERA MCP `search_skills` tool. The Matt Pocock references cover the upstream `engineering` and `productivity` collections. HyperFrames references cover the published root `skills/` collection.
 
+## Open-source developer tools
+
+These eight projects are indexed in the [engine registry](ERA-NEXUS-ENGINES.json). The linked ERA skills are instruction drafts. Each upstream project has its own requirements and installation process.
+
+| Project | Upstream license | ERA workflow | Publisher source and setup |
+| --- | --- | --- | --- |
+| Appwrite | BSD-3-Clause | [Backend integration](../skills/software-development/appwrite-backend-integration/SKILL.md) | [Appwrite](https://github.com/appwrite/appwrite) · [Official MCP server](https://github.com/appwrite/mcp) (MIT, scoped OAuth for the hosted service) |
+| PocketBase | MIT | [Prototype backend](../skills/software-development/pocketbase-prototype-backend/SKILL.md) | [Current upstream](https://ganigeorgiev.com/pocketbase/pocketbase) · [Archived GitHub repository](https://github.com/pocketbase/pocketbase) |
+| Openship | Apache-2.0 | [Staging deployment](../skills/software-development/openship-staging-deployment/SKILL.md) | [Self-hosted deployment platform](https://github.com/oblien/openship) |
+| DeepDiagram | AGPL-3.0 | [Editable diagrams](../skills/software-development/deepdiagram-editable-diagrams/SKILL.md) | [Diagram platform and model configuration](https://github.com/LingyiChen-AI/DeepDiagram) |
+| Screenize | Apache-2.0 | [macOS demos](../skills/cinema-production/screenize-macos-demos/SKILL.md) | [macOS recorder](https://github.com/syi0808/screenize), development paused |
+| Polar | Apache-2.0 | [Sandbox billing](../skills/software-development/polar-sandbox-billing/SKILL.md) | [Billing platform](https://github.com/polarsource/polar) · [Agent toolkit](https://github.com/polarsource/agent-toolkit) (MIT) · [Sandbox and live MCP setup](https://polar.sh/docs/integrate/mcp) |
+| SSGOI | MIT | [Page transitions](../skills/software-development/ssgoi-page-transitions/SKILL.md) | [Library docs](https://ssgoi.dev) · [Agent plugin and skill source](https://github.com/meursyphus/ssgoi/tree/0dcbf82eeaa55580d2f1514d54bf127059e8be42/plugins/ssgoi) |
+| Samasante Liquid Glass | MIT | [React refraction effects](../skills/software-development/samasante-liquid-glass-effects/SKILL.md) | [React library source](https://github.com/samasante/liquid-glass) · [Demo and setup](https://glass.samasante.com) |
+
+[Slothy](https://play.google.com/store/apps/details?id=com.dotsystems.slothy) is listed as a mobile app and its publisher's open-source repository could not be verified. [Iconly](https://iconly.pro) distributes icon assets under its own terms. Both are recorded here as references only.
+
 ## Claude Code marketplace
 
 Add the ERA marketplace in Claude Code or from your terminal. Install the plugin IDs you want from the table below.
@@ -54,7 +71,9 @@ Each marketplace entry points to a specific upstream commit. After a new ERA rel
 | [OpenFilm](https://github.com/openfilm/openfilm) | `openfilm` | Author and render films as web pages. [Setup and runtime](OPENFILM.md). |
 | [pixelfx](https://github.com/patch-gg/pixelfx) | `pixelfx` | Create and adapt pixel-art effects for games and web projects. |
 | [planning-with-files](https://github.com/OthmanAdi/planning-with-files) | `planning-with-files` | Keep plans, findings and progress in project files across sessions. |
+| [Polar Agent Toolkit](https://github.com/polarsource/agent-toolkit) | `polar` | Billing setup, integration, testing, configuration and migration. Authenticate to the sandbox for test work. |
 | [ponytail](https://github.com/DietrichGebert/ponytail) | `ponytail` | Guide coding agents toward simpler implementations and less unnecessary code. |
+| [SSGOI](https://github.com/meursyphus/ssgoi) | `ssgoi` | Mobile web routing, layouts and page transitions. |
 | [universal-modder](https://github.com/rehan-remade/universal-modder) | `universal-modder` | Build assets, mods and showcases for owned games in supported modding environments. |
 | [unslop](https://github.com/heydamir/unslop) | `unslop` | Review and refine web interface design. |
 | [vibe-wise](https://github.com/nykooi1/vibe-wise) | `vibe-wise` | Learn how a codebase works while the agent makes changes. |

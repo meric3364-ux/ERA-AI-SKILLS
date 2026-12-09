@@ -192,6 +192,15 @@
       "description": "Develop and validate Claude Code plugins."
     },
     {
+      "name": "polar",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/polarsource/agent-toolkit.git",
+        "sha": "f64fea68f1b9dc576e8fbd6172b0592bab0e718b"
+      },
+      "description": "Polar billing integration, testing and configuration skills with optional MCP authentication."
+    },
+    {
       "name": "ponytail",
       "source": {
         "source": "url",
@@ -209,6 +218,16 @@
         "sha": "b0f2dfc1c27038155a910f7bc045d68b6e583a93"
       },
       "description": "Plan product discovery, research, experiments and roadmaps."
+    },
+    {
+      "name": "ssgoi",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/meursyphus/ssgoi.git",
+        "path": "plugins/ssgoi",
+        "sha": "0dcbf82eeaa55580d2f1514d54bf127059e8be42"
+      },
+      "description": "Build app-like mobile web routes and page transitions."
     },
     {
       "name": "unit-testing",

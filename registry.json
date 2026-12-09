@@ -3882,5 +3882,69 @@
     "path": "skills/agent-factory/ox-era-agent-factory/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
+  },
+  {
+    "name": "appwrite-backend-integration",
+    "category": "software-development",
+    "description": "Plan and test Appwrite authentication, data, storage and functions with scoped MCP access.",
+    "path": "skills/software-development/appwrite-backend-integration/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "pocketbase-prototype-backend",
+    "category": "software-development",
+    "description": "Build a PocketBase prototype with SQLite-backed collections, account rules and a restore test.",
+    "path": "skills/software-development/pocketbase-prototype-backend/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "openship-staging-deployment",
+    "category": "software-development",
+    "description": "Plan an Openship self-hosted staging deployment with health checks and rollback.",
+    "path": "skills/software-development/openship-staging-deployment/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "deepdiagram-editable-diagrams",
+    "category": "software-development",
+    "description": "Create and verify editable diagrams with DeepDiagram from an approved description.",
+    "path": "skills/software-development/deepdiagram-editable-diagrams/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "screenize-macos-demos",
+    "category": "cinema-production",
+    "description": "Record and edit a macOS product demo with Screenize using auto-zoom and cursor effects.",
+    "path": "skills/cinema-production/screenize-macos-demos/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "polar-sandbox-billing",
+    "category": "software-development",
+    "description": "Test Polar checkout, subscriptions, usage billing and webhook handling in the sandbox.",
+    "path": "skills/software-development/polar-sandbox-billing/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "ssgoi-page-transitions",
+    "category": "software-development",
+    "description": "Add and test accessible SSGOI route transitions in an existing web application.",
+    "path": "skills/software-development/ssgoi-page-transitions/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
+  },
+  {
+    "name": "samasante-liquid-glass-effects",
+    "category": "software-development",
+    "description": "Add a scoped React refraction effect with samasante/liquid-glass and verify accessible fallbacks.",
+    "path": "skills/software-development/samasante-liquid-glass-effects/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
   }
 ]
