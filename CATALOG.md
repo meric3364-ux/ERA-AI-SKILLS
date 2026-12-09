@@ -263,6 +263,9 @@ Instruction drafts, not certified or live integrations.
 
 ## cinema-production
 
+- [era-cinema-audio-finish](skills/cinema-production/era-cinema-audio-finish/SKILL.md) — Prepare dialogue, cleared effects and delivery QC using OpenDubStage and a reproducible sound cue inventory.
+- [era-cinema-interchange](skills/cinema-production/era-cinema-interchange/SKILL.md) — Define and test OpenEXR, OpenColorIO, OpenVDB and OpenTimelineIO interchange for an ERA Cinema shot and editorial handoff.
+- [era-cinema-vfx-shot](skills/cinema-production/era-cinema-vfx-shot/SKILL.md) — Stage a Natron compositing shot and benchmark candidate motion graphics or OpenFX tools without changing production.
 - [action-sequence-planner](skills/cinema-production/action-sequence-planner/SKILL.md) — Plan fictional action coverage with professional stunt safety review
 - [adr-planning](skills/cinema-production/adr-planning/SKILL.md) — Identify replacement dialogue cues and recording requirements
 - [animatic-planner](skills/cinema-production/animatic-planner/SKILL.md) — Organize storyboard timing, temporary audio and transitions
@@ -764,6 +767,30 @@ Instruction drafts, not certified or live integrations.
 - [matt-pocock-skills/writing-for-agents](https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/writing-for-agents/SKILL.md) — Write project documentation an agent can navigate and use.
 - [memsearch/memsearch](https://github.com/zilliztech/memsearch/blob/b20fc107556f7ebe92ab8aa8bc8cad8c45a729bf/plugins/claude-code/.claude-plugin/plugin.json) — Store and retrieve session context using Markdown and a vector-backed memory index.
 - [moli-os/installer-moli](https://github.com/rudy-io/moli-os/blob/01f4345e91eb0e82c93b6453519b924c435ebd90/.claude/skills/installer-moli/SKILL.md) — Install Moli OS, add smart-home devices, migrate from Home Assistant or troubleshoot an installation.
+- [awesome-audiovisual/discovery](https://github.com/awelist/awesome-audiovisual/blob/ac66f3418be3ebc5f5ea85f2015731b4a58e5f0e/README.md) — Discover editing, audio and audiovisual software.
+- [awesome-cg-vfx-pipeline/discovery](https://github.com/cgwire/awesome-cg-vfx-pipeline/blob/639565bc555ede2e2cfa6df0800bd616b1935235/README.md) — Curated discovery directory for CG, rendering, compositing and studio pipeline software.
+- [effectcraft/compositing](https://github.com/storytold/effectcraft/blob/bed5d8d7d048c1b1d8399459cbc8f2bf1e1b3a16/README.md) — Evaluate a native Rust motion graphics and compositing application.
+- [ez-corridorkey/restricted](https://github.com/edenaion/EZ-CorridorKey/blob/6ee2a32cf60ef266ab8c27dd7f2351812f4898be/README.md) — Evaluate desktop green-screen matting only in a separately licensed or permitted sandbox.
+- [free-sound-effects-api/external-service](https://github.com/soundza/free-sound-effects-api/blob/1f3415a87eb042590ffab8e525dc790845670619/README.md) — Reference a hosted sound-effects API and MCP integration with separate asset terms.
+- [fun-sfx/rights-hold](https://github.com/bryllim/fun-sfx/blob/108dc93aab8ccc12dc69660558aa48b35fc6714c/README.md) — Reference the sound catalog, search and trim workflow; bundled recordings are not cleared.
+- [fun-sfx/sound-workflow](https://github.com/bryllim/fun-sfx/blob/108dc93aab8ccc12dc69660558aa48b35fc6714c/SKILL.md) — Reference FUN SFX code and workflow; do not use its uncleared bundled recordings.
+- [natron/compositing](https://github.com/NatronGitHub/Natron/blob/5a7545c424d7eaeb827a589f3479c8d62cbb34af/README.md) — Node-based compositing and OpenFX hosting for image sequences and visual effects.
+- [ntsc-rs/plugin](https://github.com/ntsc-rs/ntsc-rs/blob/54c6e8e07226ea8c9560698cfa81039c5728d3bb/README.md) — Evaluate standalone NTSC/VHS effects and host-specific After Effects, Premiere and OpenFX plugins.
+- [opencolorio/interchange](https://github.com/AcademySoftwareFoundation/OpenColorIO/blob/22dd9c4faa0d1b7cfb3d64d1a6e9cb454acc6cfd/README.md) — Manage color transforms and consistent view settings across supported applications.
+- [opendubstage/ai-review-of-audio](https://github.com/gothicpixie/opendubstage/blob/1098a4224a182528ad878fe3ec766cb72aefa498/skills/ai-review-of-audio/SKILL.md) — Structure supplementary audio review without replacing listening and measurement.
+- [opendubstage/ambience-and-sound-for-stills](https://github.com/gothicpixie/opendubstage/blob/1098a4224a182528ad878fe3ec766cb72aefa498/skills/ambience-and-sound-for-stills/SKILL.md) — Plan ambience and effects for still-image sequences.
+- [opendubstage/audio-tool](https://github.com/gothicpixie/opendubstage/blob/1098a4224a182528ad878fe3ec766cb72aefa498/README.md) — Evaluate local dialogue restoration, EQ matching, fades and loudness QC.
+- [opendubstage/dialogue-editing-and-restoration](https://github.com/gothicpixie/opendubstage/blob/1098a4224a182528ad878fe3ec766cb72aefa498/skills/dialogue-editing-and-restoration/SKILL.md) — Edit and restore dialogue while preserving intelligibility and timing.
+- [opendubstage/documentary-sound-design](https://github.com/gothicpixie/opendubstage/blob/1098a4224a182528ad878fe3ec766cb72aefa498/skills/documentary-sound-design/SKILL.md) — Plan documentary or narrated sound design and review priorities.
+- [opendubstage/mix-qc-and-delivery](https://github.com/gothicpixie/opendubstage/blob/1098a4224a182528ad878fe3ec766cb72aefa498/skills/mix-qc-and-delivery/SKILL.md) — Check mix loudness, true peak and listening before delivery.
+- [opendubstage/music-under-narration](https://github.com/gothicpixie/opendubstage/blob/1098a4224a182528ad878fe3ec766cb72aefa498/skills/music-under-narration/SKILL.md) — Spot and balance cleared music under speech.
+- [opendubstage/scene-transitions](https://github.com/gothicpixie/opendubstage/blob/1098a4224a182528ad878fe3ec766cb72aefa498/skills/scene-transitions/SKILL.md) — Plan audio joins and transitions without moving sync.
+- [opendubstage/voice-matching](https://github.com/gothicpixie/opendubstage/blob/1098a4224a182528ad878fe3ec766cb72aefa498/skills/voice-matching/SKILL.md) — Compare dialogue spectra and validate controlled EQ matching.
+- [openexr/interchange](https://github.com/AcademySoftwareFoundation/openexr/blob/f995eb39a84f5b57dd2e817733a78620fc26eb94/README.md) — Use HDR image-sequence interchange and verify channel, metadata and alpha handling.
+- [opentimelineio/interchange](https://github.com/AcademySoftwareFoundation/OpenTimelineIO/blob/802d79bf2d924c846d37e131fca35e8b2d0b270e/README.md) — Exchange editorial timing and media references using suitable OTIO adapters.
+- [openvdb/interchange](https://github.com/AcademySoftwareFoundation/openvdb/blob/90212f3554cfb12f8ba87060ffeb39ea336b0471/README.md) — Exchange sparse volumetric data, such as simulation caches.
+- [soundbot/audio-tool](https://github.com/Huckrick/SoundBot/blob/5d15f3b3577641fcf3699ce8b1ab1865f495ed7b/README.md) — Evaluate an offline sound library manager for search and auditioning.
+- [vfx-sauce/discovery](https://github.com/JathavanSriram/vfx-sauce/blob/9895f6136f3fb324c4666ecac96ea048b0741355/README.md) — Discover color, geometry and VFX pipeline projects by category.
 - [openfilm/canvas](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/canvas/skills/canvas/SKILL.md) — Plan shots, storyboards and character references on the Studio canvas.
 - [openfilm/film](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/film/skills/film/SKILL.md) — Author film.html timelines and browser scenes, inspect playback and render the film.
 - [openfilm/media](https://github.com/openfilm/openfilm/blob/8ab695b07a836925ce950fb658fde206bcc16388/plugins/media/skills/media/SKILL.md) — Work with footage, images, voices, music, sound effects and transcripts.

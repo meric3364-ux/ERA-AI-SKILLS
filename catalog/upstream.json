@@ -71,6 +71,246 @@
     ]
   },
   {
+    "slug": "awesome-cg-vfx-pipeline",
+    "repository": "cgwire/awesome-cg-vfx-pipeline",
+    "revision": "639565bc555ede2e2cfa6df0800bd616b1935235",
+    "description": "Curated discovery directory for CG, rendering, compositing and studio pipeline software.",
+    "skills": [
+      {
+        "name": "discovery",
+        "path": "README.md",
+        "description": "Curated discovery directory for CG, rendering, compositing and studio pipeline software."
+      }
+    ]
+  },
+  {
+    "slug": "vfx-sauce",
+    "repository": "JathavanSriram/vfx-sauce",
+    "revision": "9895f6136f3fb324c4666ecac96ea048b0741355",
+    "description": "Discover color, geometry and VFX pipeline projects by category.",
+    "skills": [
+      {
+        "name": "discovery",
+        "path": "README.md",
+        "description": "Discover color, geometry and VFX pipeline projects by category."
+      }
+    ]
+  },
+  {
+    "slug": "awesome-audiovisual",
+    "repository": "awelist/awesome-audiovisual",
+    "revision": "ac66f3418be3ebc5f5ea85f2015731b4a58e5f0e",
+    "description": "Discover editing, audio and audiovisual software.",
+    "skills": [
+      {
+        "name": "discovery",
+        "path": "README.md",
+        "description": "Discover editing, audio and audiovisual software."
+      }
+    ]
+  },
+  {
+    "slug": "natron",
+    "repository": "NatronGitHub/Natron",
+    "revision": "5a7545c424d7eaeb827a589f3479c8d62cbb34af",
+    "description": "Node-based compositing and OpenFX hosting for image sequences and visual effects.",
+    "skills": [
+      {
+        "name": "compositing",
+        "path": "README.md",
+        "description": "Node-based compositing and OpenFX hosting for image sequences and visual effects."
+      }
+    ]
+  },
+  {
+    "slug": "effectcraft",
+    "repository": "storytold/effectcraft",
+    "revision": "bed5d8d7d048c1b1d8399459cbc8f2bf1e1b3a16",
+    "description": "Evaluate a native Rust motion graphics and compositing application.",
+    "skills": [
+      {
+        "name": "compositing",
+        "path": "README.md",
+        "description": "Evaluate a native Rust motion graphics and compositing application."
+      }
+    ]
+  },
+  {
+    "slug": "ez-corridorkey",
+    "repository": "edenaion/EZ-CorridorKey",
+    "revision": "6ee2a32cf60ef266ab8c27dd7f2351812f4898be",
+    "description": "Evaluate desktop green-screen matting only in a separately licensed or permitted sandbox.",
+    "skills": [
+      {
+        "name": "restricted",
+        "path": "README.md",
+        "description": "Evaluate desktop green-screen matting only in a separately licensed or permitted sandbox."
+      }
+    ]
+  },
+  {
+    "slug": "ntsc-rs",
+    "repository": "ntsc-rs/ntsc-rs",
+    "revision": "54c6e8e07226ea8c9560698cfa81039c5728d3bb",
+    "description": "Evaluate standalone NTSC/VHS effects and host-specific After Effects, Premiere and OpenFX plugins.",
+    "skills": [
+      {
+        "name": "plugin",
+        "path": "README.md",
+        "description": "Evaluate standalone NTSC/VHS effects and host-specific After Effects, Premiere and OpenFX plugins."
+      }
+    ]
+  },
+  {
+    "slug": "opendubstage",
+    "repository": "gothicpixie/opendubstage",
+    "revision": "1098a4224a182528ad878fe3ec766cb72aefa498",
+    "description": "Evaluate local dialogue restoration, EQ matching, fades and loudness QC.",
+    "skills": [
+      {
+        "name": "audio-tool",
+        "path": "README.md",
+        "description": "Evaluate local dialogue restoration, EQ matching, fades and loudness QC."
+      },
+      {
+        "name": "documentary-sound-design",
+        "path": "skills/documentary-sound-design/SKILL.md",
+        "description": "Plan documentary or narrated sound design and review priorities."
+      },
+      {
+        "name": "dialogue-editing-and-restoration",
+        "path": "skills/dialogue-editing-and-restoration/SKILL.md",
+        "description": "Edit and restore dialogue while preserving intelligibility and timing."
+      },
+      {
+        "name": "voice-matching",
+        "path": "skills/voice-matching/SKILL.md",
+        "description": "Compare dialogue spectra and validate controlled EQ matching."
+      },
+      {
+        "name": "music-under-narration",
+        "path": "skills/music-under-narration/SKILL.md",
+        "description": "Spot and balance cleared music under speech."
+      },
+      {
+        "name": "ambience-and-sound-for-stills",
+        "path": "skills/ambience-and-sound-for-stills/SKILL.md",
+        "description": "Plan ambience and effects for still-image sequences."
+      },
+      {
+        "name": "scene-transitions",
+        "path": "skills/scene-transitions/SKILL.md",
+        "description": "Plan audio joins and transitions without moving sync."
+      },
+      {
+        "name": "mix-qc-and-delivery",
+        "path": "skills/mix-qc-and-delivery/SKILL.md",
+        "description": "Check mix loudness, true peak and listening before delivery."
+      },
+      {
+        "name": "ai-review-of-audio",
+        "path": "skills/ai-review-of-audio/SKILL.md",
+        "description": "Structure supplementary audio review without replacing listening and measurement."
+      }
+    ]
+  },
+  {
+    "slug": "soundbot",
+    "repository": "Huckrick/SoundBot",
+    "revision": "5d15f3b3577641fcf3699ce8b1ab1865f495ed7b",
+    "description": "Evaluate an offline sound library manager for search and auditioning.",
+    "skills": [
+      {
+        "name": "audio-tool",
+        "path": "README.md",
+        "description": "Evaluate an offline sound library manager for search and auditioning."
+      }
+    ]
+  },
+  {
+    "slug": "free-sound-effects-api",
+    "repository": "soundza/free-sound-effects-api",
+    "revision": "1f3415a87eb042590ffab8e525dc790845670619",
+    "description": "Reference a hosted sound-effects API and MCP integration with separate asset terms.",
+    "skills": [
+      {
+        "name": "external-service",
+        "path": "README.md",
+        "description": "Reference a hosted sound-effects API and MCP integration with separate asset terms."
+      }
+    ]
+  },
+  {
+    "slug": "fun-sfx",
+    "repository": "bryllim/fun-sfx",
+    "revision": "108dc93aab8ccc12dc69660558aa48b35fc6714c",
+    "description": "Reference the sound catalog, search and trim workflow; bundled recordings are not cleared.",
+    "skills": [
+      {
+        "name": "rights-hold",
+        "path": "README.md",
+        "description": "Reference the sound catalog, search and trim workflow; bundled recordings are not cleared."
+      },
+      {
+        "name": "sound-workflow",
+        "path": "SKILL.md",
+        "description": "Reference FUN SFX code and workflow; do not use its uncleared bundled recordings."
+      }
+    ]
+  },
+  {
+    "slug": "openvdb",
+    "repository": "AcademySoftwareFoundation/openvdb",
+    "revision": "90212f3554cfb12f8ba87060ffeb39ea336b0471",
+    "description": "Exchange sparse volumetric data, such as simulation caches.",
+    "skills": [
+      {
+        "name": "interchange",
+        "path": "README.md",
+        "description": "Exchange sparse volumetric data, such as simulation caches."
+      }
+    ]
+  },
+  {
+    "slug": "openexr",
+    "repository": "AcademySoftwareFoundation/openexr",
+    "revision": "f995eb39a84f5b57dd2e817733a78620fc26eb94",
+    "description": "Use HDR image-sequence interchange and verify channel, metadata and alpha handling.",
+    "skills": [
+      {
+        "name": "interchange",
+        "path": "README.md",
+        "description": "Use HDR image-sequence interchange and verify channel, metadata and alpha handling."
+      }
+    ]
+  },
+  {
+    "slug": "opentimelineio",
+    "repository": "AcademySoftwareFoundation/OpenTimelineIO",
+    "revision": "802d79bf2d924c846d37e131fca35e8b2d0b270e",
+    "description": "Exchange editorial timing and media references using suitable OTIO adapters.",
+    "skills": [
+      {
+        "name": "interchange",
+        "path": "README.md",
+        "description": "Exchange editorial timing and media references using suitable OTIO adapters."
+      }
+    ]
+  },
+  {
+    "slug": "opencolorio",
+    "repository": "AcademySoftwareFoundation/OpenColorIO",
+    "revision": "22dd9c4faa0d1b7cfb3d64d1a6e9cb454acc6cfd",
+    "description": "Manage color transforms and consistent view settings across supported applications.",
+    "skills": [
+      {
+        "name": "interchange",
+        "path": "README.md",
+        "description": "Manage color transforms and consistent view settings across supported applications."
+      }
+    ]
+  },
+  {
     "slug": "matt-pocock-skills",
     "repository": "mattpocock/skills",
     "revision": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
