@@ -8,6 +8,7 @@ import argparse
 import asyncio
 import json
 import os
+import shutil
 from collections import deque
 from collections.abc import Callable, Mapping
 from dataclasses import dataclass
@@ -50,6 +51,56 @@ WORKFLOWS = {
         ("registry-summary",),
     ),
 }
+
+
+CINEMA_SKILLS = (
+    "era-cinema-screenplay-revision",
+    "era-cinema-cinematography-previz",
+    "era-cinema-local-actor-test",
+    "era-cinema-script-to-animatic",
+)
+
+
+def install_cinema_skills(destination: Path) -> None:
+    """Copy only first-party instruction files; never run or activate them."""
+    sources = {}
+    for name in CINEMA_SKILLS:
+        source = ROOT / "skills" / "cinema-production" / name / "SKILL.md"
+        if not source.is_file() or source.resolve() != source:
+            raise RuntimeError(f"Missing or symlinked first-party skill: {name}")
+        sources[name] = source.read_bytes()
+    # Reserve a fresh destination. Never overwrite an existing install.
+    destination.mkdir(mode=0o700, exist_ok=False)
+    try:
+        for name, expected in sources.items():
+            folder = destination / name
+            folder.mkdir()
+            target = folder / "SKILL.md"
+            with target.open("xb") as stream:
+                stream.write(expected)
+            if target.read_bytes() != expected:
+                raise RuntimeError(f"Installed file verification failed: {name}")
+    except BaseException:
+        shutil.rmtree(destination)
+        raise
+    print(f"Installed and verified {len(sources)} first-party Cinema skills")
+
+
+def configured_workflows(destination=None):
+    def install():
+        if destination is None:
+            raise RouteError("cinema-skills-install requires --destination")
+        install_cinema_skills(destination)
+
+    return {
+        **WORKFLOWS,
+        "cinema-skills-install": Workflow(
+            "Install four checked-in Cinema skill files to a fresh local directory.",
+            install,
+            frozenset({"workspace.write"}),
+            ("registry-validate",),
+        ),
+    }
 
 
 class RouteError(ValueError):
@@ -160,14 +211,24 @@ def main():
 
     commands.add_parser("workflows", help="List executable workflows")
     planning = commands.add_parser("plan", help="Resolve a workflow and its dependencies")
-    planning.add_argument("target", choices=WORKFLOWS)
+    planning.add_argument("target", choices=configured_workflows())
     execute = commands.add_parser("run", help="Run an explicitly permitted workflow")
-    execute.add_argument("target", choices=WORKFLOWS)
-    permissions = sorted(set().union(*(workflow.permissions for workflow in WORKFLOWS.values())))
+    execute.add_argument("target", choices=configured_workflows())
+    permissions = sorted(set().union(*(workflow.permissions for workflow in configured_workflows().values())))
     execute.add_argument("--grant", action="append", choices=permissions, default=[])
     execute.add_argument("--log-dir", type=Path, required=True)
 
+    execute.add_argument(
+        "--destination", type=Path, help="Fresh directory for the Cinema skill install."
+    )
+
     args = parser.parse_args()
+    routes = configured_workflows(getattr(args, "destination", None))
+    if args.command == "run":
+        if args.target == "cinema-skills-install" and args.destination is None:
+            execute.error("cinema-skills-install requires --destination")
+        if args.target != "cinema-skills-install" and args.destination is not None:
+            execute.error("--destination is only supported by cinema-skills-install")
     try:
         if args.command == "discover":
             if args.offset < 0:
@@ -179,14 +240,14 @@ def main():
         elif args.command == "select":
             result = asyncio.run(read_catalog("get_skill", {"name": args.name}))
         elif args.command == "workflows":
-            result = {name: workflow.description for name, workflow in WORKFLOWS.items()}
+            result = {name: workflow.description for name, workflow in routes.items()}
         elif args.command == "plan":
             result = [
-                {"workflow": name, "permissions": sorted(WORKFLOWS[name].permissions)}
-                for name in plan(args.target, WORKFLOWS)
+                {"workflow": name, "permissions": sorted(routes[name].permissions)}
+                for name in plan(args.target, routes)
             ]
         else:
-            run(args.target, set(args.grant), args.log_dir)
+            run(args.target, set(args.grant), args.log_dir, routes)
             return 0
     except (RouteError, OSError, RuntimeError, ImportError) as exc:
         print(f"OX: {exc}", file=sys.stderr)

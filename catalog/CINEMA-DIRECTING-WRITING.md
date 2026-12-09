@@ -42,3 +42,20 @@ Catalog-only refs and first-party instruction drafts. This branch does not add a
 ## Installation boundary and rollback
 
 The four named ERA workflow drafts may be copied using the repository's `tools/install_skill.py` into an isolated explicit directory, then searched with `tools/search_skills.py` or the catalog's read-only MCP. This does not activate upstream plugins or engines. Disable/remove only the dedicated staging directory to undo a local copy, or close this unmerged PR; no production changes need rollback. Do not auto-install recommended external plugins or run upstream scripts from catalog instructions.
+
+### Install the first-party pack through OX
+
+Run from the catalog checkout, with an existing private audit directory and a
+new skill destination under your workspace:
+
+```sh
+python3 tools/ox.py plan cinema-skills-install
+python3 tools/ox.py run cinema-skills-install --log-dir ./audit \
+  --destination ./cinema-skills --grant catalog.read --grant workspace.read \
+  --grant workspace.write
+```
+
+The runner validates the full registry and verifies four local files after
+copying them. It refuses an existing destination. It does not install apps,
+pull models, load skill instructions, attach them to agents, or write to a
+remote GPU host.
