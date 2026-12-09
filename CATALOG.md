@@ -529,6 +529,7 @@ Instruction drafts, not certified or live integrations.
 
 ## software-development
 
+- [genjutsu-production-router](skills/software-development/genjutsu-production-router/SKILL.md) — Route motion, art direction and multi-page creative website work to verified Genjutsu workflows without installing or deploying automatically.
 - [accessibility-audit](skills/software-development/accessibility-audit/SKILL.md) — Check keyboard access, semantics, contrast and accessible names.
 - [android-release-review](skills/software-development/android-release-review/SKILL.md) — Check build signing and current store submission requirements
 - [api-contract-testing](skills/software-development/api-contract-testing/SKILL.md) — Verify documented request and response compatibility
@@ -611,6 +612,27 @@ Instruction drafts, not certified or live integrations.
 
 ## upstream
 
+- [genjutsu/bundle-router](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/packaging/genjutsu-router.md) — Select the appropriate workflow inside the single-upload skill bundle.
+- [genjutsu/bunshin](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/bunshin/SKILL.md) — Coordinate a review-gated multi-agent website build on a compatible host.
+- [genjutsu/canvas-generative](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/canvas-generative/SKILL.md) — Use Canvas 2D to create procedural visuals.
+- [genjutsu/cast](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/cast/SKILL.md) — Plan and implement motion for an existing interface after direction approval.
+- [genjutsu/compose-graphics](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/compose-graphics/SKILL.md) — Plan advanced Jetpack Compose graphics and supported effects.
+- [genjutsu/compose-motion](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/compose-motion/SKILL.md) — Implement Android Compose transitions and gesture-driven motion.
+- [genjutsu/compose-multiplatform](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/compose-multiplatform/SKILL.md) — Adapt motion and graphics across Compose Multiplatform targets.
+- [genjutsu/css-native](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/css-native/SKILL.md) — Use native CSS animations, view transitions and progressive fallbacks.
+- [genjutsu/design-audit](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/design-audit/SKILL.md) — Review an interface for design quality, accessibility and performance.
+- [genjutsu/desktop-principles](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/desktop-principles/SKILL.md) — Design for desktop pointer, focus, window and keyboard behavior.
+- [genjutsu/framer-motion](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/framer-motion/SKILL.md) — Use Motion for gestures, layout changes and component transitions.
+- [genjutsu/gsap](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/gsap/SKILL.md) — Use GSAP timelines and scroll-triggered animations where appropriate.
+- [genjutsu/mobile-principles](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/mobile-principles/SKILL.md) — Plan touch-first interactions and mobile performance budgets.
+- [genjutsu/motion-principles](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/motion-principles/SKILL.md) — Choose timing, easing and accessible motion defaults.
+- [genjutsu/orchestration](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/orchestration/SKILL.md) — Plan file ownership, isolated builds and review rounds for a design team.
+- [genjutsu/paint](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/paint/SKILL.md) — Develop an art direction, design system and interface, then audit the result.
+- [genjutsu/swiftui-graphics](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/swiftui-graphics/SKILL.md) — Plan SwiftUI graphics, Canvas and platform-specific visual effects.
+- [genjutsu/swiftui-motion](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/swiftui-motion/SKILL.md) — Implement appropriate native SwiftUI animation and transitions.
+- [genjutsu/tells](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/tells/SKILL.md) — Review design and copy for repeated generic or unsupported choices.
+- [genjutsu/threejs-r3f](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/threejs-r3f/SKILL.md) — Build web 3D scenes with Three.js or React Three Fiber.
+- [genjutsu/ui-ux-pro-max](https://github.com/AThevon/genjutsu/blob/a22540b623590505879d6489dd03d7f3072bce05/skills/_jutsu/ui-ux-pro-max/SKILL.md) — Search the bundled local design dataset for design-system options.
 - [agent-reach/setup](https://github.com/Panniantong/Agent-Reach/blob/8d9ecc1f5521fe7d223cde782aaa4005695e2671/docs/install.md) — Standalone tools for retrieving public web content through supported sources.
 - [agents/accessibility-compliance](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/accessibility-compliance/.claude-plugin/plugin.json) — Review and test accessibility.
 - [agents/documentation-standards](https://github.com/wshobson/agents/blob/e66c24f24d475dff3d34cc3042038b4003ced44e/plugins/documentation-standards/.claude-plugin/plugin.json) — Document internal systems and keep source provenance.

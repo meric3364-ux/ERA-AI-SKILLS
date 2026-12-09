@@ -3882,5 +3882,12 @@
     "path": "skills/agent-factory/ox-era-agent-factory/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
+  },
+  {
+    "name": "genjutsu-production-router",
+    "category": "software-development",
+    "description": "Route motion, art direction and multi-page creative website work to verified Genjutsu workflows without installing or deploying automatically.",
+    "path": "skills/software-development/genjutsu-production-router/SKILL.md",
+    "status": "instruction-draft"
   }
 ]

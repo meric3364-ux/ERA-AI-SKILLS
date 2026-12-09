@@ -14,6 +14,7 @@ The links below point to the publishers’ setup instructions. In the [catalog](
 | Paper Shaders | An [ERA web effects workflow](../skills/software-development/paper-shaders-web-effects/SKILL.md) for the JavaScript and React shader library. Paper Desktop offers a separate MCP integration for its design canvas. | [Shader source](https://github.com/paper-design/shaders) · [Paper Desktop MCP](https://paper.design/docs/mcp) |
 | Reverse Engineer Anything | An [ERA defensive software analysis workflow](../skills/cybersecurity/defensive-software-analysis/SKILL.md) for documenting owned code using source and existing tests. | ERA workflow |
 | Diagram Design | One published skill for branded, self-contained HTML and SVG diagrams. | [Plugins and standalone skill](https://github.com/cathrynlavery/diagram-design#install) |
+| Genjutsu | Three workflows, 17 modules, the bundle router and a pinned Claude Code plugin for motion and art direction. | [Genjutsu production setup](GENJUTSU.md) |
 | Screenshot toolkit | Fifteen projects, Git and Git LFS, plus pinned upstream skill inventories for Game Studios, Paid Ads, and Vibe Trading. | [Project inventory](../skills/software-development/era-screenshot-toolkit/references/projects.md) · [Git reference](../skills/software-development/era-screenshot-toolkit/references/git.md) |
 
 Search with `python3 tools/search_skills.py --category upstream` or use the same category in the ERA MCP `search_skills` tool. The Matt Pocock references cover the upstream `engineering` and `productivity` collections. HyperFrames references cover the published root `skills/` collection.
@@ -47,6 +48,7 @@ Each marketplace entry points to a specific upstream commit. After a new ERA rel
 | [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | `egm` | Draft and independently review software specifications. |
 | [fast-jev-compaction](https://github.com/tamaratran/fast-jev-compaction) | `fast-jev-compaction` | Use TypeSafe Jev to compact Claude Code session context. |
 | [floorplan](https://github.com/haydenschmitty/floorplan) | `floorplan` | Create an interactive architecture map for a codebase. |
+| [Genjutsu](https://github.com/AThevon/genjutsu) | `genjutsu` | Motion, design and full-site workflows; [setup and runtime](GENJUTSU.md). |
 | [harness](https://github.com/revfactory/harness) | `harness` | Design specialized agent teams and their skills. |
 | [i-have-adhd](https://github.com/ayghri/i-have-adhd) | `i-have-adhd` | Make coding-assistant responses easier to scan and act on. |
 | [marketingskills](https://github.com/coreyhaines31/marketingskills) | `marketing-skills` | Apply marketing workflows for copy, SEO, analytics and conversion. |

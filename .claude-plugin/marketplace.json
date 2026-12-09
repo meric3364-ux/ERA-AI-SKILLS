@@ -109,6 +109,16 @@
       "description": "Create distinctive frontend interfaces."
     },
     {
+      "name": "genjutsu",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/AThevon/genjutsu.git",
+        "ref": "v4.2.1",
+        "sha": "a22540b623590505879d6489dd03d7f3072bce05"
+      },
+      "description": "Motion, art direction and website composition for Claude Code."
+    },
+    {
       "name": "harness",
       "source": {
         "source": "url",
