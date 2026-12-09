@@ -1851,5 +1851,54 @@
         "path": "skills/deployment/SKILL.md"
       }
     ]
+  },
+  {
+    "slug": "polar",
+    "repository": "polarsource/agent-toolkit",
+    "revision": "f64fea68f1b9dc576e8fbd6172b0592bab0e718b",
+    "skills": [
+      {
+        "name": "polar-config-ci",
+        "description": "Validate and draft Polar billing configuration in CI.",
+        "path": "skills/polar-config-ci/SKILL.md"
+      },
+      {
+        "name": "polar-config",
+        "description": "Manage Polar billing configuration as code.",
+        "path": "skills/polar-config/SKILL.md"
+      },
+      {
+        "name": "polar-integration",
+        "description": "Integrate Polar checkout, customer portal and webhooks.",
+        "path": "skills/polar-integration/SKILL.md"
+      },
+      {
+        "name": "polar-migration",
+        "description": "Plan a migration to Polar from an existing billing provider.",
+        "path": "skills/polar-migration/SKILL.md"
+      },
+      {
+        "name": "polar-testing",
+        "description": "Verify a Polar integration against the sandbox.",
+        "path": "skills/polar-testing/SKILL.md"
+      },
+      {
+        "name": "setup-polar",
+        "description": "Set up Polar billing for an application.",
+        "path": "skills/setup-polar/SKILL.md"
+      }
+    ]
+  },
+  {
+    "slug": "ssgoi",
+    "repository": "meursyphus/ssgoi",
+    "revision": "0dcbf82eeaa55580d2f1514d54bf127059e8be42",
+    "skills": [
+      {
+        "name": "mobile-web-app",
+        "description": "Build mobile web app routes and transitions with SSGOI.",
+        "path": "plugins/ssgoi/skills/mobile-web-app/SKILL.md"
+      }
+    ]
   }
 ]

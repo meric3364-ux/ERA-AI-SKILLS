@@ -306,6 +306,7 @@ Instruction drafts, not certified or live integrations.
 - [remotion-video-engineer](skills/cinema-production/remotion-video-engineer/SKILL.md) — Build and render reproducible React video compositions with Remotion.
 - [scene-rewrite](skills/cinema-production/scene-rewrite/SKILL.md) — Revise a scene against specified story objectives and constraints
 - [score-brief](skills/cinema-production/score-brief/SKILL.md) — Specify emotional arc, instrumentation and timing for original score
+- [screenize-macos-demos](skills/cinema-production/screenize-macos-demos/SKILL.md) — Record and edit a macOS product demo with Screenize using auto-zoom and cursor effects.
 - [screenplay-generator](skills/cinema-production/screenplay-generator/SKILL.md) — Develop beat sheet, scene objectives, dialogue and revision log; check character arcs and runtime assumptions.
 - [script-breakdown](skills/cinema-production/script-breakdown/SKILL.md) — Tag cast, props, costumes, locations and special requirements
 - [script-coverage](skills/cinema-production/script-coverage/SKILL.md) — Summarize screenplay strengths, risks and revision priorities
@@ -533,6 +534,7 @@ Instruction drafts, not certified or live integrations.
 - [android-release-review](skills/software-development/android-release-review/SKILL.md) — Check build signing and current store submission requirements
 - [api-contract-testing](skills/software-development/api-contract-testing/SKILL.md) — Verify documented request and response compatibility
 - [api-integration](skills/software-development/api-integration/SKILL.md) — Read official API contract, configure secrets externally, handle retries, rate limits, pagination and tests.
+- [appwrite-backend-integration](skills/software-development/appwrite-backend-integration/SKILL.md) — Plan and test Appwrite authentication, data, storage and functions with scoped MCP access.
 - [backend-test-plan](skills/software-development/backend-test-plan/SKILL.md) — Define unit, contract, integration and failure-path tests
 - [bug-repair](skills/software-development/bug-repair/SKILL.md) — Reproduce failure, isolate cause, write minimal fix and regression test; preserve unrelated behavior.
 - [cloudflare-configuration](skills/software-development/cloudflare-configuration/SKILL.md) — Review DNS, caching and access controls
@@ -540,6 +542,7 @@ Instruction drafts, not certified or live integrations.
 - [data-export-design](skills/software-development/data-export-design/SKILL.md) — Define export formats, permissions and data minimization
 - [database-backup-plan](skills/software-development/database-backup-plan/SKILL.md) — Define backup frequency, restore testing and recovery objectives
 - [database-design](skills/software-development/database-design/SKILL.md) — Model entities, constraints, indexes and migrations.
+- [deepdiagram-editable-diagrams](skills/software-development/deepdiagram-editable-diagrams/SKILL.md) — Create and verify editable diagrams with DeepDiagram from an approved description.
 - [deployment-planner](skills/software-development/deployment-planner/SKILL.md) — Define environments, rollback, monitoring and secret management.
 - [disaster-recovery](skills/software-development/disaster-recovery/SKILL.md) — Document service dependencies and recovery exercises
 - [django-architecture](skills/software-development/django-architecture/SKILL.md) — Plan models, views, permissions and migration tests
@@ -572,8 +575,11 @@ Instruction drafts, not certified or live integrations.
 - [oauth-integration](skills/software-development/oauth-integration/SKILL.md) — Map official authorization flows and token lifecycle
 - [object-storage-design](skills/software-development/object-storage-design/SKILL.md) — Specify access policies, lifecycle and signed URL use
 - [oidc-authentication](skills/software-development/oidc-authentication/SKILL.md) — Review identity claims, issuer and audience validation
+- [openship-staging-deployment](skills/software-development/openship-staging-deployment/SKILL.md) — Plan an Openship self-hosted staging deployment with health checks and rollback.
 - [paper-shaders-web-effects](skills/software-development/paper-shaders-web-effects/SKILL.md) — Build and verify Paper Shaders effects for websites, storefronts and product pages.
 - [payment-checkout-ui](skills/software-development/payment-checkout-ui/SKILL.md) — Design accessible checkout and verified payment status display
+- [pocketbase-prototype-backend](skills/software-development/pocketbase-prototype-backend/SKILL.md) — Build a PocketBase prototype with SQLite-backed collections, account rules and a restore test.
+- [polar-sandbox-billing](skills/software-development/polar-sandbox-billing/SKILL.md) — Test Polar checkout, subscriptions, usage billing and webhook handling in the sandbox.
 - [postgresql-query-review](skills/software-development/postgresql-query-review/SKILL.md) — Review query plans, indexes and transaction correctness
 - [puppeteer-graphics-renderer](skills/software-development/puppeteer-graphics-renderer/SKILL.md) — Render HTML into reproducible screenshots, graphics or PDFs with Puppeteer.
 - [pwa-review](skills/software-development/pwa-review/SKILL.md) — Assess offline behavior, manifests and caching risks
@@ -584,8 +590,10 @@ Instruction drafts, not certified or live integrations.
 - [release-checklist](skills/software-development/release-checklist/SKILL.md) — Create deployment verification and rollback checklist
 - [rest-api-design](skills/software-development/rest-api-design/SKILL.md) — Specify resource contracts, status codes and authentication
 - [role-based-access](skills/software-development/role-based-access/SKILL.md) — Design roles and permissions with deny-by-default tests
+- [samasante-liquid-glass-effects](skills/software-development/samasante-liquid-glass-effects/SKILL.md) — Add a scoped React refraction effect with samasante/liquid-glass and verify accessible fallbacks.
 - [search-index-design](skills/software-development/search-index-design/SKILL.md) — Plan indexing, ranking and update consistency
 - [sql-migration-review](skills/software-development/sql-migration-review/SKILL.md) — Plan safe schema migrations, rollback and data integrity tests
+- [ssgoi-page-transitions](skills/software-development/ssgoi-page-transitions/SKILL.md) — Add and test accessible SSGOI route transitions in an existing web application.
 - [stripe-integration](skills/software-development/stripe-integration/SKILL.md) — Design test-mode payments, signed webhooks and idempotency.
 - [supabase-integration](skills/software-development/supabase-integration/SKILL.md) — Plan authentication, row-level security and storage policies.
 - [superpowers-lead-planner](skills/software-development/superpowers-lead-planner/SKILL.md) — Plan a software change with Superpowers and verify its acceptance criteria.
@@ -804,7 +812,14 @@ Instruction drafts, not certified or live integrations.
 - [paid-ads/ads-youtube](https://github.com/AgriciDaniel/claude-ads/blob/660b53340df3a0fb58347d3b4ea5bd4feff3145b/plugins/paid-ads/skills/ads-youtube/SKILL.md) — Paid advertising reporting and audit workflows. Reference for ads youtube.
 - [pixelfx/pixelfx](https://github.com/patch-gg/pixelfx/blob/5294518ce7c72e48b6100a744596e0acf57f2826/.claude-plugin/plugin.json) — Create and adapt pixel-art effects for games and web projects.
 - [planning-with-files/planning-with-files](https://github.com/OthmanAdi/planning-with-files/blob/fcd8e8c6657043b540e92665af2dff56237aa221/.claude-plugin/plugin.json) — Keep plans, findings and progress in project files across sessions.
+- [polar/polar-config](https://github.com/polarsource/agent-toolkit/blob/f64fea68f1b9dc576e8fbd6172b0592bab0e718b/skills/polar-config/SKILL.md) — Manage Polar billing configuration as code.
+- [polar/polar-config-ci](https://github.com/polarsource/agent-toolkit/blob/f64fea68f1b9dc576e8fbd6172b0592bab0e718b/skills/polar-config-ci/SKILL.md) — Validate and draft Polar billing configuration in CI.
+- [polar/polar-integration](https://github.com/polarsource/agent-toolkit/blob/f64fea68f1b9dc576e8fbd6172b0592bab0e718b/skills/polar-integration/SKILL.md) — Integrate Polar checkout, customer portal and webhooks.
+- [polar/polar-migration](https://github.com/polarsource/agent-toolkit/blob/f64fea68f1b9dc576e8fbd6172b0592bab0e718b/skills/polar-migration/SKILL.md) — Plan a migration to Polar from an existing billing provider.
+- [polar/polar-testing](https://github.com/polarsource/agent-toolkit/blob/f64fea68f1b9dc576e8fbd6172b0592bab0e718b/skills/polar-testing/SKILL.md) — Verify a Polar integration against the sandbox.
+- [polar/setup-polar](https://github.com/polarsource/agent-toolkit/blob/f64fea68f1b9dc576e8fbd6172b0592bab0e718b/skills/setup-polar/SKILL.md) — Set up Polar billing for an application.
 - [ponytail/ponytail](https://github.com/DietrichGebert/ponytail/blob/ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10/.claude-plugin/plugin.json) — Guide coding agents toward simpler implementations and less unnecessary code.
+- [ssgoi/mobile-web-app](https://github.com/meursyphus/ssgoi/blob/0dcbf82eeaa55580d2f1514d54bf127059e8be42/plugins/ssgoi/skills/mobile-web-app/SKILL.md) — Build mobile web app routes and transitions with SSGOI.
 - [universal-modder/universal-modder](https://github.com/rehan-remade/universal-modder/blob/a34eae75732d7fd5e7810abde188063e72829525/.claude-plugin/plugin.json) — Build assets, mods and showcases for owned games in supported modding environments.
 - [unslop/unslop](https://github.com/heydamir/unslop/blob/620163eedb3529d9cd23a3994ed8d287d06f760d/.claude-plugin/plugin.json) — Review and refine web interface design.
 - [vibe-trading/adr-hshare](https://github.com/HKUDS/Vibe-Trading/blob/7ee39fc034287a390dc6e5da4b6095f779660f2b/agent/src/skills/adr-hshare/SKILL.md) — Market research and historical simulation workflow references. Reference for adr hshare.
