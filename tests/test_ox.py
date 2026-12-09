@@ -70,3 +70,27 @@ class RoutingTests(unittest.TestCase):
         with self.assertRaises(FileNotFoundError):
             run("target", {"workspace.read"}, self.logs / "absent", self.workflows)
         self.assertEqual(self.calls, [])
+
+
+class GenjutsuCatalogTests(unittest.TestCase):
+    def test_catalog_and_marketplace_agree_on_pin(self):
+        from search_skills import ROOT, load_records, match_skills
+
+        repo = "AThevon/genjutsu"
+        pin = "a22540b623590505879d6489dd03d7f3072bce05"
+        marketplace = json.loads((ROOT / ".claude-plugin/marketplace.json").read_text())
+        plugin, = (p for p in marketplace["plugins"] if p["name"] == "genjutsu")
+        self.assertEqual(plugin["source"]["sha"], pin)
+        self.assertEqual(plugin["source"]["url"], f"https://github.com/{repo}.git")
+        records = match_skills(load_records(), "genjutsu", category="upstream")
+        names = {r["name"] for r in records}
+        self.assertEqual(len(records), 21)
+        self.assertEqual(len(names), len(records))
+        self.assertTrue({"genjutsu/cast", "genjutsu/paint", "genjutsu/bunshin",
+                         "genjutsu/ui-ux-pro-max", "genjutsu/bundle-router"} <= names)
+        for record in records:
+            self.assertEqual(record["status"], "external-reference")
+            self.assertTrue(record["url"].startswith(f"https://github.com/{repo}/blob/{pin}/"))
+        wrapper, = [r for r in load_records() if r["name"] == "genjutsu-production-router"]
+        self.assertTrue((ROOT / wrapper["path"]).is_file())
+        self.assertEqual(wrapper["status"], "instruction-draft")

@@ -1851,5 +1851,118 @@
         "path": "skills/deployment/SKILL.md"
       }
     ]
+  },
+  {
+    "slug": "genjutsu",
+    "repository": "AThevon/genjutsu",
+    "revision": "a22540b623590505879d6489dd03d7f3072bce05",
+    "description": "Creative coding, motion and art direction",
+    "skills": [
+      {
+        "name": "canvas-generative",
+        "path": "skills/_jutsu/canvas-generative/SKILL.md",
+        "description": "Use Canvas 2D to create procedural visuals."
+      },
+      {
+        "name": "compose-graphics",
+        "path": "skills/_jutsu/compose-graphics/SKILL.md",
+        "description": "Plan advanced Jetpack Compose graphics and supported effects."
+      },
+      {
+        "name": "compose-motion",
+        "path": "skills/_jutsu/compose-motion/SKILL.md",
+        "description": "Implement Android Compose transitions and gesture-driven motion."
+      },
+      {
+        "name": "compose-multiplatform",
+        "path": "skills/_jutsu/compose-multiplatform/SKILL.md",
+        "description": "Adapt motion and graphics across Compose Multiplatform targets."
+      },
+      {
+        "name": "css-native",
+        "path": "skills/_jutsu/css-native/SKILL.md",
+        "description": "Use native CSS animations, view transitions and progressive fallbacks."
+      },
+      {
+        "name": "design-audit",
+        "path": "skills/_jutsu/design-audit/SKILL.md",
+        "description": "Review an interface for design quality, accessibility and performance."
+      },
+      {
+        "name": "desktop-principles",
+        "path": "skills/_jutsu/desktop-principles/SKILL.md",
+        "description": "Design for desktop pointer, focus, window and keyboard behavior."
+      },
+      {
+        "name": "framer-motion",
+        "path": "skills/_jutsu/framer-motion/SKILL.md",
+        "description": "Use Motion for gestures, layout changes and component transitions."
+      },
+      {
+        "name": "gsap",
+        "path": "skills/_jutsu/gsap/SKILL.md",
+        "description": "Use GSAP timelines and scroll-triggered animations where appropriate."
+      },
+      {
+        "name": "mobile-principles",
+        "path": "skills/_jutsu/mobile-principles/SKILL.md",
+        "description": "Plan touch-first interactions and mobile performance budgets."
+      },
+      {
+        "name": "motion-principles",
+        "path": "skills/_jutsu/motion-principles/SKILL.md",
+        "description": "Choose timing, easing and accessible motion defaults."
+      },
+      {
+        "name": "orchestration",
+        "path": "skills/_jutsu/orchestration/SKILL.md",
+        "description": "Plan file ownership, isolated builds and review rounds for a design team."
+      },
+      {
+        "name": "swiftui-graphics",
+        "path": "skills/_jutsu/swiftui-graphics/SKILL.md",
+        "description": "Plan SwiftUI graphics, Canvas and platform-specific visual effects."
+      },
+      {
+        "name": "swiftui-motion",
+        "path": "skills/_jutsu/swiftui-motion/SKILL.md",
+        "description": "Implement appropriate native SwiftUI animation and transitions."
+      },
+      {
+        "name": "tells",
+        "path": "skills/_jutsu/tells/SKILL.md",
+        "description": "Review design and copy for repeated generic or unsupported choices."
+      },
+      {
+        "name": "threejs-r3f",
+        "path": "skills/_jutsu/threejs-r3f/SKILL.md",
+        "description": "Build web 3D scenes with Three.js or React Three Fiber."
+      },
+      {
+        "name": "ui-ux-pro-max",
+        "path": "skills/_jutsu/ui-ux-pro-max/SKILL.md",
+        "description": "Search the bundled local design dataset for design-system options."
+      },
+      {
+        "name": "bunshin",
+        "path": "skills/bunshin/SKILL.md",
+        "description": "Coordinate a review-gated multi-agent website build on a compatible host."
+      },
+      {
+        "name": "cast",
+        "path": "skills/cast/SKILL.md",
+        "description": "Plan and implement motion for an existing interface after direction approval."
+      },
+      {
+        "name": "paint",
+        "path": "skills/paint/SKILL.md",
+        "description": "Develop an art direction, design system and interface, then audit the result."
+      },
+      {
+        "name": "bundle-router",
+        "path": "packaging/genjutsu-router.md",
+        "description": "Select the appropriate workflow inside the single-upload skill bundle."
+      }
+    ]
   }
 ]
