@@ -3882,5 +3882,13 @@
     "path": "skills/agent-factory/ox-era-agent-factory/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
+  },
+  {
+    "name": "gpt-actions-ox-xenus",
+    "category": "software-development",
+    "description": "Review id-2/gpt-actions OpenAPI examples and design a gated, disabled OX/XENUS Vast.ai LLM adapter with secure Bearer authentication and verified contracts.",
+    "path": "skills/software-development/gpt-actions-ox-xenus/SKILL.md",
+    "status": "instruction-draft",
+    "catalog_seed": false
   }
 ]
