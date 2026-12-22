@@ -282,6 +282,7 @@ Instruction drafts, not certified or live integrations.
 - [dialogue-polish](skills/cinema-production/dialogue-polish/SKILL.md) — Improve voice, subtext and pacing while preserving plot intent
 - [editorial-continuity](skills/cinema-production/editorial-continuity/SKILL.md) — Check screen direction, eyelines and time continuity
 - [elevenlabs-voice-artist](skills/cinema-production/elevenlabs-voice-artist/SKILL.md) — Generate and quality-check a voiceover with ElevenLabs.
+- [era-seedance-factory-360](skills/cinema-production/era-seedance-factory-360/SKILL.md) — Plan cinematic multi-shot video, reference continuity and engine-neutral prompts using Seedance ecosystem references without requiring paid APIs.
 - [feature-film-outline](skills/cinema-production/feature-film-outline/SKILL.md) — Develop act structure and turning points for a feature screenplay
 - [festival-submission](skills/cinema-production/festival-submission/SKILL.md) — Track verified eligibility, deadlines and submission materials
 - [ffmpeg-video-editor](skills/cinema-production/ffmpeg-video-editor/SKILL.md) — Trim, join and transcode media with FFmpeg and verify the exported streams.
