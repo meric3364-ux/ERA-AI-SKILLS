@@ -3882,5 +3882,12 @@
     "path": "skills/agent-factory/ox-era-agent-factory/SKILL.md",
     "status": "instruction-draft",
     "catalog_seed": false
+  },
+  {
+    "name": "auto-editor",
+    "category": "cinema-production",
+    "description": "Prepare non-destructive local video rough cuts with Auto-Editor; detect silence and protect intentional cinematic pauses.",
+    "path": "skills/cinema-production/auto-editor/SKILL.md",
+    "status": "instruction-draft"
   }
 ]
