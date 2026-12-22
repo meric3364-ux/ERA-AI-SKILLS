@@ -3889,5 +3889,12 @@
     "description": "Prepare non-destructive local video rough cuts with Auto-Editor; detect silence and protect intentional cinematic pauses.",
     "path": "skills/cinema-production/auto-editor/SKILL.md",
     "status": "instruction-draft"
+  },
+  {
+    "name": "era-seedance-factory-360",
+    "category": "cinema-production",
+    "description": "Plan cinematic multi-shot video, reference continuity and engine-neutral prompts using Seedance ecosystem references without requiring paid APIs.",
+    "path": "skills/cinema-production/era-seedance-factory-360/SKILL.md",
+    "status": "instruction-draft"
   }
 ]
