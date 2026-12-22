@@ -263,6 +263,7 @@ Instruction drafts, not certified or live integrations.
 
 ## cinema-production
 
+- [auto-editor](skills/cinema-production/auto-editor/SKILL.md) — Prepare non-destructive local video rough cuts with Auto-Editor; detect silence and protect intentional cinematic pauses.
 - [action-sequence-planner](skills/cinema-production/action-sequence-planner/SKILL.md) — Plan fictional action coverage with professional stunt safety review
 - [adr-planning](skills/cinema-production/adr-planning/SKILL.md) — Identify replacement dialogue cues and recording requirements
 - [animatic-planner](skills/cinema-production/animatic-planner/SKILL.md) — Organize storyboard timing, temporary audio and transitions
